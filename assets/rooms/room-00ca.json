@@ -1,0 +1,117 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 202,
+  "name": "Pure Land room $00CA",
+  "sections": {
+    "objects": {
+      "address": 13154752,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13134925,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13126712,
+      "bytes": 8
+    }
+  },
+  "header": [
+    30,
+    182,
+    158,
+    0,
+    224,
+    21,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 11,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 60,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 24,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 59,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 18,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 42,
+      "event": 1,
+      "interaction": 12
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 799,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 788,
+      "x": 22,
+      "y": 14
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 800,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2929,
+    2929,
+    2928,
+    2928
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "pure-land-1",
+    "ordinal": "174787404",
+    "scope": "Verified room header loader operand."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ]
+}

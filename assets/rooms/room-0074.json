@@ -1,0 +1,76 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 116,
+  "sections": {
+    "objects": {
+      "address": 13151328,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13131954,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13125958,
+      "bytes": 16
+    }
+  },
+  "header": [
+    31,
+    94,
+    159,
+    0,
+    128,
+    0,
+    0,
+    255
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 625,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 626,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1438,
+    1439,
+    2697,
+    2697,
+    2697,
+    2697,
+    2697,
+    2697
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "gold-tower.act2",
+    "phaseOrdinal": "46539625",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Gold City and the locked tower route, room 0074"
+}

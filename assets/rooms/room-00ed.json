@@ -1,0 +1,107 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 237,
+  "sections": {
+    "objects": {
+      "address": 13156080,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13135537,
+      "bytes": 27
+    },
+    "triggers": {
+      "address": 13127046,
+      "bytes": 4
+    }
+  },
+  "header": [
+    21,
+    173,
+    149,
+    0,
+    6,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 16,
+      "y": 20,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 114,
+      "event": 1188,
+      "interaction": 0
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 835,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 681,
+      "x": 5,
+      "y": 9
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 681,
+      "x": 29,
+      "y": 9
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 836,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 872,
+      "x": 12,
+      "y": 0
+    }
+  ],
+  "triggers": [
+    0,
+    0
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "ordinal": "7090545",
+    "sourceKind": "Initial ROM backgrounds with story values from the instruction watch. Physical story replay verification is separate."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Mech Rider III arena"
+}

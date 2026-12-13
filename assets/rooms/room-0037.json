@@ -1,0 +1,241 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 55,
+  "name": "Upper Lands landing and Moogle camp",
+  "sections": {
+    "objects": {
+      "address": 13148000,
+      "bytes": 64
+    },
+    "assembly": {
+      "address": 13129829,
+      "bytes": 57
+    },
+    "triggers": {
+      "address": 13125180,
+      "bytes": 12
+    }
+  },
+  "header": [
+    193,
+    194,
+    129,
+    4,
+    128,
+    4,
+    0,
+    39
+  ],
+  "entities": [
+    {
+      "variable": 32,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 28,
+      "y": 20,
+      "flags": 192,
+      "orientationAndLayer": 0,
+      "entity": 156,
+      "event": 573,
+      "interaction": 4,
+      "description": "Watts (entity 9C): shared Dwarf graphics, separate eight-frame list"
+    },
+    {
+      "variable": 32,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 16,
+      "y": 36,
+      "flags": 64,
+      "orientationAndLayer": 96,
+      "entity": 152,
+      "event": 587,
+      "interaction": 12
+    },
+    {
+      "variable": 32,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 21,
+      "y": 32,
+      "flags": 64,
+      "orientationAndLayer": 224,
+      "entity": 152,
+      "event": 587,
+      "interaction": 12
+    },
+    {
+      "variable": 32,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 35,
+      "y": 26,
+      "flags": 64,
+      "orientationAndLayer": 160,
+      "entity": 152,
+      "event": 587,
+      "interaction": 12
+    },
+    {
+      "variable": 32,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 24,
+      "y": 27,
+      "flags": 64,
+      "orientationAndLayer": 96,
+      "entity": 152,
+      "event": 587,
+      "interaction": 12
+    },
+    {
+      "variable": 32,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 35,
+      "y": 42,
+      "flags": 64,
+      "orientationAndLayer": 32,
+      "entity": 136,
+      "event": 587,
+      "interaction": 12
+    },
+    {
+      "variable": 32,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 21,
+      "y": 46,
+      "flags": 64,
+      "orientationAndLayer": 224,
+      "entity": 136,
+      "event": 587,
+      "interaction": 12
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 275,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 265,
+      "x": 32,
+      "y": 14
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 264,
+      "x": 7,
+      "y": 45
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 262,
+      "x": 17,
+      "y": 35
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 283,
+      "x": 18,
+      "y": 32
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 371,
+      "x": 24,
+      "y": 20
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 276,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 274,
+      "x": 32,
+      "y": 10
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 273,
+      "x": 7,
+      "y": 46
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 289,
+      "x": 16,
+      "y": 31
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 372,
+      "x": 24,
+      "y": 20
+    }
+  ],
+  "triggers": [
+    1561,
+    580,
+    580,
+    580,
+    583,
+    583
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "upper-lands-event",
+    "evidence": "upper-lands-event/findings.json",
+    "sourceKind": "native ROM records; preview uses first observed room-entry story state"
+  },
+  "notes": [
+    "Fixed ROM extents; shared map layouts and graphics retain separate ownership.",
+    "Initial background view omits later animation, actors, camera, BG3 and color math."
+  ]
+}

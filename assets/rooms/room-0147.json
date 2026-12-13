@@ -1,0 +1,143 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 327,
+  "sections": {
+    "objects": {
+      "address": 13159920,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13139434,
+      "bytes": 27
+    },
+    "triggers": {
+      "address": 13142878,
+      "bytes": 14
+    }
+  },
+  "header": [
+    215,
+    91,
+    151,
+    0,
+    96,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 44,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 11,
+      "y": 12,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 39,
+      "event": 1,
+      "interaction": 12,
+      "description": "Red Drop"
+    },
+    {
+      "variable": 44,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 11,
+      "y": 15,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 28,
+      "event": 1,
+      "interaction": 12,
+      "description": "Robin Foot"
+    },
+    {
+      "variable": 44,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 14,
+      "y": 15,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 28,
+      "event": 1,
+      "interaction": 12,
+      "description": "Robin Foot"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 377,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 2,
+      "maximum": 15,
+      "layout": 411,
+      "x": 24,
+      "y": 19
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 2,
+      "maximum": 15,
+      "layout": 552,
+      "x": 12,
+      "y": 15
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 378,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 43,
+      "minimum": 2,
+      "maximum": 15,
+      "layout": 412,
+      "x": 26,
+      "y": 24
+    }
+  ],
+  "triggers": [
+    1740,
+    2637,
+    2637,
+    2558,
+    2558,
+    2630,
+    2630
+  ],
+  "previewStory": {
+    "0": 1,
+    "43": 0
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "fire-palace.act2",
+    "phaseOrdinal": "4828974",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "fire-palace route, room 0147"
+}

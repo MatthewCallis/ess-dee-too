@@ -1,0 +1,121 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 263,
+  "sections": {
+    "objects": {
+      "address": 13157600,
+      "bytes": 40
+    },
+    "assembly": {
+      "address": 13137889,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13127202,
+      "bytes": 6
+    }
+  },
+  "header": [
+    132,
+    28,
+    132,
+    1,
+    0,
+    0,
+    0,
+    25
+  ],
+  "entities": [
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 10,
+      "y": 12,
+      "flags": 64,
+      "orientationAndLayer": 40,
+      "entity": 197,
+      "event": 328,
+      "interaction": 12,
+      "description": "Woman (house / village)"
+    },
+    {
+      "variable": 18,
+      "minimum": 4,
+      "maximum": 4,
+      "x": 18,
+      "y": 14,
+      "flags": 192,
+      "orientationAndLayer": 184,
+      "entity": 139,
+      "event": 330,
+      "interaction": 4
+    },
+    {
+      "variable": 18,
+      "minimum": 3,
+      "maximum": 14,
+      "x": 39,
+      "y": 11,
+      "flags": 64,
+      "orientationAndLayer": 72,
+      "entity": 187,
+      "event": 329,
+      "interaction": 12,
+      "description": "Village Elder"
+    },
+    {
+      "variable": 18,
+      "minimum": 3,
+      "maximum": 3,
+      "x": 46,
+      "y": 8,
+      "flags": 192,
+      "orientationAndLayer": 120,
+      "entity": 139,
+      "event": 331,
+      "interaction": 4
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 56,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 57,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2163,
+    2161,
+    2162
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "girls-house-room",
+    "ordinal": "221054",
+    "sourceKind": "Static ROM decode selected by observed room word and physical story writes"
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Girl's house"
+}

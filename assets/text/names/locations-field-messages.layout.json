@@ -1,0 +1,549 @@
+{
+  "anchors": {
+    "gaiasNavelTerminator": 370,
+    "emptyRecords": 371,
+    "magicRopeWarning": 402,
+    "flammieWarning": 430,
+    "entry_01": 14,
+    "entry_02": 21,
+    "entry_03": 34,
+    "entry_04": 42,
+    "entry_05": 56,
+    "entry_06": 70,
+    "entry_07": 85,
+    "entry_08": 100,
+    "entry_09": 115,
+    "entry_0a": 130,
+    "entry_0b": 145,
+    "entry_0c": 157,
+    "entry_0d": 165,
+    "entry_0e": 178,
+    "entry_0f": 187,
+    "entry_10": 195,
+    "entry_11": 205,
+    "entry_12": 215,
+    "entry_13": 225,
+    "entry_14": 237,
+    "entry_15": 245,
+    "entry_16": 259,
+    "entry_17": 271,
+    "entry_18": 279,
+    "entry_19": 291,
+    "entry_1a": 306,
+    "entry_1b": 316,
+    "entry_1c": 330,
+    "entry_1d": 344,
+    "entry_1e": 358
+  },
+  "format": "som-dialogue-script",
+  "version": 1,
+  "dictionaryHex": "858080949380898e8f959480818e8885859292858f8e8480bfbf8f9288818c8c8f808f978093c080858e85819488939480978081c8808192888980a38993818c8994808d9980819481838180ae888d858f8d8187808385848099968580828c85959380b187888c898f8f9385838b8f86859394c280848199878f",
+  "cpuAddress": "CAB3AC",
+  "byteLength": 456,
+  "originalDeclarations": [],
+  "segments": [
+    {
+      "kind": "text",
+      "nativeHex": "aaa9aea9ad80b0a3a6a69ba19f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a89fa5a9c2ad",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "b19bae9fac80aa9ba69b9d9f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "aa9ba89ea9ac9b",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a5a3aaaaa980b0a3a6a69ba19f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9eb19baca080b0a3a6a69ba19f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a29bafa8ae9f9e80a0a9ac9fadae",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "b1a3ae9da2c2ad809d9badaea69f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "b1a3ae9da2c2ad809d9badaea69f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a7a9a9a1a69f80b0a3a6a69ba19f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "adaaaca3ae9f80b0a3a6a69ba19f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "b1a3a89e80aa9ba69b9d9f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a79bae9ba8a1a9",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "aea99ea980b0a3a6a69ba19f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad9ba89eada2a3aa",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a59ba5a59bac9b",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ada9afaea2aea9b1a8",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a8a9acaea2aea9b1a8",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a1a9a69e809da3aeb3",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a7a9a9a880aa9ba69b9d9f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a79ba89e9ba69b",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a7a9afa8ae9ba3a880aca99b9e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad9ba19fc2ad809d9bb09f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ae9bada8a39d9b",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "aeac9f9f80aa9ba69b9d9f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a6a9adae809da9a8aea3a89fa8ae",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "aaafac9f80a69ba89e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a79ba89b80a0a9acaeac9fadad",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9fa7aaa3ac9f809d9badaea69f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a0aca9adaeb380a0a9ac9fadae",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a19ba39bc2ad80a89bb09fa6",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9d9ba8a8a9ae8095938580a78187898380ac8f90858088859285c8",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9d9ba8a8a9ae8083818c8c80a08c818d8d89858088859285c8",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    }
+  ],
+  "textFields": [
+    {
+      "name": "entry_00",
+      "offset": 0,
+      "size": 13,
+      "description": "POTOS VILLAGE"
+    },
+    {
+      "name": "entry_01",
+      "offset": 14,
+      "size": 6,
+      "description": "NEKO'S"
+    },
+    {
+      "name": "entry_02",
+      "offset": 21,
+      "size": 12,
+      "description": "WATER PALACE"
+    },
+    {
+      "name": "entry_03",
+      "offset": 34,
+      "size": 7,
+      "description": "PANDORA"
+    },
+    {
+      "name": "entry_04",
+      "offset": 42,
+      "size": 13,
+      "description": "KIPPO VILLAGE"
+    },
+    {
+      "name": "entry_05",
+      "offset": 56,
+      "size": 13,
+      "description": "DWARF VILLAGE"
+    },
+    {
+      "name": "entry_06",
+      "offset": 70,
+      "size": 14,
+      "description": "HAUNTED FOREST"
+    },
+    {
+      "name": "entry_07",
+      "offset": 85,
+      "size": 14,
+      "description": "WITCH'S CASTLE"
+    },
+    {
+      "name": "entry_08",
+      "offset": 100,
+      "size": 14,
+      "description": "WITCH'S CASTLE"
+    },
+    {
+      "name": "entry_09",
+      "offset": 115,
+      "size": 14,
+      "description": "MOOGLE VILLAGE"
+    },
+    {
+      "name": "entry_0a",
+      "offset": 130,
+      "size": 14,
+      "description": "SPRITE VILLAGE"
+    },
+    {
+      "name": "entry_0b",
+      "offset": 145,
+      "size": 11,
+      "description": "WIND PALACE"
+    },
+    {
+      "name": "entry_0c",
+      "offset": 157,
+      "size": 7,
+      "description": "MATANGO"
+    },
+    {
+      "name": "entry_0d",
+      "offset": 165,
+      "size": 12,
+      "description": "TODO VILLAGE"
+    },
+    {
+      "name": "entry_0e",
+      "offset": 178,
+      "size": 8,
+      "description": "SANDSHIP"
+    },
+    {
+      "name": "entry_0f",
+      "offset": 187,
+      "size": 7,
+      "description": "KAKKARA"
+    },
+    {
+      "name": "entry_10",
+      "offset": 195,
+      "size": 9,
+      "description": "SOUTHTOWN"
+    },
+    {
+      "name": "entry_11",
+      "offset": 205,
+      "size": 9,
+      "description": "NORTHTOWN"
+    },
+    {
+      "name": "entry_12",
+      "offset": 215,
+      "size": 9,
+      "description": "GOLD CITY"
+    },
+    {
+      "name": "entry_13",
+      "offset": 225,
+      "size": 11,
+      "description": "MOON PALACE"
+    },
+    {
+      "name": "entry_14",
+      "offset": 237,
+      "size": 7,
+      "description": "MANDALA"
+    },
+    {
+      "name": "entry_15",
+      "offset": 245,
+      "size": 13,
+      "description": "MOUNTAIN ROAD"
+    },
+    {
+      "name": "entry_16",
+      "offset": 259,
+      "size": 11,
+      "description": "SAGE'S CAVE"
+    },
+    {
+      "name": "entry_17",
+      "offset": 271,
+      "size": 7,
+      "description": "TASNICA"
+    },
+    {
+      "name": "entry_18",
+      "offset": 279,
+      "size": 11,
+      "description": "TREE PALACE"
+    },
+    {
+      "name": "entry_19",
+      "offset": 291,
+      "size": 14,
+      "description": "LOST CONTINENT"
+    },
+    {
+      "name": "entry_1a",
+      "offset": 306,
+      "size": 9,
+      "description": "PURE LAND"
+    },
+    {
+      "name": "entry_1b",
+      "offset": 316,
+      "size": 13,
+      "description": "MANA FORTRESS"
+    },
+    {
+      "name": "entry_1c",
+      "offset": 330,
+      "size": 13,
+      "description": "EMPIRE CASTLE"
+    },
+    {
+      "name": "entry_1d",
+      "offset": 344,
+      "size": 13,
+      "description": "FROSTY FOREST"
+    },
+    {
+      "name": "entry_1e",
+      "offset": 358,
+      "size": 12,
+      "description": "GAIA'S NAVEL"
+    },
+    {
+      "name": "entry_3e",
+      "offset": 402,
+      "size": 27,
+      "description": "CANNOT use Magic Rope here!"
+    },
+    {
+      "name": "entry_3f",
+      "offset": 430,
+      "size": 25,
+      "description": "CANNOT call Flammie here!"
+    }
+  ],
+  "pointerTable": {
+    "address": "CA0B82",
+    "count": 64,
+    "stride": 2
+  },
+  "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f"
+}

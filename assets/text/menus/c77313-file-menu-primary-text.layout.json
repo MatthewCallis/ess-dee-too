@@ -1,0 +1,38 @@
+{
+  "format": "som-dialogue-script",
+  "version": 1,
+  "dictionaryHex": "858080949380898e8f959480818e8885859292858f8e8480bfbf8f9288818c8c8f808f978093c080858e85819488939480978081c8808192888980a38993818c8994808d9980819481838180ae888d858f8d8187808385848099968580828c85959380b187888c898f8f9385838b8f86859394c280848199878f",
+  "segments": [
+    {
+      "kind": "text",
+      "nativeHex": "80ad9fa69f9dae8080a19ba79f8080ad9fa69f9dae8080a89fb180a19ba79f8080a19ba79f8080a0a3a69f80"
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    }
+  ],
+  "cpuAddress": "C77313",
+  "byteLength": 45,
+  "originalDeclaration": "FileMenuPrimaryText",
+  "originalStructure": "FileMenuText",
+  "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+  "textFields": [
+    {
+      "name": "text",
+      "offset": 0,
+      "size": 44,
+      "description": "Encoded game text: $80 space and $7F line break where present; bytes retain their game encoding."
+    }
+  ],
+  "sources": [
+    "menu:ROM data suitable for typing",
+    "usa-rom"
+  ],
+  "notes": [
+    "Descriptor 0 primary_text resolves C77313 at C02241; the saved text-read inventory covers all 45 bytes."
+  ],
+  "anchors": {
+    "FileMenuPrimaryTextTerminator": 44
+  }
+}

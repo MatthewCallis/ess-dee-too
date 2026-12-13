@@ -1,0 +1,30 @@
+{
+  "format": "som-dialogue-script",
+  "version": 1,
+  "dictionaryHex": "858080949380898e8f959480818e8885859292858f8e8480bfbf8f9288818c8c8f808f978093c080858e85819488939480978081c8808192888980a38993818c8994808d9980819481838180ae888d858f8d8187808385848099968580828c85959380b187888c898f8f9385838b8f86859394c280848199878f",
+  "segments": [
+    {
+      "kind": "text",
+      "nativeHex": "9b809c80b280b38080ad9fa69f9dae80809da9a8aeaca9a6a69fac80809f9ea3ae8080b3a9afac80a39da9a8ad808080809ba6a6b3c2ad80a39da9a8ad80809baeae9b9da580808080808080809e9bada2808080808080808080"
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    }
+  ],
+  "cpuAddress": "C77400",
+  "byteLength": 91,
+  "originalDeclaration": "MenuMode6PrimaryText",
+  "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+  "textFields": [
+    {
+      "name": "text",
+      "offset": 0,
+      "size": 90
+    }
+  ],
+  "sources": [],
+  "anchors": {
+    "MenuMode6PrimaryTextTerminator": 90
+  }
+}

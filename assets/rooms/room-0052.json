@@ -1,0 +1,217 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 82,
+  "sections": {
+    "objects": {
+      "address": 13149696,
+      "bytes": 80
+    },
+    "assembly": {
+      "address": 13130596,
+      "bytes": 22
+    },
+    "triggers": {
+      "address": 13125528,
+      "bytes": 24
+    }
+  },
+  "header": [
+    206,
+    211,
+    142,
+    4,
+    128,
+    2,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 52,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 8,
+      "y": 16,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 182,
+      "event": 1314,
+      "interaction": 4,
+      "description": "Empire Soldier"
+    },
+    {
+      "variable": 52,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 31,
+      "y": 16,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 182,
+      "event": 1314,
+      "interaction": 4,
+      "description": "Empire Soldier"
+    },
+    {
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 14,
+      "x": 20,
+      "y": 36,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 62,
+      "event": 1,
+      "interaction": 12,
+      "description": "Armored Man"
+    },
+    {
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 14,
+      "x": 16,
+      "y": 32,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 62,
+      "event": 1,
+      "interaction": 12,
+      "description": "Armored Man"
+    },
+    {
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 14,
+      "x": 6,
+      "y": 18,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 62,
+      "event": 1,
+      "interaction": 12,
+      "description": "Armored Man"
+    },
+    {
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 14,
+      "x": 10,
+      "y": 18,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 62,
+      "event": 1,
+      "interaction": 12,
+      "description": "Armored Man"
+    },
+    {
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 14,
+      "x": 29,
+      "y": 18,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 62,
+      "event": 1,
+      "interaction": 12,
+      "description": "Armored Man"
+    },
+    {
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 14,
+      "x": 33,
+      "y": 18,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 62,
+      "event": 1,
+      "interaction": 12,
+      "description": "Armored Man"
+    },
+    {
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 14,
+      "x": 23,
+      "y": 32,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 62,
+      "event": 1,
+      "interaction": 12,
+      "description": "Armored Man"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 571,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 52,
+      "minimum": 2,
+      "maximum": 14,
+      "layout": 722,
+      "x": 19,
+      "y": 33
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 572,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 52,
+      "minimum": 2,
+      "maximum": 14,
+      "layout": 723,
+      "x": 19,
+      "y": 33
+    }
+  ],
+  "triggers": [
+    1580,
+    2877,
+    2895,
+    2881,
+    2878,
+    2879,
+    2866,
+    2866,
+    2204,
+    2204,
+    2204,
+    2204
+  ],
+  "previewStory": {
+    "0": 1,
+    "52": 14
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "northtown-1.act2",
+    "phaseOrdinal": "128014288",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "northtown-1 route, room 0052"
+}

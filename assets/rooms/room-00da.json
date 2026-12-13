@@ -1,0 +1,129 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 218,
+  "name": "Pure Land room $00DA",
+  "sections": {
+    "objects": {
+      "address": 13155384,
+      "bytes": 40
+    },
+    "assembly": {
+      "address": 13135187,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13126856,
+      "bytes": 8
+    }
+  },
+  "header": [
+    30,
+    182,
+    158,
+    0,
+    224,
+    21,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 20,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 59,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 25,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 42,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 13,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 60,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 28,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 64,
+      "event": 1,
+      "interaction": 12
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 799,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 789,
+      "x": 11,
+      "y": 18
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 800,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2971,
+    2971,
+    2970,
+    2970
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "thunder-gigas",
+    "ordinal": "5735070",
+    "scope": "Verified room header loader operand."
+  },
+  "notes": [
+    "Native initial room composition uses the observed entry story page and display settings."
+  ]
+}

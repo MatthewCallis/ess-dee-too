@@ -1,0 +1,389 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 143,
+  "name": "Jabberwocky arena",
+  "sections": {
+    "objects": {
+      "address": 13152624,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13133331,
+      "bytes": 162
+    },
+    "triggers": {
+      "address": 13126412,
+      "bytes": 16
+    }
+  },
+  "header": [
+    215,
+    216,
+    151,
+    4,
+    32,
+    13,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 80,
+      "minimum": 1,
+      "maximum": 1,
+      "x": 17,
+      "y": 38,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 92,
+      "event": 524,
+      "interaction": 4,
+      "description": "Jabberwocky"
+    },
+    {
+      "variable": 80,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 17,
+      "y": 38,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 92,
+      "event": 525,
+      "interaction": 4,
+      "description": "Jabberwocky"
+    },
+    {
+      "variable": 80,
+      "minimum": 3,
+      "maximum": 3,
+      "x": 17,
+      "y": 38,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 92,
+      "event": 526,
+      "interaction": 4,
+      "description": "Jabberwocky"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 37,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 12,
+      "y": 56
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 20,
+      "y": 56
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 12,
+      "y": 51
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 20,
+      "y": 51
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 8,
+      "y": 45
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 24,
+      "y": 45
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 8,
+      "y": 40
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 24,
+      "y": 40
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 8,
+      "y": 35
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 24,
+      "y": 35
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 8,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 24,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 6,
+      "y": 16
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 11,
+      "y": 15
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 22,
+      "y": 15
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 6,
+      "y": 12
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 236,
+      "x": 5,
+      "y": 41
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 236,
+      "x": 27,
+      "y": 41
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 236,
+      "x": 5,
+      "y": 33
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 236,
+      "x": 27,
+      "y": 33
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 12,
+      "y": 7
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 14,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 19,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 21,
+      "y": 7
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 27,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 236,
+      "x": 8,
+      "y": 54
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 236,
+      "x": 24,
+      "y": 54
+    },
+    {
+      "layer": 1,
+      "variable": 164,
+      "minimum": 0,
+      "maximum": 0,
+      "layout": 33,
+      "x": 15,
+      "y": 48
+    },
+    {
+      "layer": 1,
+      "variable": 165,
+      "minimum": 0,
+      "maximum": 0,
+      "layout": 34,
+      "x": 12,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 166,
+      "minimum": 0,
+      "maximum": 0,
+      "layout": 34,
+      "x": 19,
+      "y": 26
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 38,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    293,
+    2197,
+    2197,
+    1769,
+    1770,
+    1776,
+    2205,
+    2205
+  ],
+  "previewStory": {
+    "0": 1,
+    "164": 1,
+    "165": 0,
+    "166": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "water-palace-3",
+    "evidence": "water-palace-3/findings.json",
+    "sourceKind": "native ROM records; preview uses first observed room-entry story state"
+  },
+  "notes": [
+    "Fixed ROM extents; shared map layouts and graphics retain separate ownership.",
+    "Initial background view omits later animation, actors, camera, BG3 and color math."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 419,
+  "sections": {
+    "objects": {
+      "address": 13163792,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13141745,
+      "bytes": 22
+    },
+    "triggers": {
+      "address": 13143846,
+      "bytes": 6
+    }
+  },
+  "header": [
+    215,
+    225,
+    151,
+    0,
+    96,
+    13,
+    0,
+    255
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 663,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 676,
+      "x": 15,
+      "y": 8
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 689,
+      "x": 13,
+      "y": 26
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 664,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1187,
+    3063,
+    3063
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "ordinal": "1853369",
+    "sourceKind": "Initial ROM backgrounds with story values from the instruction watch. Physical story replay verification is separate."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Grand Palace final passage"
+}

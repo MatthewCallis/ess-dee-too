@@ -1,0 +1,148 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 382,
+  "sections": {
+    "objects": {
+      "address": 13161856,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13140390,
+      "bytes": 32
+    },
+    "triggers": {
+      "address": 13143346,
+      "bytes": 6
+    }
+  },
+  "header": [
+    207,
+    58,
+    143,
+    0,
+    0,
+    2,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 14,
+      "x": 8,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 62,
+      "event": 1,
+      "interaction": 12,
+      "description": "Armored Man"
+    },
+    {
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 14,
+      "x": 10,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 62,
+      "event": 1,
+      "interaction": 12,
+      "description": "Armored Man"
+    },
+    {
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 14,
+      "x": 9,
+      "y": 24,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 62,
+      "event": 1,
+      "interaction": 12,
+      "description": "Armored Man"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 167,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 221,
+      "minimum": 0,
+      "maximum": 1,
+      "layout": 169,
+      "x": 8,
+      "y": 15
+    },
+    {
+      "layer": 1,
+      "variable": 221,
+      "minimum": 0,
+      "maximum": 1,
+      "layout": 169,
+      "x": 9,
+      "y": 15
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 168,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 221,
+      "minimum": 0,
+      "maximum": 1,
+      "layout": 170,
+      "x": 8,
+      "y": 15
+    },
+    {
+      "layer": 2,
+      "variable": 221,
+      "minimum": 0,
+      "maximum": 1,
+      "layout": 170,
+      "x": 9,
+      "y": 15
+    }
+  ],
+  "triggers": [
+    2883,
+    1311,
+    2882
+  ],
+  "previewStory": {
+    "0": 1,
+    "221": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "emporer-castle-2.act2",
+    "phaseOrdinal": "127844823",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "emporer-castle-2 route, room 017E"
+}

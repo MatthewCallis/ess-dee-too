@@ -1,0 +1,366 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 62,
+  "sections": {
+    "objects": {
+      "address": 13148416,
+      "bytes": 160
+    },
+    "assembly": {
+      "address": 13129978,
+      "bytes": 37
+    },
+    "triggers": {
+      "address": 13125274,
+      "bytes": 10
+    }
+  },
+  "header": [
+    140,
+    36,
+    140,
+    5,
+    134,
+    9,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 63,
+      "minimum": 0,
+      "maximum": 5,
+      "x": 35,
+      "y": 33,
+      "flags": 128,
+      "orientationAndLayer": 64,
+      "entity": 153,
+      "event": 792,
+      "interaction": 4,
+      "description": "Neko"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 26,
+      "y": 25,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 40,
+      "event": 1,
+      "interaction": 12,
+      "description": "Eggatrice"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 39,
+      "y": 42,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 40,
+      "event": 1,
+      "interaction": 12,
+      "description": "Eggatrice"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 52,
+      "y": 47,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 40,
+      "event": 1,
+      "interaction": 12,
+      "description": "Eggatrice"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 49,
+      "y": 37,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 40,
+      "event": 1,
+      "interaction": 12,
+      "description": "Eggatrice"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 26,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 192,
+      "entity": 40,
+      "event": 1,
+      "interaction": 12,
+      "description": "Eggatrice"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 20,
+      "y": 24,
+      "flags": 0,
+      "orientationAndLayer": 128,
+      "entity": 40,
+      "event": 1,
+      "interaction": 12,
+      "description": "Eggatrice"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 20,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 41,
+      "event": 1,
+      "interaction": 12,
+      "description": "Bomb Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 26,
+      "y": 31,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 41,
+      "event": 1,
+      "interaction": 12,
+      "description": "Bomb Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 42,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 41,
+      "event": 1,
+      "interaction": 12,
+      "description": "Bomb Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 20,
+      "y": 48,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 41,
+      "event": 1,
+      "interaction": 12,
+      "description": "Bomb Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 29,
+      "y": 26,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 41,
+      "event": 1,
+      "interaction": 12,
+      "description": "Bomb Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 35,
+      "y": 37,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 41,
+      "event": 1,
+      "interaction": 12,
+      "description": "Bomb Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 15,
+      "y": 36,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 43,
+      "event": 1,
+      "interaction": 12,
+      "description": "Trap Flower"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 37,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 43,
+      "event": 1,
+      "interaction": 12,
+      "description": "Trap Flower"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 54,
+      "y": 40,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 43,
+      "event": 1,
+      "interaction": 12,
+      "description": "Trap Flower"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 48,
+      "y": 31,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 43,
+      "event": 1,
+      "interaction": 12,
+      "description": "Trap Flower"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 36,
+      "y": 48,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 43,
+      "event": 1,
+      "interaction": 12,
+      "description": "Trap Flower"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 30,
+      "y": 25,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 43,
+      "event": 1,
+      "interaction": 12,
+      "description": "Trap Flower"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 512,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 516,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 515,
+      "x": 0,
+      "y": 20
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 515,
+      "x": 14,
+      "y": 20
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 515,
+      "x": 28,
+      "y": 20
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 515,
+      "x": 42,
+      "y": 20
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 514,
+      "x": 0,
+      "y": 33
+    }
+  ],
+  "triggers": [
+    1573,
+    1752,
+    2338,
+    2338,
+    2337
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "mandala-4.act2",
+    "phaseOrdinal": "1368986",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "mandala-4 route, room 003E"
+}

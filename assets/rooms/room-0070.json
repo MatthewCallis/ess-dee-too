@@ -1,0 +1,71 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 112,
+  "sections": {
+    "objects": {
+      "address": 13151088,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13131821,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13125878,
+      "bytes": 6
+    }
+  },
+  "header": [
+    206,
+    166,
+    142,
+    4,
+    128,
+    2,
+    0,
+    255
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 635,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 636,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    171,
+    2587,
+    2588
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "light-house.act2",
+    "phaseOrdinal": "0",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "light house route, room 0070"
+}

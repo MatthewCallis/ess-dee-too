@@ -1,0 +1,83 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 338,
+  "sections": {
+    "objects": {
+      "address": 13160352,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13139579,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13142978,
+      "bytes": 2
+    }
+  },
+  "header": [
+    134,
+    30,
+    134,
+    0,
+    0,
+    0,
+    0,
+    29
+  ],
+  "entities": [
+    {
+      "variable": 191,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 17,
+      "y": 8,
+      "flags": 192,
+      "orientationAndLayer": 88,
+      "entity": 235,
+      "event": 1655,
+      "interaction": 12,
+      "description": "Chest"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 365,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 366,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2524
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "matango-post-king.act2",
+    "phaseOrdinal": "3959076",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "matango-post-king: scene research route, room 0152"
+}

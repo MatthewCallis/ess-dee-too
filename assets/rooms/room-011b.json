@@ -1,0 +1,149 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 283,
+  "name": "Pandora King's room",
+  "sections": {
+    "objects": {
+      "address": 13158328,
+      "bytes": 48
+    },
+    "assembly": {
+      "address": 13138192,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13127348,
+      "bytes": 20
+    }
+  },
+  "header": [
+    207,
+    87,
+    143,
+    1,
+    96,
+    2,
+    0,
+    26
+  ],
+  "entities": [
+    {
+      "variable": 19,
+      "minimum": 6,
+      "maximum": 7,
+      "x": 69,
+      "y": 37,
+      "flags": 64,
+      "orientationAndLayer": 80,
+      "entity": 189,
+      "event": 416,
+      "interaction": 12,
+      "description": "King model"
+    },
+    {
+      "variable": 19,
+      "minimum": 6,
+      "maximum": 7,
+      "x": 70,
+      "y": 35,
+      "flags": 192,
+      "orientationAndLayer": 103,
+      "entity": 188,
+      "event": 417,
+      "interaction": 4,
+      "description": "Young woman (shared model)"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 77,
+      "y": 39,
+      "flags": 192,
+      "orientationAndLayer": 240,
+      "entity": 183,
+      "event": 418,
+      "interaction": 4,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 79,
+      "y": 34,
+      "flags": 192,
+      "orientationAndLayer": 96,
+      "entity": 197,
+      "event": 419,
+      "interaction": 4,
+      "description": "Woman (house / village)"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 9,
+      "x": 71,
+      "y": 40,
+      "flags": 192,
+      "orientationAndLayer": 48,
+      "entity": 183,
+      "event": 405,
+      "interaction": 4,
+      "description": "Armored guard model"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 62,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 19,
+      "minimum": 2,
+      "maximum": 15,
+      "layout": 72,
+      "x": 32,
+      "y": 12
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 63,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    392,
+    2272,
+    2267,
+    2268,
+    2273,
+    2264,
+    2265,
+    2266,
+    2275,
+    2277
+  ],
+  "previewStory": {
+    "0": 1,
+    "19": 7
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

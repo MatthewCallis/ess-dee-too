@@ -1,0 +1,211 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 346,
+  "sections": {
+    "objects": {
+      "address": 13160616,
+      "bytes": 80
+    },
+    "assembly": {
+      "address": 13139690,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13143006,
+      "bytes": 20
+    },
+    "storedTriggers": {
+      "address": 13142510,
+      "bytes": 18
+    }
+  },
+  "header": [
+    215,
+    91,
+    151,
+    0,
+    96,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 44,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 9,
+      "y": 8,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 15,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Funk"
+    },
+    {
+      "variable": 44,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 7,
+      "y": 28,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 15,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Funk"
+    },
+    {
+      "variable": 44,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 25,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 15,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Funk"
+    },
+    {
+      "variable": 44,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 25,
+      "y": 8,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 15,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Funk"
+    },
+    {
+      "variable": 44,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 17,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 15,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Funk"
+    },
+    {
+      "variable": 44,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 7,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 37,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mad Mallard"
+    },
+    {
+      "variable": 44,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 15,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 37,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mad Mallard"
+    },
+    {
+      "variable": 44,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 27,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 39,
+      "event": 1,
+      "interaction": 12,
+      "description": "Red Drop"
+    },
+    {
+      "variable": 44,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 17,
+      "y": 10,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 28,
+      "event": 1,
+      "interaction": 12,
+      "description": "Robin Foot"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 389,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 390,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2650,
+    2650,
+    2654,
+    2654,
+    2346,
+    2346,
+    2652,
+    2652,
+    2609,
+    2609
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "fire-palace-2.act2",
+    "phaseOrdinal": "165591781",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "fire-palace-2 route, room 015A",
+  "storedTriggers": [
+    2650,
+    2650,
+    2654,
+    2654,
+    2346,
+    2346,
+    2652,
+    2652,
+    2609
+  ]
+}

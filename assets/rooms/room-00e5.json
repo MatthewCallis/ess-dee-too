@@ -1,0 +1,129 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 229,
+  "name": "Pure Land forest approach to Blue Dragon",
+  "sections": {
+    "objects": {
+      "address": 13155920,
+      "bytes": 40
+    },
+    "assembly": {
+      "address": 13135444,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13126974,
+      "bytes": 8
+    }
+  },
+  "header": [
+    30,
+    182,
+    158,
+    0,
+    224,
+    21,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 21,
+      "y": 31,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 59,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 17,
+      "y": 36,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 42,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 19,
+      "y": 26,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 64,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 27,
+      "y": 36,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 60,
+      "event": 1,
+      "interaction": 12
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 837,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 826,
+      "x": 13,
+      "y": 26
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 838,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1515,
+    1515,
+    2988,
+    2988
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "session": "ab42cf41928d6c6ab59c1406cc8ef45b",
+    "ordinal": "35228489",
+    "scope": "Native room header-loader operand."
+  },
+  "notes": [
+    "Initial BG1/BG2 with native display settings and color math. Omits live actors, BG3, camera and fades."
+  ]
+}

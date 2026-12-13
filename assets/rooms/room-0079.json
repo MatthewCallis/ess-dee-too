@@ -1,0 +1,97 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 121,
+  "sections": {
+    "objects": {
+      "address": 13151504,
+      "bytes": 24
+    },
+    "assembly": {
+      "address": 13132274,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13126032,
+      "bytes": 4
+    }
+  },
+  "header": [
+    207,
+    56,
+    143,
+    0,
+    0,
+    2,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 60,
+      "minimum": 3,
+      "maximum": 3,
+      "x": 14,
+      "y": 12,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 77,
+      "event": 1,
+      "interaction": 4,
+      "description": "Dark Stalker"
+    },
+    {
+      "variable": 60,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 12,
+      "y": 12,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 189,
+      "event": 721,
+      "interaction": 4,
+      "description": "King model"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 720,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 721,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    0,
+    0
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "sage-event-tasnica.act2",
+    "phaseOrdinal": "169247532",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "sage event tasnica route, room 0079"
+}

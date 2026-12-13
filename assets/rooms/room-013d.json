@@ -1,0 +1,106 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 317,
+  "name": "Kilroy arena",
+  "sections": {
+    "objects": {
+      "address": 13159528,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13139275,
+      "bytes": 26
+    },
+    "triggers": {
+      "address": 13142730,
+      "bytes": 4
+    }
+  },
+  "header": [
+    147,
+    43,
+    147,
+    0,
+    32,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 27,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 19,
+      "y": 22,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 101,
+      "event": 874,
+      "interaction": 4,
+      "description": "Kilroy"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 145,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 164,
+      "minimum": 1,
+      "maximum": 1,
+      "layout": 147,
+      "x": 13,
+      "y": 11
+    },
+    {
+      "layer": 1,
+      "variable": 164,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 148,
+      "x": 13,
+      "y": 11
+    },
+    {
+      "layer": 1,
+      "variable": 164,
+      "minimum": 3,
+      "maximum": 15,
+      "layout": 149,
+      "x": 13,
+      "y": 11
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 146,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    878,
+    878
+  ],
+  "previewStory": {
+    "0": 1,
+    "164": 1
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

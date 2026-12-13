@@ -1,0 +1,371 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 81,
+  "sections": {
+    "objects": {
+      "address": 13149552,
+      "bytes": 144
+    },
+    "assembly": {
+      "address": 13130544,
+      "bytes": 52
+    },
+    "triggers": {
+      "address": 13125510,
+      "bytes": 18
+    }
+  },
+  "header": [
+    141,
+    165,
+    141,
+    4,
+    128,
+    1,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 22,
+      "y": 37,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 22,
+      "y": 37,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 22,
+      "event": 1,
+      "interaction": 12,
+      "description": "Pebbler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 12,
+      "y": 52,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 22,
+      "event": 1,
+      "interaction": 12,
+      "description": "Pebbler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 37,
+      "y": 50,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 22,
+      "event": 1,
+      "interaction": 12,
+      "description": "Pebbler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 36,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 22,
+      "event": 1,
+      "interaction": 12,
+      "description": "Pebbler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 21,
+      "y": 32,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 16,
+      "y": 41,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 15,
+      "y": 51,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 36,
+      "y": 40,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 29,
+      "y": 47,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 35,
+      "y": 36,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 37,
+      "y": 29,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 28,
+      "y": 18,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 21,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 13,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 12,
+      "y": 42,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 52,
+      "event": 1,
+      "interaction": 12,
+      "description": "Shellblast"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 23,
+      "y": 53,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 52,
+      "event": 1,
+      "interaction": 12,
+      "description": "Shellblast"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 425,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 398,
+      "x": 0,
+      "y": 35
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 397,
+      "x": 14,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 396,
+      "x": 40,
+      "y": 27
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 402,
+      "x": 20,
+      "y": 29
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 421,
+      "x": 38,
+      "y": 28
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 426,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 401,
+      "x": 0,
+      "y": 35
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 400,
+      "x": 14,
+      "y": 0
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 399,
+      "x": 40,
+      "y": 27
+    }
+  ],
+  "triggers": [
+    1587,
+    2573,
+    2573,
+    1542,
+    2437,
+    2437,
+    2575,
+    2575,
+    2575
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "ice-countru-2.act2",
+    "phaseOrdinal": "69153628",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "ice countru 2 route, room 0051"
+}

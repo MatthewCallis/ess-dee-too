@@ -1,0 +1,18 @@
+{
+  "bankBytes": [
+    31744,
+    16958
+  ],
+  "sharedRows": [
+    {
+      "first": 485,
+      "last": 492,
+      "owner": 484
+    },
+    {
+      "first": 500,
+      "last": 511,
+      "owner": 484
+    }
+  ]
+}

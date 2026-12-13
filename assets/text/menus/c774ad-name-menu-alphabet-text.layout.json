@@ -1,0 +1,53 @@
+{
+  "format": "som-dialogue-script",
+  "version": 1,
+  "dictionaryHex": "858080949380898e8f959480818e8885859292858f8e8480bfbf8f9288818c8c8f808f978093c080858e85819488939480978081c8808192888980a38993818c8994808d9980819481838180ae888d858f8d8187808385848099968580828c85959380b187888c898f8f9385838b8f86859394c280848199878f",
+  "segments": [
+    {
+      "kind": "text",
+      "nativeHex": "80808080809b809c809d809e809f80a080a180a280a380a480a580a680a780a880a980aa80ab80ac80ad80ae80af80b080b180b280b380b480808080",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    }
+  ],
+  "cpuAddress": "C774AD",
+  "byteLength": 61,
+  "originalDeclaration": "NameMenuAlphabetText",
+  "originalStructure": "NameMenuAlphabetTextBlock",
+  "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+  "textFields": [
+    {
+      "name": "leading_spaces",
+      "offset": 0,
+      "size": 5,
+      "description": "Five $80 spaces preceding the alphabet."
+    },
+    {
+      "name": "alphabet",
+      "offset": 5,
+      "size": 52,
+      "description": "26 alternating letter/space byte pairs, $9B,$80 through $B4,$80. Commit indexes this field by (upper tile - $2058) / 2."
+    },
+    {
+      "name": "trailing_spaces",
+      "offset": 57,
+      "size": 3,
+      "description": "Three $80 spaces following the alphabet."
+    }
+  ],
+  "sources": [
+    "menu:ROM data suitable for typing",
+    "usa-rom"
+  ],
+  "notes": [
+    "Descriptor 3 primary_text resolves C774AD. C750B4 directly indexes the alphabet field at C774B2; captured X=6/8 reads D/E as 9E/9F. All 61 text bytes are retained.",
+    "name-girl reuses this owner; reviewed reads and script IDs 003F/0040 appear in the naming capture. No duplicate asset is installed.",
+    "C750B4 directly indexes alphabet at +5. Literal one-byte cells preserve all interior indexes; the zero terminator remains raw."
+  ],
+  "anchors": {
+    "NameMenuAlphabetTextTerminator": 60
+  }
+}

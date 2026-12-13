@@ -1,0 +1,279 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 405,
+  "sections": {
+    "objects": {
+      "address": 13162896,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13141140,
+      "bytes": 102
+    },
+    "triggers": {
+      "address": 13143596,
+      "bytes": 18
+    }
+  },
+  "header": [
+    137,
+    79,
+    137,
+    4,
+    104,
+    8,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 11,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 26,
+      "event": 1,
+      "interaction": 4,
+      "description": "Wizard Eye"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 19,
+      "y": 33,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 28,
+      "event": 1,
+      "interaction": 12,
+      "description": "Robin Foot"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 22,
+      "y": 33,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 28,
+      "event": 1,
+      "interaction": 12,
+      "description": "Robin Foot"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 90
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 90
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 90
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 90
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 611,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 528,
+      "x": 51,
+      "y": 7
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 527,
+      "x": 7,
+      "y": 7
+    }
+  ],
+  "triggers": [
+    1607,
+    1357,
+    1358,
+    1370,
+    1371,
+    2847,
+    2833,
+    2838,
+    2838
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "northern-ruins-5.act2",
+    "phaseOrdinal": "6298810",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "northern-ruins-5 route, room 0195"
+}

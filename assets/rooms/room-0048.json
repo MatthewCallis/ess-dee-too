@@ -1,0 +1,113 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 72,
+  "sections": {
+    "objects": {
+      "address": 13149048,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13130363,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13125426,
+      "bytes": 10
+    }
+  },
+  "header": [
+    10,
+    34,
+    138,
+    4,
+    32,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 63,
+      "minimum": 0,
+      "maximum": 4,
+      "x": 15,
+      "y": 13,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 46,
+      "event": 0,
+      "interaction": 12,
+      "description": "Shadow X1"
+    },
+    {
+      "variable": 63,
+      "minimum": 0,
+      "maximum": 4,
+      "x": 13,
+      "y": 13,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 63,
+      "event": 0,
+      "interaction": 12,
+      "description": "Shadow X2"
+    },
+    {
+      "variable": 63,
+      "minimum": 0,
+      "maximum": 4,
+      "x": 17,
+      "y": 13,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 32,
+      "event": 0,
+      "interaction": 12,
+      "description": "Shadow X3"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 712,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 713,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    987,
+    991,
+    991,
+    991,
+    991
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "sage-final.act2",
+    "phaseOrdinal": "127331131",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Room identity checked against the recorded route."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Joch doppelganger arena"
+}

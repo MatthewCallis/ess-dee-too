@@ -1,0 +1,243 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 93,
+  "sections": {
+    "objects": {
+      "address": 13150304,
+      "bytes": 56
+    },
+    "assembly": {
+      "address": 13131138,
+      "bytes": 62
+    },
+    "triggers": {
+      "address": 13125716,
+      "bytes": 14
+    }
+  },
+  "header": [
+    3,
+    155,
+    131,
+    4,
+    129,
+    6,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 21,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 50,
+      "event": 1,
+      "interaction": 12,
+      "description": "Spider Legs"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 13,
+      "y": 29,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 50,
+      "event": 1,
+      "interaction": 12,
+      "description": "Spider Legs"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 12,
+      "y": 24,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 37,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mad Mallard"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 16,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 37,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mad Mallard"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 28,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 37,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mad Mallard"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 28,
+      "y": 26,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 37,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mad Mallard"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 347,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 346,
+      "x": 20,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 344,
+      "x": 18,
+      "y": 18
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 344,
+      "x": 10,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 344,
+      "x": 19,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 344,
+      "x": 26,
+      "y": 23
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 345,
+      "x": 12,
+      "y": 18
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 345,
+      "x": 31,
+      "y": 18
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 345,
+      "x": 31,
+      "y": 29
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 345,
+      "x": 22,
+      "y": 31
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 343,
+      "x": 37,
+      "y": 26
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 348,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1606,
+    2610,
+    2610,
+    2610,
+    2548,
+    2548,
+    2548
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "returned-salamando.act2",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "returned-salamando route, room 005D"
+}

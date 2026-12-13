@@ -1,0 +1,142 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 431,
+  "name": "Dryad chamber",
+  "sections": {
+    "objects": {
+      "address": 13164152,
+      "bytes": 40
+    },
+    "assembly": {
+      "address": 13141950,
+      "bytes": 22
+    },
+    "triggers": {
+      "address": 13143868,
+      "bytes": 6
+    }
+  },
+  "header": [
+    215,
+    225,
+    151,
+    6,
+    32,
+    13,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 151,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 14,
+      "y": 12,
+      "flags": 192,
+      "orientationAndLayer": 71,
+      "entity": 223,
+      "event": 1423,
+      "interaction": 6,
+      "description": "Mana Seed"
+    },
+    {
+      "variable": 151,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 14,
+      "y": 12,
+      "flags": 192,
+      "orientationAndLayer": 199,
+      "entity": 223,
+      "event": 1205,
+      "interaction": 5,
+      "description": "Mana Seed"
+    },
+    {
+      "variable": 175,
+      "minimum": 1,
+      "maximum": 1,
+      "x": 14,
+      "y": 18,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 151,
+      "event": 0,
+      "interaction": 0,
+      "description": "Dryad"
+    },
+    {
+      "variable": 68,
+      "minimum": 2,
+      "maximum": 3,
+      "x": 14,
+      "y": 14,
+      "flags": 192,
+      "orientationAndLayer": 71,
+      "entity": 176,
+      "event": 1194,
+      "interaction": 1,
+      "description": "Emperor Vandole"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 249,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 68,
+      "minimum": 2,
+      "maximum": 8,
+      "layout": 665,
+      "x": 13,
+      "y": 4
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 250,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 68,
+      "minimum": 2,
+      "maximum": 8,
+      "layout": 666,
+      "x": 13,
+      "y": 4
+    }
+  ],
+  "triggers": [
+    1184,
+    3039,
+    3069
+  ],
+  "previewStory": {
+    "0": 1,
+    "68": 0
+  },
+  "provenance": {
+    "capture": "aegagropilon",
+    "phase": "RC-aegagropilon-R04",
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "ordinal": "207083455"
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ]
+}

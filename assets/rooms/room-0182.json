@@ -1,0 +1,130 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 386,
+  "sections": {
+    "objects": {
+      "address": 13162048,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13140458,
+      "bytes": 22
+    },
+    "triggers": {
+      "address": 13143384,
+      "bytes": 6
+    }
+  },
+  "header": [
+    207,
+    58,
+    143,
+    0,
+    0,
+    2,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 14,
+      "x": 11,
+      "y": 10,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 35,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mystic Book"
+    },
+    {
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 14,
+      "x": 10,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 72,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Ninja"
+    },
+    {
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 14,
+      "x": 12,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 72,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Ninja"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 597,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 53,
+      "minimum": 0,
+      "maximum": 1,
+      "layout": 483,
+      "x": 23,
+      "y": 7
+    },
+    {
+      "layer": 1,
+      "variable": 53,
+      "minimum": 2,
+      "maximum": 15,
+      "layout": 483,
+      "x": 14,
+      "y": 7
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 598,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2896,
+    1320,
+    2880
+  ],
+  "previewStory": {
+    "0": 1,
+    "53": 2
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "emporers-castle-3.act2",
+    "phaseOrdinal": "12394629",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "emporers-castle-3 route, room 0182"
+}

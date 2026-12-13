@@ -1,0 +1,84 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 299,
+  "sections": {
+    "objects": {
+      "address": 13158952,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13138514,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13142528,
+      "bytes": 4
+    }
+  },
+  "header": [
+    132,
+    28,
+    132,
+    5,
+    0,
+    0,
+    0,
+    35
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 20,
+      "y": 11,
+      "flags": 192,
+      "orientationAndLayer": 126,
+      "entity": 159,
+      "event": 804,
+      "interaction": 13,
+      "description": "Walrus resident"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 18,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 19,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1565,
+    2458
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "inn-to-iceland.act2",
+    "phaseOrdinal": "110232957",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "inn to iceland route, room 012B"
+}

@@ -1,0 +1,84 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 274,
+  "sections": {
+    "objects": {
+      "address": 13158120,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13138064,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13127296,
+      "bytes": 4
+    }
+  },
+  "header": [
+    134,
+    30,
+    134,
+    4,
+    0,
+    0,
+    0,
+    36
+  ],
+  "entities": [
+    {
+      "variable": 36,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 19,
+      "y": 10,
+      "flags": 0,
+      "orientationAndLayer": 110,
+      "entity": 175,
+      "event": 804,
+      "interaction": 13,
+      "description": "Matango inhabitant"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 508,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 509,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    620,
+    2645
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "boss-snake.act2",
+    "phaseOrdinal": "1554226",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "boss-snake: scene research route, room 0112"
+}

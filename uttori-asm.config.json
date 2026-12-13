@@ -1,0 +1,24 @@
+{
+  "architecture": "snes.65816",
+  "buildOutput": "build/ess-dee-too.sfc",
+  "entryPoints": [
+    "main.asm"
+  ],
+  "includePaths": [
+    "./"
+  ],
+  "plugins": [
+    {
+      "module": "snes",
+      "options": {
+        "checksumEnabled": false,
+        "checksumMode": "asar",
+        "structInlineWidth": 100
+      }
+    },
+    {
+      "module": "secret-of-mana"
+    }
+  ],
+  "target": "snes.sfc"
+}

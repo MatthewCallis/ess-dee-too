@@ -1,0 +1,158 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 380,
+  "sections": {
+    "objects": {
+      "address": 13161784,
+      "bytes": 48
+    },
+    "assembly": {
+      "address": 13140356,
+      "bytes": 22
+    },
+    "triggers": {
+      "address": 13143328,
+      "bytes": 10
+    }
+  },
+  "header": [
+    207,
+    58,
+    143,
+    0,
+    0,
+    2,
+    0,
+    55
+  ],
+  "entities": [
+    {
+      "variable": 52,
+      "minimum": 0,
+      "maximum": 4,
+      "x": 18,
+      "y": 16,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 167,
+      "event": 1315,
+      "interaction": 12,
+      "description": "Krissie role"
+    },
+    {
+      "variable": 52,
+      "minimum": 0,
+      "maximum": 4,
+      "x": 19,
+      "y": 14,
+      "flags": 64,
+      "orientationAndLayer": 208,
+      "entity": 195,
+      "event": 1316,
+      "interaction": 12,
+      "description": "Resistance girl"
+    },
+    {
+      "variable": 52,
+      "minimum": 0,
+      "maximum": 4,
+      "x": 20,
+      "y": 12,
+      "flags": 64,
+      "orientationAndLayer": 160,
+      "entity": 194,
+      "event": 1317,
+      "interaction": 12,
+      "description": "Rebel Sewer Guard"
+    },
+    {
+      "variable": 52,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 19,
+      "y": 20,
+      "flags": 192,
+      "orientationAndLayer": 48,
+      "entity": 182,
+      "event": 1318,
+      "interaction": 5,
+      "description": "Empire Soldier"
+    },
+    {
+      "variable": 52,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 17,
+      "y": 22,
+      "flags": 192,
+      "orientationAndLayer": 240,
+      "entity": 182,
+      "event": 1318,
+      "interaction": 5,
+      "description": "Empire Soldier"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 583,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 53,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 585,
+      "x": 18,
+      "y": 16
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 584,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 53,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 586,
+      "x": 18,
+      "y": 16
+    }
+  ],
+  "triggers": [
+    2892,
+    2892,
+    1310,
+    2891,
+    2891
+  ],
+  "previewStory": {
+    "0": 1,
+    "53": 0
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "emporer-castle.act2",
+    "phaseOrdinal": "43231801",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "emporer-castle route, room 017C"
+}

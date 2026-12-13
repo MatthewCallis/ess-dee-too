@@ -1,0 +1,143 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 268,
+  "name": "Pandora castle treasury",
+  "sections": {
+    "objects": {
+      "address": 13157872,
+      "bytes": 56
+    },
+    "assembly": {
+      "address": 13137964,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13127250,
+      "bytes": 2
+    }
+  },
+  "header": [
+    207,
+    87,
+    143,
+    0,
+    96,
+    2,
+    0,
+    29
+  ],
+  "entities": [
+    {
+      "variable": 185,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 3,
+      "y": 16,
+      "flags": 192,
+      "orientationAndLayer": 16,
+      "entity": 235,
+      "event": 1649,
+      "interaction": 4,
+      "description": "Chest"
+    },
+    {
+      "variable": 187,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 5,
+      "y": 16,
+      "flags": 192,
+      "orientationAndLayer": 16,
+      "entity": 235,
+      "event": 1651,
+      "interaction": 4,
+      "description": "Chest"
+    },
+    {
+      "variable": 211,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 7,
+      "y": 16,
+      "flags": 192,
+      "orientationAndLayer": 16,
+      "entity": 235,
+      "event": 1667,
+      "interaction": 4,
+      "description": "Chest"
+    },
+    {
+      "variable": 212,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 3,
+      "y": 14,
+      "flags": 192,
+      "orientationAndLayer": 16,
+      "entity": 235,
+      "event": 1668,
+      "interaction": 4,
+      "description": "Chest"
+    },
+    {
+      "variable": 213,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 5,
+      "y": 14,
+      "flags": 192,
+      "orientationAndLayer": 16,
+      "entity": 235,
+      "event": 1669,
+      "interaction": 4,
+      "description": "Chest"
+    },
+    {
+      "variable": 214,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 7,
+      "y": 14,
+      "flags": 192,
+      "orientationAndLayer": 16,
+      "entity": 235,
+      "event": 1670,
+      "interaction": 4,
+      "description": "Chest"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 251,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 252,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2276
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

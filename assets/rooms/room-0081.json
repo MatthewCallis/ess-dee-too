@@ -1,0 +1,244 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 129,
+  "name": "First Rabite room",
+  "sections": {
+    "objects": {
+      "address": 13151920,
+      "bytes": 96
+    },
+    "assembly": {
+      "address": 13132650,
+      "bytes": 27
+    },
+    "triggers": {
+      "address": 13126254,
+      "bytes": 10
+    }
+  },
+  "header": [
+    194,
+    154,
+    130,
+    4,
+    128,
+    1,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 22,
+      "y": 37,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 0,
+      "event": 1,
+      "interaction": 12,
+      "description": "Rabite"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 20,
+      "y": 26,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 0,
+      "event": 1,
+      "interaction": 12,
+      "description": "Rabite"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 33,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 0,
+      "event": 1,
+      "interaction": 12,
+      "description": "Rabite"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 44,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 0,
+      "event": 1,
+      "interaction": 12,
+      "description": "Rabite"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 46,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 0,
+      "event": 1,
+      "interaction": 12,
+      "description": "Rabite"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 36,
+      "y": 45,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 0,
+      "event": 1,
+      "interaction": 12,
+      "description": "Rabite"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 48,
+      "y": 50,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 0,
+      "event": 1,
+      "interaction": 12,
+      "description": "Rabite"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 34,
+      "y": 60,
+      "flags": 0,
+      "orientationAndLayer": 192,
+      "entity": 0,
+      "event": 1,
+      "interaction": 12,
+      "description": "Rabite"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 36,
+      "y": 60,
+      "flags": 0,
+      "orientationAndLayer": 128,
+      "entity": 0,
+      "event": 1,
+      "interaction": 12,
+      "description": "Rabite"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 26,
+      "y": 62,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 0,
+      "event": 1,
+      "interaction": 12,
+      "description": "Rabite"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 19,
+      "y": 60,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 0,
+      "event": 1,
+      "interaction": 12,
+      "description": "Rabite"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 9,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 4,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 6,
+      "x": 15,
+      "y": 36
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 10,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 5,
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "triggers": [
+    261,
+    2118,
+    2118,
+    2064,
+    2122
+  ],
+  "previewStory": {
+    "0": 0
+  },
+  "provenance": {
+    "backfill": true,
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "evidence": []
+  },
+  "notes": [
+    "Fixed ROM extents: field edits only; record-count changes require relocation.",
+    "Preview uses initial native graphics and zero story values. Edit previewStory to inspect conditional placements.",
+    "Shared compressed layouts, pixel data and palettes remain separately owned ROM data."
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 59,
+  "name": "Rescued Moogle Village",
+  "sections": {
+    "objects": {
+      "address": 13148208,
+      "bytes": 80
+    },
+    "assembly": {
+      "address": 13129922,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13125230,
+      "bytes": 10
+    }
+  },
+  "header": [
+    197,
+    189,
+    133,
+    4,
+    0,
+    4,
+    0,
+    39
+  ],
+  "entities": [
+    {
+      "variable": 32,
+      "minimum": 3,
+      "maximum": 15,
+      "x": 28,
+      "y": 27,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 156,
+      "event": 573,
+      "interaction": 4,
+      "description": "Watts (entity 9C): shared Dwarf graphics, separate eight-frame list"
+    },
+    {
+      "variable": 32,
+      "minimum": 3,
+      "maximum": 15,
+      "x": 19,
+      "y": 19,
+      "flags": 192,
+      "orientationAndLayer": 80,
+      "entity": 153,
+      "event": 572,
+      "interaction": 4,
+      "description": "Neko"
+    },
+    {
+      "variable": 32,
+      "minimum": 3,
+      "maximum": 15,
+      "x": 22,
+      "y": 16,
+      "flags": 64,
+      "orientationAndLayer": 96,
+      "entity": 152,
+      "event": 586,
+      "interaction": 12
+    },
+    {
+      "variable": 32,
+      "minimum": 3,
+      "maximum": 15,
+      "x": 26,
+      "y": 20,
+      "flags": 64,
+      "orientationAndLayer": 224,
+      "entity": 152,
+      "event": 586,
+      "interaction": 12
+    },
+    {
+      "variable": 32,
+      "minimum": 3,
+      "maximum": 15,
+      "x": 16,
+      "y": 24,
+      "flags": 64,
+      "orientationAndLayer": 160,
+      "entity": 152,
+      "event": 586,
+      "interaction": 12
+    },
+    {
+      "variable": 32,
+      "minimum": 3,
+      "maximum": 15,
+      "x": 25,
+      "y": 27,
+      "flags": 64,
+      "orientationAndLayer": 224,
+      "entity": 136,
+      "event": 586,
+      "interaction": 12
+    },
+    {
+      "variable": 32,
+      "minimum": 3,
+      "maximum": 15,
+      "x": 22,
+      "y": 22,
+      "flags": 64,
+      "orientationAndLayer": 32,
+      "entity": 136,
+      "event": 586,
+      "interaction": 12
+    },
+    {
+      "variable": 184,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 23,
+      "y": 16,
+      "flags": 192,
+      "orientationAndLayer": 48,
+      "entity": 235,
+      "event": 1648,
+      "interaction": 4,
+      "description": "Chest"
+    },
+    {
+      "variable": 186,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 28,
+      "y": 20,
+      "flags": 192,
+      "orientationAndLayer": 48,
+      "entity": 235,
+      "event": 1650,
+      "interaction": 4,
+      "description": "Chest"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 302,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 303,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1561,
+    2546,
+    2546,
+    2546,
+    2546
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "moogle-village",
+    "evidence": "moogle-village/findings.json",
+    "sourceKind": "native ROM records; preview uses first observed room-entry story state"
+  },
+  "notes": [
+    "Fixed ROM extents; shared map layouts and graphics retain separate ownership.",
+    "Initial background view omits later animation, actors, camera, BG3 and color math."
+  ]
+}

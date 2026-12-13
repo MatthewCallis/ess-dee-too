@@ -1,0 +1,988 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 195,
+  "sections": {
+    "objects": {
+      "address": 13154208,
+      "bytes": 312
+    },
+    "assembly": {
+      "address": 13134491,
+      "bytes": 242
+    },
+    "triggers": {
+      "address": 13126622,
+      "bytes": 18
+    }
+  },
+  "header": [
+    214,
+    226,
+    150,
+    4,
+    128,
+    1,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 65,
+      "minimum": 3,
+      "maximum": 4,
+      "x": 28,
+      "y": 45,
+      "flags": 128,
+      "orientationAndLayer": 64,
+      "entity": 160,
+      "event": 40,
+      "interaction": 4,
+      "description": "Jema"
+    },
+    {
+      "variable": 65,
+      "minimum": 3,
+      "maximum": 4,
+      "x": 26,
+      "y": 51,
+      "flags": 0,
+      "orientationAndLayer": 192,
+      "entity": 167,
+      "event": 41,
+      "interaction": 12,
+      "description": "Krissie role"
+    },
+    {
+      "variable": 65,
+      "minimum": 3,
+      "maximum": 4,
+      "x": 23,
+      "y": 48,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 194,
+      "event": 42,
+      "interaction": 12,
+      "description": "Rebel Sewer Guard"
+    },
+    {
+      "variable": 65,
+      "minimum": 3,
+      "maximum": 4,
+      "x": 17,
+      "y": 51,
+      "flags": 0,
+      "orientationAndLayer": 128,
+      "entity": 183,
+      "event": 43,
+      "interaction": 12,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 65,
+      "minimum": 3,
+      "maximum": 4,
+      "x": 32,
+      "y": 54,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 168,
+      "event": 44,
+      "interaction": 12,
+      "description": "Sergo"
+    },
+    {
+      "variable": 65,
+      "minimum": 3,
+      "maximum": 4,
+      "x": 42,
+      "y": 42,
+      "flags": 128,
+      "orientationAndLayer": 64,
+      "entity": 153,
+      "event": 793,
+      "interaction": 4,
+      "description": "Neko"
+    },
+    {
+      "variable": 65,
+      "minimum": 1,
+      "maximum": 2,
+      "x": 28,
+      "y": 50,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 160,
+      "event": 1196,
+      "interaction": 4,
+      "description": "Jema"
+    },
+    {
+      "variable": 65,
+      "minimum": 1,
+      "maximum": 2,
+      "x": 28,
+      "y": 72,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 183,
+      "event": 1197,
+      "interaction": 12,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 65,
+      "minimum": 1,
+      "maximum": 2,
+      "x": 13,
+      "y": 97,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 183,
+      "event": 1198,
+      "interaction": 12,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 53,
+      "y": 84,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 71,
+      "event": 1,
+      "interaction": 12,
+      "description": "Steelpion"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 51,
+      "y": 97,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 71,
+      "event": 1,
+      "interaction": 12,
+      "description": "Steelpion"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 45,
+      "y": 101,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 71,
+      "event": 1,
+      "interaction": 12,
+      "description": "Steelpion"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 36,
+      "y": 99,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 71,
+      "event": 1,
+      "interaction": 12,
+      "description": "Steelpion"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 24,
+      "y": 101,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 57,
+      "event": 1,
+      "interaction": 12,
+      "description": "Marmablue"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 17,
+      "y": 93,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 57,
+      "event": 1,
+      "interaction": 12,
+      "description": "Marmablue"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 13,
+      "y": 102,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 57,
+      "event": 1,
+      "interaction": 12,
+      "description": "Marmablue"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 2,
+      "y": 79,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 57,
+      "event": 1,
+      "interaction": 12,
+      "description": "Marmablue"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 4,
+      "y": 102,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 57,
+      "event": 1,
+      "interaction": 12,
+      "description": "Marmablue"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 25,
+      "y": 95,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 44,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dinofish"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 31,
+      "y": 104,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 44,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dinofish"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 18,
+      "y": 104,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 44,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dinofish"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 9,
+      "y": 104,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 44,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dinofish"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 6,
+      "y": 95,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 44,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dinofish"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 9,
+      "y": 87,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 44,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dinofish"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 41,
+      "y": 96,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 44,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dinofish"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 49,
+      "y": 96,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 44,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dinofish"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 28,
+      "y": 46,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 78,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Knight"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 36,
+      "y": 46,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 78,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Knight"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 19,
+      "y": 71,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 78,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Knight"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 44,
+      "y": 71,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 78,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Knight"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 32,
+      "y": 94,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 78,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Knight"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 19,
+      "y": 49,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 79,
+      "event": 1,
+      "interaction": 12,
+      "description": "Shape Shifter"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 44,
+      "y": 49,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 79,
+      "event": 1,
+      "interaction": 12,
+      "description": "Shape Shifter"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 32,
+      "y": 65,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 79,
+      "event": 1,
+      "interaction": 12,
+      "description": "Shape Shifter"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 31,
+      "y": 57,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 49,
+      "event": 1,
+      "interaction": 12,
+      "description": "Metal Crawler"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 32,
+      "y": 78,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 49,
+      "event": 1,
+      "interaction": 12,
+      "description": "Metal Crawler"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 25,
+      "y": 85,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 49,
+      "event": 1,
+      "interaction": 12,
+      "description": "Metal Crawler"
+    },
+    {
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 36,
+      "y": 85,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 49,
+      "event": 1,
+      "interaction": 12,
+      "description": "Metal Crawler"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 855,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 0,
+      "maximum": 1,
+      "layout": 853,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 861,
+      "x": 38,
+      "y": 59
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 861,
+      "x": 29,
+      "y": 66
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 861,
+      "x": 20,
+      "y": 59
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 861,
+      "x": 38,
+      "y": 73
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 861,
+      "x": 20,
+      "y": 73
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 861,
+      "x": 29,
+      "y": 80
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 862,
+      "x": 38,
+      "y": 87
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 862,
+      "x": 20,
+      "y": 87
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 857,
+      "x": 26,
+      "y": 59
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 857,
+      "x": 34,
+      "y": 59
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 857,
+      "x": 38,
+      "y": 66
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 857,
+      "x": 22,
+      "y": 66
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 857,
+      "x": 26,
+      "y": 73
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 857,
+      "x": 34,
+      "y": 73
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 857,
+      "x": 38,
+      "y": 80
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 857,
+      "x": 22,
+      "y": 80
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 857,
+      "x": 26,
+      "y": 87
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 857,
+      "x": 34,
+      "y": 87
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 858,
+      "x": 30,
+      "y": 59
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 858,
+      "x": 18,
+      "y": 66
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 858,
+      "x": 26,
+      "y": 66
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 858,
+      "x": 34,
+      "y": 66
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 858,
+      "x": 42,
+      "y": 66
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 858,
+      "x": 30,
+      "y": 73
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 858,
+      "x": 18,
+      "y": 80
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 858,
+      "x": 26,
+      "y": 80
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 858,
+      "x": 34,
+      "y": 80
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 858,
+      "x": 42,
+      "y": 80
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 859,
+      "x": 18,
+      "y": 59
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 859,
+      "x": 16,
+      "y": 64
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 859,
+      "x": 16,
+      "y": 71
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 859,
+      "x": 18,
+      "y": 73
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 859,
+      "x": 16,
+      "y": 78
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 859,
+      "x": 18,
+      "y": 87
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 859,
+      "x": 16,
+      "y": 85
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 860,
+      "x": 44,
+      "y": 87
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 860,
+      "x": 46,
+      "y": 85
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 860,
+      "x": 46,
+      "y": 78
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 860,
+      "x": 44,
+      "y": 73
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 860,
+      "x": 46,
+      "y": 71
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 860,
+      "x": 46,
+      "y": 64
+    },
+    {
+      "layer": 1,
+      "variable": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 860,
+      "x": 44,
+      "y": 59
+    },
+    {
+      "layer": 1,
+      "variable": 71,
+      "minimum": 3,
+      "maximum": 15,
+      "layout": 726,
+      "x": 36,
+      "y": 93
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 856,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 2,
+      "minimum": 0,
+      "maximum": 1,
+      "layout": 854,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "layer": 2,
+      "variable": 71,
+      "minimum": 3,
+      "maximum": 15,
+      "layout": 727,
+      "x": 36,
+      "y": 93
+    }
+  ],
+  "triggers": [
+    1576,
+    3030,
+    3031,
+    2825,
+    2825,
+    3040,
+    3040,
+    3016,
+    3017
+  ],
+  "previewStory": {
+    "0": 1,
+    "2": 0,
+    "71": 0
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "light-house.act2",
+    "phaseOrdinal": "56938860",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Room identity checked against the recorded route."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Lost Continent exterior"
+}

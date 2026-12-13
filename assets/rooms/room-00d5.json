@@ -1,0 +1,95 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 213,
+  "name": "Axe Beak arena",
+  "sections": {
+    "objects": {
+      "address": 13155232,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13135097,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13126810,
+      "bytes": 10
+    }
+  },
+  "header": [
+    138,
+    229,
+    10,
+    4,
+    0,
+    13,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 70,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 19,
+      "y": 21,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 118,
+      "event": 1521,
+      "interaction": 0
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 779,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 70,
+      "minimum": 3,
+      "maximum": 15,
+      "layout": 810,
+      "x": 14,
+      "y": 20
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1520,
+    1507,
+    1507,
+    1506,
+    1506
+  ],
+  "previewStory": {
+    "0": 1,
+    "70": 2
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "bird-boss",
+    "ordinal": "17618924",
+    "scope": "Verified room header loader operand."
+  },
+  "notes": [
+    "Native initial room composition uses the observed entry story page and display settings."
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 119,
+  "sections": {
+    "objects": {
+      "address": 13151456,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13132205,
+      "bytes": 57
+    },
+    "triggers": {
+      "address": 13126020,
+      "bytes": 8
+    }
+  },
+  "header": [
+    151,
+    93,
+    151,
+    5,
+    32,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 55,
+      "minimum": 0,
+      "maximum": 4,
+      "x": 14,
+      "y": 14,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 102,
+      "event": 1445,
+      "interaction": 4,
+      "description": "Gorgon Bull"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 732,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 6,
+      "y": 7
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 14,
+      "y": 5
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 22,
+      "y": 7
+    },
+    {
+      "layer": 1,
+      "variable": 55,
+      "minimum": 0,
+      "maximum": 4,
+      "layout": 633,
+      "x": 12,
+      "y": 13
+    },
+    {
+      "layer": 1,
+      "variable": 55,
+      "minimum": 5,
+      "maximum": 5,
+      "layout": 631,
+      "x": 12,
+      "y": 13
+    },
+    {
+      "layer": 1,
+      "variable": 55,
+      "minimum": 6,
+      "maximum": 6,
+      "layout": 629,
+      "x": 12,
+      "y": 13
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 733,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 55,
+      "minimum": 0,
+      "maximum": 4,
+      "layout": 634,
+      "x": 12,
+      "y": 13
+    },
+    {
+      "layer": 2,
+      "variable": 55,
+      "minimum": 5,
+      "maximum": 5,
+      "layout": 632,
+      "x": 12,
+      "y": 13
+    },
+    {
+      "layer": 2,
+      "variable": 55,
+      "minimum": 6,
+      "maximum": 6,
+      "layout": 630,
+      "x": 12,
+      "y": 13
+    }
+  ],
+  "triggers": [
+    1443,
+    1444,
+    2725,
+    2725
+  ],
+  "previewStory": {
+    "0": 1,
+    "55": 4
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "gold-palace-2.act2",
+    "phaseOrdinal": "13185233",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Room identity checked against the recorded route."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Gold Tower - Gorgon Bull arena"
+}

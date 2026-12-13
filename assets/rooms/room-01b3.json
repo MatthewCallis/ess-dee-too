@@ -1,0 +1,90 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 435,
+  "name": "Underground passage after Hydra",
+  "sections": {
+    "objects": {
+      "address": 13164440,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13142038,
+      "bytes": 22
+    },
+    "triggers": {
+      "address": 13143914,
+      "bytes": 10
+    }
+  },
+  "header": [
+    219,
+    179,
+    155,
+    4,
+    96,
+    16,
+    0,
+    255
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 774,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 739,
+      "x": 13,
+      "y": 16
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 775,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 740,
+      "x": 13,
+      "y": 16
+    }
+  ],
+  "triggers": [
+    1577,
+    2845,
+    2848,
+    2844,
+    2844
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "capture": "hydra",
+    "phase": "RC-hydra-R03",
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "ordinal": "157486602"
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ]
+}

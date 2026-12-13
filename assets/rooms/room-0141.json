@@ -1,0 +1,222 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 321,
+  "sections": {
+    "objects": {
+      "address": 13159624,
+      "bytes": 88
+    },
+    "assembly": {
+      "address": 13139337,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13142774,
+      "bytes": 26
+    }
+  },
+  "header": [
+    10,
+    162,
+    138,
+    1,
+    96,
+    13,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 35,
+      "y": 24,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 19,
+      "event": 1,
+      "interaction": 12,
+      "description": "Kimono Bird"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 44,
+      "y": 27,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 19,
+      "event": 1,
+      "interaction": 12,
+      "description": "Kimono Bird"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 13,
+      "y": 27,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 19,
+      "event": 1,
+      "interaction": 12,
+      "description": "Kimono Bird"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 22,
+      "y": 14,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 21,
+      "event": 1,
+      "interaction": 12,
+      "description": "Nemesis Owl"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 18,
+      "y": 25,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 21,
+      "event": 1,
+      "interaction": 12,
+      "description": "Nemesis Owl"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 7,
+      "y": 10,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 21,
+      "event": 1,
+      "interaction": 12,
+      "description": "Nemesis Owl"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 8,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 21,
+      "event": 1,
+      "interaction": 12,
+      "description": "Nemesis Owl"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 36,
+      "y": 26,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 22,
+      "event": 1,
+      "interaction": 12,
+      "description": "Pebbler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 39,
+      "y": 31,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 22,
+      "event": 1,
+      "interaction": 12,
+      "description": "Pebbler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 43,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 22,
+      "event": 1,
+      "interaction": 12,
+      "description": "Pebbler"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 319,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 36,
+      "minimum": 4,
+      "maximum": 15,
+      "layout": 324,
+      "x": 19,
+      "y": 14
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 320,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2410,
+    2392,
+    2392,
+    2407,
+    2407,
+    2412,
+    2412,
+    2404,
+    2404,
+    2408,
+    2408,
+    2403,
+    2403
+  ],
+  "previewStory": {
+    "0": 1,
+    "36": 3
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "boss-snake.act2",
+    "phaseOrdinal": "99520534",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "boss-snake: scene research route, room 0141"
+}

@@ -1,0 +1,124 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 424,
+  "sections": {
+    "objects": {
+      "address": 13163960,
+      "bytes": 40
+    },
+    "assembly": {
+      "address": 13141835,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13143852,
+      "bytes": 0
+    }
+  },
+  "header": [
+    215,
+    221,
+    151,
+    0,
+    96,
+    13,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 236,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 15,
+      "y": 8,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 85,
+      "event": 1396,
+      "interaction": 0
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 81,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 16,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 81,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 15,
+      "y": 11,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 76,
+      "event": 1,
+      "interaction": 12
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 663,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 662,
+      "x": 17,
+      "y": 26
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 664,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "grand-palace-3",
+    "ordinal": "117296723",
+    "sourceKind": "Static ROM decode selected by observed room word and physical story writes"
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Lumina orb chamber"
+}

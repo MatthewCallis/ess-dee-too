@@ -1,0 +1,186 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 15,
+  "name": "Debug room",
+  "header": [
+    0,
+    24,
+    128,
+    4,
+    224,
+    0,
+    0,
+    12
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 34,
+      "y": 22,
+      "flags": 128,
+      "orientationAndLayer": 64,
+      "entity": 189,
+      "event": 1024,
+      "interaction": 4,
+      "description": "King model"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 38,
+      "y": 22,
+      "flags": 128,
+      "orientationAndLayer": 144,
+      "entity": 192,
+      "event": 1025,
+      "interaction": 1,
+      "description": "Elliott"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 42,
+      "y": 22,
+      "flags": 128,
+      "orientationAndLayer": 0,
+      "entity": 193,
+      "event": 1026,
+      "interaction": 2,
+      "description": "Timothy"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 46,
+      "y": 22,
+      "flags": 128,
+      "orientationAndLayer": 208,
+      "entity": 174,
+      "event": 1027,
+      "interaction": 3,
+      "description": "Santa"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 34,
+      "y": 30,
+      "flags": 128,
+      "orientationAndLayer": 64,
+      "entity": 182,
+      "event": 1028,
+      "interaction": 5,
+      "description": "Empire Soldier"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 38,
+      "y": 30,
+      "flags": 128,
+      "orientationAndLayer": 144,
+      "entity": 183,
+      "event": 1029,
+      "interaction": 5,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 13,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 42,
+      "y": 30,
+      "flags": 64,
+      "orientationAndLayer": 96,
+      "entity": 139,
+      "event": 142,
+      "interaction": 12
+    },
+    {
+      "variable": 14,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 46,
+      "y": 30,
+      "flags": 64,
+      "orientationAndLayer": 112,
+      "entity": 140,
+      "event": 143,
+      "interaction": 12,
+      "description": "Sprite NPC"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 60,
+      "y": 31,
+      "flags": 128,
+      "orientationAndLayer": 64,
+      "entity": 238,
+      "event": 0,
+      "interaction": 8,
+      "description": "Frostied status appearance"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1615
+  ],
+  "sections": {
+    "objects": {
+      "address": 13144080,
+      "bytes": 80
+    },
+    "assembly": {
+      "address": 13128796,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13124616,
+      "bytes": 2
+    }
+  },
+  "provenance": {
+    "kind": "native-directory-bounded-static-records",
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "locationDescription": "Room identity reconciled with disassembly/struct-map.json#CatalogRoom000FHeader"
+  },
+  "notes": [
+    "Fixed native record budgets; record-count changes require relocation.",
+    "Trigger source admission does not establish a captured map state or visible actor.",
+    "Preview story values default to zero for this static view; no captured story state is implied."
+  ],
+  "previewStory": {
+    "0": 0
+  }
+}

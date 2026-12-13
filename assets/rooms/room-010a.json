@@ -1,0 +1,190 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 266,
+  "name": "Pandora castle noble quarters",
+  "sections": {
+    "objects": {
+      "address": 13157768,
+      "bytes": 72
+    },
+    "assembly": {
+      "address": 13137930,
+      "bytes": 22
+    },
+    "triggers": {
+      "address": 13127238,
+      "bytes": 8
+    }
+  },
+  "header": [
+    207,
+    87,
+    143,
+    4,
+    96,
+    2,
+    0,
+    26
+  ],
+  "entities": [
+    {
+      "variable": 19,
+      "minimum": 0,
+      "maximum": 4,
+      "x": 11,
+      "y": 14,
+      "flags": 192,
+      "orientationAndLayer": 0,
+      "entity": 160,
+      "event": 384,
+      "interaction": 4,
+      "description": "Jema"
+    },
+    {
+      "variable": 19,
+      "minimum": 0,
+      "maximum": 5,
+      "x": 11,
+      "y": 9,
+      "flags": 192,
+      "orientationAndLayer": 87,
+      "entity": 189,
+      "event": 385,
+      "interaction": 4,
+      "description": "King model"
+    },
+    {
+      "variable": 19,
+      "minimum": 0,
+      "maximum": 5,
+      "x": 13,
+      "y": 9,
+      "flags": 192,
+      "orientationAndLayer": 103,
+      "entity": 188,
+      "event": 386,
+      "interaction": 4,
+      "description": "Young woman (shared model)"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 7,
+      "y": 10,
+      "flags": 192,
+      "orientationAndLayer": 224,
+      "entity": 187,
+      "event": 387,
+      "interaction": 4,
+      "description": "Village Elder"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 5,
+      "y": 15,
+      "flags": 192,
+      "orientationAndLayer": 240,
+      "entity": 183,
+      "event": 388,
+      "interaction": 4,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 18,
+      "y": 15,
+      "flags": 192,
+      "orientationAndLayer": 176,
+      "entity": 183,
+      "event": 389,
+      "interaction": 4,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 8,
+      "y": 23,
+      "flags": 192,
+      "orientationAndLayer": 48,
+      "entity": 183,
+      "event": 389,
+      "interaction": 4,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 16,
+      "y": 23,
+      "flags": 192,
+      "orientationAndLayer": 48,
+      "entity": 183,
+      "event": 388,
+      "interaction": 4,
+      "description": "Armored guard model"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 68,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 70,
+      "x": 2,
+      "y": 3
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 69,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 71,
+      "x": 2,
+      "y": 3
+    }
+  ],
+  "triggers": [
+    382,
+    2274,
+    2269,
+    2269
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 295,
+  "name": "Sprite show entrance",
+  "sections": {
+    "objects": {
+      "address": 13158832,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13138436,
+      "bytes": 42
+    },
+    "triggers": {
+      "address": 13127518,
+      "bytes": 12
+    }
+  },
+  "header": [
+    10,
+    34,
+    10,
+    0,
+    96,
+    0,
+    0,
+    28
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 121,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 88,
+      "x": 9,
+      "y": 7
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 88,
+      "x": 24,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 242,
+      "x": 18,
+      "y": 31
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 121,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 88,
+      "x": 9,
+      "y": 7
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 88,
+      "x": 24,
+      "y": 6
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 242,
+      "x": 18,
+      "y": 31
+    }
+  ],
+  "triggers": [
+    2131,
+    2131,
+    2133,
+    2133,
+    2303,
+    2303
+  ],
+  "previewStory": {
+    "0": 0
+  },
+  "provenance": {
+    "backfill": true,
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "evidence": []
+  },
+  "notes": [
+    "Fixed ROM extents: field edits only; record-count changes require relocation.",
+    "Preview uses initial native graphics and zero story values. Edit previewStory to inspect conditional placements.",
+    "Shared compressed layouts, pixel data and palettes remain separately owned ROM data."
+  ]
+}

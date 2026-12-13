@@ -1,0 +1,2099 @@
+{
+  "format": "som-dialogue-script",
+  "version": 1,
+  "dictionaryHex": "858080949380898e8f959480818e8885859292858f8e8480bfbf8f9288818c8c8f808f978093c080858e85819488939480978081c8808192888980a38993818c8994808d9980819481838180ae888d858f8d8187808385848099968580828c85959380b187888c898f8f9385838b8f86859394c280848199878f",
+  "cpuAddress": "CAA1CA",
+  "byteLength": 1339,
+  "originalDeclarations": [
+    {
+      "name": "WoodsTextCAA2F4",
+      "structure": "WoodsTextCAA2F4Layout",
+      "address": 13279988,
+      "offset": 298,
+      "byteLength": 8
+    },
+    {
+      "name": "CastleTextCAA23C",
+      "structure": "CastleTextCAA23CLayout",
+      "address": 13279804,
+      "offset": 114,
+      "byteLength": 12
+    },
+    {
+      "name": "CastleTextCAA1E3",
+      "structure": "CastleTextCAA1E3Layout",
+      "address": 13279715,
+      "offset": 25,
+      "byteLength": 11
+    },
+    {
+      "name": "CastleTextCAA571",
+      "structure": "CastleTextCAA571Layout",
+      "address": 13280625,
+      "offset": 935,
+      "byteLength": 12
+    },
+    {
+      "name": "WaterPalaceTextCAA1F8",
+      "structure": "WaterPalaceTextCAA1F8Layout",
+      "address": 13279736,
+      "offset": 46,
+      "byteLength": 6
+    },
+    {
+      "name": "WaterPalaceTextCAA661",
+      "structure": "WaterPalaceTextCAA661Layout",
+      "address": 13280865,
+      "offset": 1175,
+      "byteLength": 7
+    },
+    {
+      "name": "WaterPalaceTextCAA6BB",
+      "structure": "WaterPalaceTextCAA6BBLayout",
+      "address": 13280955,
+      "offset": 1265,
+      "byteLength": 13
+    },
+    {
+      "name": "TextCAA212",
+      "structure": "TextCAA212Layout",
+      "address": 13279762,
+      "offset": 72,
+      "byteLength": 10
+    },
+    {
+      "name": "TextCAA2B8",
+      "structure": "TextCAA2B8Layout",
+      "address": 13279928,
+      "offset": 238,
+      "byteLength": 12
+    },
+    {
+      "name": "TextCAA52D",
+      "structure": "TextCAA52DLayout",
+      "address": 13280557,
+      "offset": 867,
+      "byteLength": 11
+    },
+    {
+      "name": "TextCAA22A",
+      "structure": "TextCAA22ALayout",
+      "address": 13279786,
+      "offset": 96,
+      "byteLength": 6
+    },
+    {
+      "name": "TextCAA249",
+      "structure": "TextCAA249Layout",
+      "address": 13279817,
+      "offset": 127,
+      "byteLength": 9
+    },
+    {
+      "name": "TextCAA680",
+      "structure": "TextCAA680Layout",
+      "address": 13280896,
+      "offset": 1206,
+      "byteLength": 10
+    }
+  ],
+  "segments": [
+    {
+      "kind": "text",
+      "nativeHex": "ac8182899485",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9c959a9a809c8585",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a7959388828f8f8d",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9d888f82898e80a28f8f84",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a6958c8c81829584",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a38686899388",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a5898480a18f828c898e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9f998580ad9099",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a19285858e809e928f90",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad908583948592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9c8c8194",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a18f828c898e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "b18194859280ae889587",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "aa8f8c948592809d88818992",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a78180a18f828c898e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9e81928b80a0958e8b",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9d9281978c8592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a3838580ae889587",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "b48f8d828985",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a5898d8f8e8f809c899284",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad898c8b9481898c",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a8858d8593899380a9978c",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "aa8582828c8592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "aa958d908b898e809c8f8d82",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad9485818d8584809d928182",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9d8885939380a58e89878894",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "b1899a819284809f9985",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a28f978c8592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ac8f82898e80a08f8f94",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a69b80a0958e8b",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a192819685809c8194",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "b1859285978f8c86",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad8881848f9780b2b8",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9f96898c80ad978f9284",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ae8f8d81948f80a7818e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a79993948983809c8f8f8b",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad818e8480ad94898e878592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a7818480a7818c8c819284",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9f8d8285928d818e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ac8584809e928f90",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9f8787819492898385",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9c8f8d82809c8585",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a7959388878c8f8f8d",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ae92819080a08c8f978592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9e898e8f86899388",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a7898d8983809c8f98",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad8881848f9780b2b6",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a5898d8f8e8f80b1899a819284",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a1888f9394",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a78594818c809d9281978c8592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad908984859280a6858793",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "b185859099809f9985",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad88858c8c828c819394",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9c8581939480b48f8d828985",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a1888f958c",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a38d90",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9c8c9585809e928f90",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a781928d81828c9585",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a0898592838580a2858184",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a192898686898e80a2818e84",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a88585848c898f8e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a78594818c809d928182",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9b928d8f92858480a7818e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad8881848f9780b2b7",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9f8787908c818e9480a7818e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9d81909481898e809e95838b",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a88994928f80aa958d908b898e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ae9592948c818e8385",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ae93958e818d89",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9c8193898c89938b",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a192858d8c898e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad9485858c90898f8e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9e81928b80a8898e8a81",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "b188898d908592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a285838b80a28f958e84",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a089858e8480a2858184",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a88194898f8e818c80ad838192",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9e81928b80ad94818c8b8592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9e81928b80a58e89878894",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad8881908580ad888986948592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "b18f8c8680a68f9284",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9e8f8f8d80ad978f9284",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ae85928d898e81948f92",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a7819394859280a8898e8a81",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ca",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9d92999394818c80a99282",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ae92858193959285809d88859394",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a7818e948993809b8e94",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "b1818c8c80a0818385",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ae928f908983818c8c8f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a7898e8f94819592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad90898b859980ae89878592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a48182828592978f838b99",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad9092898e87809c85818b",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a0928f939480a189878193",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad8e8190809e9281878f8e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a785838880ac89848592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9e8f8f8dc29380b1818c8c",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "b0818d90899285",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a78594818c80a7818e948993",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a785838880ac89848592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a5898c928f99",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a18f92878f8e809c958c8c",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9c92818d828c8592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9c8f9285818c80a0818385",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a19285819480b089908592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a6898d8580ad8c898d85",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9c8c958580ad90898b85",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9d88818d828592c293809f9985",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a299849281",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9b85878187928f90898c8f8e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a285988193",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a58594948c8580a5898e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ae8f8e908f8c85",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a785838880ac89848592",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ad8e8f97809e9281878f8e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a089928580a189878193",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ac8584809e9281878f8e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9b9885809c85818b",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9c8c9585809e9281878f8e",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9c95868699",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9e81928b80a6898388",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9c8994898e8780a6899a819284",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9e9281878f8e80b18f928d",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9e9285818480ad8c898d85",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ae88958e84859280a189878193",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "9e8f8f8dc293809f9985",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "a7818e81809c85819394",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    }
+  ],
+  "textFields": [
+    {
+      "name": "entry_00",
+      "offset": 0,
+      "size": 6,
+      "description": "Rabite"
+    },
+    {
+      "name": "entry_01",
+      "offset": 7,
+      "size": 8,
+      "description": "Buzz Bee"
+    },
+    {
+      "name": "entry_02",
+      "offset": 16,
+      "size": 8,
+      "description": "Mushboom"
+    },
+    {
+      "name": "entry_03",
+      "offset": 25,
+      "size": 11,
+      "description": "Chobin Hood"
+    },
+    {
+      "name": "entry_04",
+      "offset": 37,
+      "size": 8,
+      "description": "Lullabud"
+    },
+    {
+      "name": "entry_05",
+      "offset": 46,
+      "size": 6,
+      "description": "Iffish"
+    },
+    {
+      "name": "entry_06",
+      "offset": 53,
+      "size": 10,
+      "description": "Kid Goblin"
+    },
+    {
+      "name": "entry_07",
+      "offset": 64,
+      "size": 7,
+      "description": "Eye Spy"
+    },
+    {
+      "name": "entry_08",
+      "offset": 72,
+      "size": 10,
+      "description": "Green Drop"
+    },
+    {
+      "name": "entry_09",
+      "offset": 83,
+      "size": 7,
+      "description": "Specter"
+    },
+    {
+      "name": "entry_0a",
+      "offset": 91,
+      "size": 4,
+      "description": "Blat"
+    },
+    {
+      "name": "entry_0b",
+      "offset": 96,
+      "size": 6,
+      "description": "Goblin"
+    },
+    {
+      "name": "entry_0c",
+      "offset": 103,
+      "size": 10,
+      "description": "Water Thug"
+    },
+    {
+      "name": "entry_0d",
+      "offset": 114,
+      "size": 12,
+      "description": "Polter Chair"
+    },
+    {
+      "name": "entry_0e",
+      "offset": 127,
+      "size": 9,
+      "description": "Ma Goblin"
+    },
+    {
+      "name": "entry_0f",
+      "offset": 137,
+      "size": 9,
+      "description": "Dark Funk"
+    },
+    {
+      "name": "entry_10",
+      "offset": 147,
+      "size": 7,
+      "description": "Crawler"
+    },
+    {
+      "name": "entry_11",
+      "offset": 155,
+      "size": 8,
+      "description": "Ice Thug"
+    },
+    {
+      "name": "entry_12",
+      "offset": 164,
+      "size": 6,
+      "description": "Zombie"
+    },
+    {
+      "name": "entry_13",
+      "offset": 171,
+      "size": 11,
+      "description": "Kimono Bird"
+    },
+    {
+      "name": "entry_14",
+      "offset": 183,
+      "size": 8,
+      "description": "Silktail"
+    },
+    {
+      "name": "entry_15",
+      "offset": 192,
+      "size": 11,
+      "description": "Nemesis Owl"
+    },
+    {
+      "name": "entry_16",
+      "offset": 204,
+      "size": 7,
+      "description": "Pebbler"
+    },
+    {
+      "name": "entry_17",
+      "offset": 212,
+      "size": 12,
+      "description": "Pumpkin Bomb"
+    },
+    {
+      "name": "entry_18",
+      "offset": 225,
+      "size": 12,
+      "description": "Steamed Crab"
+    },
+    {
+      "name": "entry_19",
+      "offset": 238,
+      "size": 12,
+      "description": "Chess Knight"
+    },
+    {
+      "name": "entry_1a",
+      "offset": 251,
+      "size": 10,
+      "description": "Wizard Eye"
+    },
+    {
+      "name": "entry_1b",
+      "offset": 262,
+      "size": 6,
+      "description": "Howler"
+    },
+    {
+      "name": "entry_1c",
+      "offset": 269,
+      "size": 10,
+      "description": "Robin Foot"
+    },
+    {
+      "name": "entry_1d",
+      "offset": 280,
+      "size": 7,
+      "description": "LA Funk"
+    },
+    {
+      "name": "entry_1e",
+      "offset": 288,
+      "size": 9,
+      "description": "Grave Bat"
+    },
+    {
+      "name": "entry_1f",
+      "offset": 298,
+      "size": 8,
+      "description": "Werewolf"
+    },
+    {
+      "name": "entry_20",
+      "offset": 307,
+      "size": 9,
+      "description": "Shadow X3"
+    },
+    {
+      "name": "entry_21",
+      "offset": 317,
+      "size": 10,
+      "description": "Evil Sword"
+    },
+    {
+      "name": "entry_22",
+      "offset": 328,
+      "size": 10,
+      "description": "Tomato Man"
+    },
+    {
+      "name": "entry_23",
+      "offset": 339,
+      "size": 11,
+      "description": "Mystic Book"
+    },
+    {
+      "name": "entry_24",
+      "offset": 351,
+      "size": 12,
+      "description": "Sand Stinger"
+    },
+    {
+      "name": "entry_25",
+      "offset": 364,
+      "size": 11,
+      "description": "Mad Mallard"
+    },
+    {
+      "name": "entry_26",
+      "offset": 376,
+      "size": 8,
+      "description": "Emberman"
+    },
+    {
+      "name": "entry_27",
+      "offset": 385,
+      "size": 8,
+      "description": "Red Drop"
+    },
+    {
+      "name": "entry_28",
+      "offset": 394,
+      "size": 9,
+      "description": "Eggatrice"
+    },
+    {
+      "name": "entry_29",
+      "offset": 404,
+      "size": 8,
+      "description": "Bomb Bee"
+    },
+    {
+      "name": "entry_2a",
+      "offset": 413,
+      "size": 9,
+      "description": "Mushgloom"
+    },
+    {
+      "name": "entry_2b",
+      "offset": 423,
+      "size": 11,
+      "description": "Trap Flower"
+    },
+    {
+      "name": "entry_2c",
+      "offset": 435,
+      "size": 8,
+      "description": "Dinofish"
+    },
+    {
+      "name": "entry_2d",
+      "offset": 444,
+      "size": 9,
+      "description": "Mimic Box"
+    },
+    {
+      "name": "entry_2e",
+      "offset": 454,
+      "size": 9,
+      "description": "Shadow X1"
+    },
+    {
+      "name": "entry_2f",
+      "offset": 464,
+      "size": 13,
+      "description": "Kimono Wizard"
+    },
+    {
+      "name": "entry_30",
+      "offset": 478,
+      "size": 5,
+      "description": "Ghost"
+    },
+    {
+      "name": "entry_31",
+      "offset": 484,
+      "size": 13,
+      "description": "Metal Crawler"
+    },
+    {
+      "name": "entry_32",
+      "offset": 498,
+      "size": 11,
+      "description": "Spider Legs"
+    },
+    {
+      "name": "entry_33",
+      "offset": 510,
+      "size": 9,
+      "description": "Weepy Eye"
+    },
+    {
+      "name": "entry_34",
+      "offset": 520,
+      "size": 10,
+      "description": "Shellblast"
+    },
+    {
+      "name": "entry_35",
+      "offset": 531,
+      "size": 12,
+      "description": "Beast Zombie"
+    },
+    {
+      "name": "entry_36",
+      "offset": 544,
+      "size": 5,
+      "description": "Ghoul"
+    },
+    {
+      "name": "entry_37",
+      "offset": 550,
+      "size": 3,
+      "description": "Imp"
+    },
+    {
+      "name": "entry_38",
+      "offset": 554,
+      "size": 9,
+      "description": "Blue Drop"
+    },
+    {
+      "name": "entry_39",
+      "offset": 564,
+      "size": 9,
+      "description": "Marmablue"
+    },
+    {
+      "name": "entry_3a",
+      "offset": 574,
+      "size": 11,
+      "description": "Fierce Head"
+    },
+    {
+      "name": "entry_3b",
+      "offset": 586,
+      "size": 12,
+      "description": "Griffin Hand"
+    },
+    {
+      "name": "entry_3c",
+      "offset": 599,
+      "size": 8,
+      "description": "Needlion"
+    },
+    {
+      "name": "entry_3d",
+      "offset": 608,
+      "size": 10,
+      "description": "Metal Crab"
+    },
+    {
+      "name": "entry_3e",
+      "offset": 619,
+      "size": 11,
+      "description": "Armored Man"
+    },
+    {
+      "name": "entry_3f",
+      "offset": 631,
+      "size": 9,
+      "description": "Shadow X2"
+    },
+    {
+      "name": "entry_40",
+      "offset": 641,
+      "size": 12,
+      "description": "Eggplant Man"
+    },
+    {
+      "name": "entry_41",
+      "offset": 654,
+      "size": 12,
+      "description": "Captain Duck"
+    },
+    {
+      "name": "entry_42",
+      "offset": 667,
+      "size": 13,
+      "description": "Nitro Pumpkin"
+    },
+    {
+      "name": "entry_43",
+      "offset": 681,
+      "size": 9,
+      "description": "Turtlance"
+    },
+    {
+      "name": "entry_44",
+      "offset": 691,
+      "size": 7,
+      "description": "Tsunami"
+    },
+    {
+      "name": "entry_45",
+      "offset": 699,
+      "size": 8,
+      "description": "Basilisk"
+    },
+    {
+      "name": "entry_46",
+      "offset": 708,
+      "size": 7,
+      "description": "Gremlin"
+    },
+    {
+      "name": "entry_47",
+      "offset": 716,
+      "size": 9,
+      "description": "Steelpion"
+    },
+    {
+      "name": "entry_48",
+      "offset": 726,
+      "size": 10,
+      "description": "Dark Ninja"
+    },
+    {
+      "name": "entry_49",
+      "offset": 737,
+      "size": 7,
+      "description": "Whimper"
+    },
+    {
+      "name": "entry_4a",
+      "offset": 745,
+      "size": 10,
+      "description": "Heck Hound"
+    },
+    {
+      "name": "entry_4b",
+      "offset": 756,
+      "size": 10,
+      "description": "Fiend Head"
+    },
+    {
+      "name": "entry_4c",
+      "offset": 767,
+      "size": 13,
+      "description": "National Scar"
+    },
+    {
+      "name": "entry_4d",
+      "offset": 781,
+      "size": 12,
+      "description": "Dark Stalker"
+    },
+    {
+      "name": "entry_4e",
+      "offset": 794,
+      "size": 11,
+      "description": "Dark Knight"
+    },
+    {
+      "name": "entry_4f",
+      "offset": 806,
+      "size": 13,
+      "description": "Shape Shifter"
+    },
+    {
+      "name": "entry_50",
+      "offset": 820,
+      "size": 9,
+      "description": "Wolf Lord"
+    },
+    {
+      "name": "entry_51",
+      "offset": 830,
+      "size": 10,
+      "description": "Doom Sword"
+    },
+    {
+      "name": "entry_52",
+      "offset": 841,
+      "size": 10,
+      "description": "Terminator"
+    },
+    {
+      "name": "entry_53",
+      "offset": 852,
+      "size": 12,
+      "description": "Master Ninja"
+    },
+    {
+      "name": "entry_54",
+      "offset": 865,
+      "size": 1,
+      "description": "?"
+    },
+    {
+      "name": "entry_55",
+      "offset": 867,
+      "size": 11,
+      "description": "Crystal Orb"
+    },
+    {
+      "name": "entry_56",
+      "offset": 879,
+      "size": 14,
+      "description": "Treasure Chest"
+    },
+    {
+      "name": "entry_57",
+      "offset": 894,
+      "size": 10,
+      "description": "Mantis Ant"
+    },
+    {
+      "name": "entry_58",
+      "offset": 905,
+      "size": 9,
+      "description": "Wall Face"
+    },
+    {
+      "name": "entry_59",
+      "offset": 915,
+      "size": 10,
+      "description": "Tropicallo"
+    },
+    {
+      "name": "entry_5a",
+      "offset": 926,
+      "size": 8,
+      "description": "Minotaur"
+    },
+    {
+      "name": "entry_5b",
+      "offset": 935,
+      "size": 12,
+      "description": "Spikey Tiger"
+    },
+    {
+      "name": "entry_5c",
+      "offset": 948,
+      "size": 11,
+      "description": "Jabberwocky"
+    },
+    {
+      "name": "entry_5d",
+      "offset": 960,
+      "size": 11,
+      "description": "Spring Beak"
+    },
+    {
+      "name": "entry_5e",
+      "offset": 972,
+      "size": 11,
+      "description": "Frost Gigas"
+    },
+    {
+      "name": "entry_5f",
+      "offset": 984,
+      "size": 11,
+      "description": "Snap Dragon"
+    },
+    {
+      "name": "entry_60",
+      "offset": 996,
+      "size": 10,
+      "description": "Mech Rider"
+    },
+    {
+      "name": "entry_61",
+      "offset": 1007,
+      "size": 11,
+      "description": "Doom's Wall"
+    },
+    {
+      "name": "entry_62",
+      "offset": 1019,
+      "size": 7,
+      "description": "Vampire"
+    },
+    {
+      "name": "entry_63",
+      "offset": 1027,
+      "size": 12,
+      "description": "Metal Mantis"
+    },
+    {
+      "name": "entry_64",
+      "offset": 1040,
+      "size": 10,
+      "description": "Mech Rider"
+    },
+    {
+      "name": "entry_65",
+      "offset": 1051,
+      "size": 6,
+      "description": "Kilroy"
+    },
+    {
+      "name": "entry_66",
+      "offset": 1058,
+      "size": 11,
+      "description": "Gorgon Bull"
+    },
+    {
+      "name": "entry_67",
+      "offset": 1070,
+      "size": 8,
+      "description": "Brambler"
+    },
+    {
+      "name": "entry_68",
+      "offset": 1079,
+      "size": 11,
+      "description": "Boreal Face"
+    },
+    {
+      "name": "entry_69",
+      "offset": 1091,
+      "size": 11,
+      "description": "Great Viper"
+    },
+    {
+      "name": "entry_6a",
+      "offset": 1103,
+      "size": 10,
+      "description": "Lime Slime"
+    },
+    {
+      "name": "entry_6b",
+      "offset": 1114,
+      "size": 10,
+      "description": "Blue Spike"
+    },
+    {
+      "name": "entry_6c",
+      "offset": 1125,
+      "size": 13,
+      "description": "Chamber's Eye"
+    },
+    {
+      "name": "entry_6d",
+      "offset": 1139,
+      "size": 5,
+      "description": "Hydra"
+    },
+    {
+      "name": "entry_6e",
+      "offset": 1145,
+      "size": 12,
+      "description": "Aegagropilon"
+    },
+    {
+      "name": "entry_6f",
+      "offset": 1158,
+      "size": 5,
+      "description": "Hexas"
+    },
+    {
+      "name": "entry_70",
+      "offset": 1164,
+      "size": 10,
+      "description": "Kettle Kin"
+    },
+    {
+      "name": "entry_71",
+      "offset": 1175,
+      "size": 7,
+      "description": "Tonpole"
+    },
+    {
+      "name": "entry_72",
+      "offset": 1183,
+      "size": 10,
+      "description": "Mech Rider"
+    },
+    {
+      "name": "entry_73",
+      "offset": 1194,
+      "size": 11,
+      "description": "Snow Dragon"
+    },
+    {
+      "name": "entry_74",
+      "offset": 1206,
+      "size": 10,
+      "description": "Fire Gigas"
+    },
+    {
+      "name": "entry_75",
+      "offset": 1217,
+      "size": 10,
+      "description": "Red Dragon"
+    },
+    {
+      "name": "entry_76",
+      "offset": 1228,
+      "size": 8,
+      "description": "Axe Beak"
+    },
+    {
+      "name": "entry_77",
+      "offset": 1237,
+      "size": 11,
+      "description": "Blue Dragon"
+    },
+    {
+      "name": "entry_78",
+      "offset": 1249,
+      "size": 5,
+      "description": "Buffy"
+    },
+    {
+      "name": "entry_79",
+      "offset": 1255,
+      "size": 9,
+      "description": "Dark Lich"
+    },
+    {
+      "name": "entry_7a",
+      "offset": 1265,
+      "size": 13,
+      "description": "Biting Lizard"
+    },
+    {
+      "name": "entry_7b",
+      "offset": 1279,
+      "size": 11,
+      "description": "Dragon Worm"
+    },
+    {
+      "name": "entry_7c",
+      "offset": 1291,
+      "size": 11,
+      "description": "Dread Slime"
+    },
+    {
+      "name": "entry_7d",
+      "offset": 1303,
+      "size": 13,
+      "description": "Thunder Gigas"
+    },
+    {
+      "name": "entry_7e",
+      "offset": 1317,
+      "size": 10,
+      "description": "Doom's Eye"
+    },
+    {
+      "name": "entry_7f",
+      "offset": 1328,
+      "size": 10,
+      "description": "Mana Beast"
+    }
+  ],
+  "pointerTable": {
+    "address": "CA099E",
+    "count": 128,
+    "stride": 2
+  },
+  "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+  "anchors": {
+    "entry_01": 7,
+    "entry_02": 16,
+    "entry_04": 37,
+    "entry_06": 53,
+    "entry_07": 64,
+    "entry_0a": 91,
+    "entry_11": 155,
+    "entry_15": 192,
+    "entry_1d": 280,
+    "entry_20": 307,
+    "entry_23": 339,
+    "entry_2a": 413,
+    "entry_2e": 454,
+    "entry_2f": 464,
+    "entry_30": 478,
+    "entry_31": 484,
+    "entry_35": 531,
+    "entry_39": 564,
+    "entry_3b": 586,
+    "entry_3c": 599,
+    "entry_3d": 608,
+    "entry_3f": 631,
+    "entry_40": 641,
+    "entry_41": 654,
+    "entry_42": 667,
+    "entry_43": 681,
+    "entry_44": 691,
+    "entry_45": 699,
+    "entry_46": 708,
+    "entry_47": 716,
+    "entry_49": 737,
+    "entry_4a": 745,
+    "entry_4b": 756,
+    "entry_4c": 767,
+    "entry_4d": 781,
+    "entry_4e": 794,
+    "entry_4f": 806,
+    "entry_50": 820,
+    "entry_51": 830,
+    "entry_52": 841,
+    "entry_53": 852,
+    "entry_54": 865,
+    "entry_56": 879,
+    "entry_57": 894,
+    "entry_59": 915,
+    "entry_5f": 984,
+    "entry_66": 1058,
+    "entry_67": 1070,
+    "entry_6a": 1103,
+    "entry_6b": 1114,
+    "entry_6c": 1125,
+    "entry_6d": 1139,
+    "entry_6e": 1145,
+    "entry_6f": 1158,
+    "entry_70": 1164,
+    "entry_72": 1183,
+    "entry_73": 1194,
+    "entry_75": 1217,
+    "entry_76": 1228,
+    "entry_77": 1237,
+    "entry_78": 1249,
+    "entry_79": 1255,
+    "entry_7b": 1279,
+    "entry_7c": 1291,
+    "entry_7d": 1303,
+    "entry_7e": 1317,
+    "entry_7f": 1328
+  }
+}

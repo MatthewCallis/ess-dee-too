@@ -1,0 +1,84 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 341,
+  "sections": {
+    "objects": {
+      "address": 13160440,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13139615,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13142986,
+      "bytes": 4
+    }
+  },
+  "header": [
+    132,
+    28,
+    132,
+    5,
+    0,
+    0,
+    0,
+    15
+  ],
+  "entities": [
+    {
+      "variable": 16,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 20,
+      "y": 11,
+      "flags": 0,
+      "orientationAndLayer": 126,
+      "entity": 207,
+      "event": 807,
+      "interaction": 13,
+      "description": "Merchant (bar, inn and shop)"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 18,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 19,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1572,
+    2212
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "mandala.act2",
+    "phaseOrdinal": "75008684",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "mandala route, room 0155"
+}

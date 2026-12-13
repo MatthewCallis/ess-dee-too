@@ -1,0 +1,554 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 401,
+  "sections": {
+    "objects": {
+      "address": 13162384,
+      "bytes": 176
+    },
+    "assembly": {
+      "address": 13140662,
+      "bytes": 122
+    },
+    "triggers": {
+      "address": 13143498,
+      "bytes": 28
+    }
+  },
+  "header": [
+    137,
+    79,
+    137,
+    0,
+    104,
+    8,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 13,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 54,
+      "event": 1,
+      "interaction": 12,
+      "description": "Ghoul"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 15,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 54,
+      "event": 1,
+      "interaction": 12,
+      "description": "Ghoul"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 12,
+      "y": 78,
+      "flags": 0,
+      "orientationAndLayer": 200,
+      "entity": 54,
+      "event": 1,
+      "interaction": 12,
+      "description": "Ghoul"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 18,
+      "y": 78,
+      "flags": 0,
+      "orientationAndLayer": 136,
+      "entity": 54,
+      "event": 1,
+      "interaction": 12,
+      "description": "Ghoul"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 34,
+      "y": 78,
+      "flags": 0,
+      "orientationAndLayer": 200,
+      "entity": 28,
+      "event": 1,
+      "interaction": 12,
+      "description": "Robin Foot"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 40,
+      "y": 78,
+      "flags": 0,
+      "orientationAndLayer": 136,
+      "entity": 28,
+      "event": 1,
+      "interaction": 12,
+      "description": "Robin Foot"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 56,
+      "y": 78,
+      "flags": 0,
+      "orientationAndLayer": 200,
+      "entity": 54,
+      "event": 1,
+      "interaction": 12,
+      "description": "Ghoul"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 62,
+      "y": 78,
+      "flags": 0,
+      "orientationAndLayer": 136,
+      "entity": 54,
+      "event": 1,
+      "interaction": 12,
+      "description": "Ghoul"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 8,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 55,
+      "event": 1,
+      "interaction": 12,
+      "description": "Imp"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 9,
+      "y": 45,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 56,
+      "event": 1,
+      "interaction": 12,
+      "description": "Blue Drop"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 9,
+      "y": 47,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 56,
+      "event": 1,
+      "interaction": 12,
+      "description": "Blue Drop"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 72,
+      "y": 46,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 56,
+      "event": 1,
+      "interaction": 12,
+      "description": "Blue Drop"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 9,
+      "y": 47,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 8,
+      "event": 1,
+      "interaction": 12,
+      "description": "Green Drop"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 69,
+      "y": 50,
+      "flags": 0,
+      "orientationAndLayer": 200,
+      "entity": 39,
+      "event": 1,
+      "interaction": 12,
+      "description": "Red Drop"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 75,
+      "y": 50,
+      "flags": 0,
+      "orientationAndLayer": 136,
+      "entity": 8,
+      "event": 1,
+      "interaction": 12,
+      "description": "Green Drop"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 40,
+      "y": 45,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 30,
+      "event": 1,
+      "interaction": 12,
+      "description": "Grave Bat"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 40,
+      "y": 47,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 30,
+      "event": 1,
+      "interaction": 12,
+      "description": "Grave Bat"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 69,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 200,
+      "entity": 30,
+      "event": 1,
+      "interaction": 12,
+      "description": "Grave Bat"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 75,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 136,
+      "entity": 30,
+      "event": 1,
+      "interaction": 12,
+      "description": "Grave Bat"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 72,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 30,
+      "event": 1,
+      "interaction": 12,
+      "description": "Grave Bat"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 47,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 35,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mystic Book"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 90
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 90
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 90
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 90
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 611,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 612,
+      "x": 67,
+      "y": 7
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 612,
+      "x": 67,
+      "y": 35
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 613,
+      "x": 38,
+      "y": 35
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 617,
+      "x": 7,
+      "y": 7
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 613,
+      "x": 7,
+      "y": 35
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 593,
+      "x": 7,
+      "y": 69
+    }
+  ],
+  "triggers": [
+    2779,
+    2790,
+    2791,
+    2791,
+    2780,
+    2789,
+    2786,
+    2781,
+    2782,
+    2788,
+    2785,
+    2787,
+    2784,
+    2783
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "northtown-ruins-3.act2",
+    "phaseOrdinal": "42863064",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "northtown-ruins-3 route, room 0191"
+}

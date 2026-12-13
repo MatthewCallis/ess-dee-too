@@ -1,0 +1,111 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 24,
+  "sections": {
+    "objects": {
+      "address": 13145184,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13129044,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13124788,
+      "bytes": 6
+    }
+  },
+  "header": [
+    206,
+    209,
+    142,
+    4,
+    128,
+    2,
+    0,
+    57
+  ],
+  "entities": [
+    {
+      "variable": 150,
+      "minimum": 1,
+      "maximum": 15,
+      "x": 9,
+      "y": 27,
+      "flags": 64,
+      "orientationAndLayer": 80,
+      "entity": 183,
+      "event": 736,
+      "interaction": 12,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 150,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 9,
+      "y": 31,
+      "flags": 192,
+      "orientationAndLayer": 80,
+      "entity": 183,
+      "event": 736,
+      "interaction": 4,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 150,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 10,
+      "y": 31,
+      "flags": 192,
+      "orientationAndLayer": 80,
+      "entity": 183,
+      "event": 1264,
+      "interaction": 4,
+      "description": "Armored guard model"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 646,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 647,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1575,
+    2792,
+    2793
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "sage-event-tasnica.act2",
+    "phaseOrdinal": "47440348",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "sage event tasnica route, room 0018"
+}

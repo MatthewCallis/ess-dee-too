@@ -1,0 +1,161 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 369,
+  "sections": {
+    "objects": {
+      "address": 13161368,
+      "bytes": 56
+    },
+    "assembly": {
+      "address": 13140174,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13143216,
+      "bytes": 28
+    }
+  },
+  "header": [
+    215,
+    92,
+    151,
+    0,
+    96,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 8,
+      "y": 15,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 72,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Ninja"
+    },
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 20,
+      "y": 14,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 72,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Ninja"
+    },
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 26,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 72,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Ninja"
+    },
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 31,
+      "y": 15,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 72,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Ninja"
+    },
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 14,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 55,
+      "event": 1,
+      "interaction": 12,
+      "description": "Imp"
+    },
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 26,
+      "y": 9,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 55,
+      "event": 1,
+      "interaction": 12,
+      "description": "Imp"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 538,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 539,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2673,
+    2673,
+    2675,
+    2675,
+    2677,
+    2677,
+    2679,
+    2679,
+    2669,
+    2669,
+    2672,
+    2672,
+    2670,
+    2670
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "chest.act2",
+    "phaseOrdinal": "0",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "chest route, room 0171"
+}

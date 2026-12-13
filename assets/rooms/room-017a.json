@@ -1,0 +1,111 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 378,
+  "sections": {
+    "objects": {
+      "address": 13161720,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13140332,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13143310,
+      "bytes": 10
+    }
+  },
+  "header": [
+    207,
+    58,
+    143,
+    0,
+    0,
+    2,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 52,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 11,
+      "y": 23,
+      "flags": 192,
+      "orientationAndLayer": 128,
+      "entity": 211,
+      "event": 1785,
+      "interaction": 3
+    },
+    {
+      "variable": 52,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 15,
+      "y": 24,
+      "flags": 192,
+      "orientationAndLayer": 192,
+      "entity": 211,
+      "event": 1785,
+      "interaction": 3
+    },
+    {
+      "variable": 221,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 14,
+      "y": 11,
+      "flags": 192,
+      "orientationAndLayer": 0,
+      "entity": 235,
+      "event": 1677,
+      "interaction": 4,
+      "description": "Chest"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 573,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 574,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2887,
+    2887,
+    1752,
+    1752,
+    0
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "emporer-castle-2.act2",
+    "phaseOrdinal": "982541",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "emporer-castle-2 route, room 017A"
+}

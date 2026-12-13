@@ -1,0 +1,198 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 357,
+  "sections": {
+    "objects": {
+      "address": 13160960,
+      "bytes": 40
+    },
+    "assembly": {
+      "address": 13139912,
+      "bytes": 52
+    },
+    "triggers": {
+      "address": 13143108,
+      "bytes": 8
+    }
+  },
+  "header": [
+    207,
+    85,
+    143,
+    0,
+    32,
+    2,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 38,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 4,
+      "y": 15,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 9,
+      "event": 1,
+      "interaction": 12,
+      "description": "Specter"
+    },
+    {
+      "variable": 38,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 5,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 9,
+      "event": 1,
+      "interaction": 12,
+      "description": "Specter"
+    },
+    {
+      "variable": 38,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 10,
+      "y": 15,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 9,
+      "event": 1,
+      "interaction": 12,
+      "description": "Specter"
+    },
+    {
+      "variable": 38,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 9,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 9,
+      "event": 1,
+      "interaction": 12,
+      "description": "Specter"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 179,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 86,
+      "minimum": 0,
+      "maximum": 1,
+      "layout": 481,
+      "x": 15,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 86,
+      "minimum": 2,
+      "maximum": 15,
+      "layout": 479,
+      "x": 5,
+      "y": 3
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 481,
+      "x": 5,
+      "y": 13
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 481,
+      "x": 9,
+      "y": 13
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 481,
+      "x": 7,
+      "y": 18
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 180,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 86,
+      "minimum": 2,
+      "maximum": 15,
+      "layout": 480,
+      "x": 5,
+      "y": 3
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 482,
+      "x": 5,
+      "y": 13
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 482,
+      "x": 9,
+      "y": 13
+    }
+  ],
+  "triggers": [
+    2748,
+    1638,
+    1639,
+    2747
+  ],
+  "previewStory": {
+    "0": 1,
+    "86": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "ice-palace-room-1.act2",
+    "phaseOrdinal": "181660320",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "ice palace room 1 route, room 0165"
+}

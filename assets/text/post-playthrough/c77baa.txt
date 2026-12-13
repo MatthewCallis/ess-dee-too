@@ -1,0 +1,1 @@
+ENERGY ORB{raw:0}

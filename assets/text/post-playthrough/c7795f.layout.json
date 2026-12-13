@@ -1,0 +1,30 @@
+{
+  "format": "som-dialogue-script",
+  "version": 1,
+  "dictionaryHex": "858080949380898e8f959480818e8885859292858f8e8480bfbf8f9288818c8c8f808f978093c080858e85819488939480978081c8808192888980a38993818c8994808d9980819481838180ae888d858f8d8187808385848099968580828c85959380b187888c898f8f9385838b8f86859394c280848199878f",
+  "segments": [
+    {
+      "kind": "text",
+      "nativeHex": "aea9809da29ba8a19f80aea29f809cafaeaea9a8809badada3a1a8a79fa8aec080a59f9faa80aea29f809cafaeaea9a8809ea9b1a8c09ba89e7faaafada280aca3a1a2aec1a69fa0ae80a9a880aea29f809da9a8aeaca9a680aa9b9ebf80ac9fa69f9bad9f80aea980ad9faebf7faaafada280a680a9ac80acc69cafaeaea9a880aea9809da29ba8a19f80aea29f809da9a8aeaca9a6a69fac80aeb3aa9fbf7faaafada280adae9bacae80aea980ad9faebf8080aaafada280ad9fa69f9dae80aea9809fb2a3aebf"
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    }
+  ],
+  "cpuAddress": "C7795F",
+  "byteLength": 201,
+  "originalDeclaration": "MenuHelpTextButtonAssignment",
+  "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+  "textFields": [
+    {
+      "name": "text",
+      "offset": 0,
+      "size": 200
+    }
+  ],
+  "sources": [],
+  "anchors": {
+    "MenuHelpTextButtonAssignmentTerminator": 200
+  }
+}

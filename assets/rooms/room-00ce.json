@@ -1,0 +1,126 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 206,
+  "name": "Pure Land room $00CE",
+  "sections": {
+    "objects": {
+      "address": 13154976,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13134978,
+      "bytes": 22
+    },
+    "triggers": {
+      "address": 13126754,
+      "bytes": 8
+    }
+  },
+  "header": [
+    30,
+    182,
+    158,
+    0,
+    224,
+    21,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 17,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 48,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 21,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 48,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 17,
+      "y": 22,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 48,
+      "event": 1,
+      "interaction": 12
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 805,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 793,
+      "x": 13,
+      "y": 23
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 806,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 794,
+      "x": 16,
+      "y": 18
+    }
+  ],
+  "triggers": [
+    2938,
+    2938,
+    0,
+    0
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "snake-boss-2",
+    "ordinal": "150435216",
+    "scope": "Verified room header loader operand."
+  },
+  "notes": [
+    "Initial native BG1/BG2 at room origin with native display settings and backdrop color math. Omits actors, BG3, camera and live display effects."
+  ]
+}

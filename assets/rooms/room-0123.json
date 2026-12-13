@@ -1,0 +1,106 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 291,
+  "name": "Gnome dungeon - entrance orb room",
+  "header": [
+    138,
+    34,
+    138,
+    4,
+    64,
+    13,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 24,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 11,
+      "y": 16,
+      "flags": 192,
+      "orientationAndLayer": 0,
+      "entity": 85,
+      "event": 569,
+      "interaction": 0,
+      "description": "Crystal Orb"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 124,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 24,
+      "minimum": 2,
+      "maximum": 15,
+      "layout": 122,
+      "x": 6,
+      "y": 8
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 125,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 24,
+      "minimum": 2,
+      "maximum": 15,
+      "layout": 123,
+      "x": 6,
+      "y": 8
+    }
+  ],
+  "triggers": [
+    568,
+    2378,
+    2378,
+    2377,
+    2377
+  ],
+  "sections": {
+    "objects": {
+      "address": 13158768,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13138373,
+      "bytes": 22
+    },
+    "triggers": {
+      "address": 13127490,
+      "bytes": 10
+    }
+  },
+  "provenance": {
+    "kind": "native-directory-bounded-static-records",
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "locationDescription": "Room identity checked against the recorded route."
+  },
+  "notes": [
+    "Fixed native record budgets; record-count changes require relocation.",
+    "Trigger source admission does not establish a captured map state or visible actor.",
+    "Preview story values default to zero for this static view; no captured story state is implied."
+  ],
+  "previewStory": {
+    "0": 0,
+    "24": 0
+  }
+}

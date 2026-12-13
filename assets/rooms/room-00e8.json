@@ -1,0 +1,76 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 232,
+  "name": "Blue Dragon arena",
+  "sections": {
+    "objects": {
+      "address": 13155992,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13135473,
+      "bytes": 6
+    },
+    "triggers": {
+      "address": 13126992,
+      "bytes": 12
+    }
+  },
+  "header": [
+    17,
+    41,
+    17,
+    240,
+    46,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 70,
+      "minimum": 0,
+      "maximum": 5,
+      "x": 12,
+      "y": 16,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 119,
+      "event": 1527,
+      "interaction": 0
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 850,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    }
+  ],
+  "triggers": [
+    1512,
+    1512,
+    1512,
+    1512,
+    1512,
+    1512
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "session": "ab42cf41928d6c6ab59c1406cc8ef45b",
+    "ordinal": "42004438",
+    "scope": "Native room header-loader operand."
+  },
+  "notes": [
+    "Initial BG1/BG2 with native display settings and color math. Omits live actors, BG3, camera and fades."
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 407,
+  "sections": {
+    "objects": {
+      "address": 13163080,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13141284,
+      "bytes": 6
+    },
+    "triggers": {
+      "address": 13143638,
+      "bytes": 8
+    }
+  },
+  "header": [
+    137,
+    79,
+    73,
+    240,
+    46,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 14,
+      "y": 8,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 97,
+      "event": 1363,
+      "interaction": 12,
+      "description": "Doom's Wall"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 619,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    }
+  ],
+  "triggers": [
+    2836,
+    2837,
+    0,
+    0
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "northern-ruins-5.act2",
+    "phaseOrdinal": "14334585",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "northern-ruins-5 route, room 0197"
+}

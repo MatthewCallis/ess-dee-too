@@ -1,0 +1,215 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 287,
+  "name": "Dwarf village",
+  "sections": {
+    "objects": {
+      "address": 13158632,
+      "bytes": 64
+    },
+    "assembly": {
+      "address": 13138300,
+      "bytes": 32
+    },
+    "triggers": {
+      "address": 13127446,
+      "bytes": 32
+    }
+  },
+  "header": [
+    138,
+    70,
+    138,
+    5,
+    96,
+    0,
+    0,
+    62
+  ],
+  "entities": [
+    {
+      "variable": 27,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 23,
+      "y": 30,
+      "flags": 192,
+      "orientationAndLayer": 80,
+      "entity": 160,
+      "event": 869,
+      "interaction": 4,
+      "description": "Jema"
+    },
+    {
+      "variable": 21,
+      "minimum": 7,
+      "maximum": 15,
+      "x": 25,
+      "y": 33,
+      "flags": 192,
+      "orientationAndLayer": 96,
+      "entity": 155,
+      "event": 870,
+      "interaction": 4,
+      "description": "Dwarf Elder"
+    },
+    {
+      "variable": 20,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 25,
+      "y": 40,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 154,
+      "event": 448,
+      "interaction": 12,
+      "description": "Dwarf (shop clerk and village NPCs)"
+    },
+    {
+      "variable": 20,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 18,
+      "y": 37,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 154,
+      "event": 449,
+      "interaction": 12,
+      "description": "Dwarf (shop clerk and village NPCs)"
+    },
+    {
+      "variable": 20,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 29,
+      "y": 32,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 154,
+      "event": 450,
+      "interaction": 12,
+      "description": "Dwarf (shop clerk and village NPCs)"
+    },
+    {
+      "variable": 20,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 30,
+      "y": 19,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 154,
+      "event": 451,
+      "interaction": 12,
+      "description": "Dwarf (shop clerk and village NPCs)"
+    },
+    {
+      "variable": 20,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 14,
+      "y": 17,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 154,
+      "event": 452,
+      "interaction": 12,
+      "description": "Dwarf (shop clerk and village NPCs)"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 102,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 20,
+      "minimum": 0,
+      "maximum": 5,
+      "layout": 88,
+      "x": 0,
+      "y": 21
+    },
+    {
+      "layer": 1,
+      "variable": 20,
+      "minimum": 6,
+      "maximum": 15,
+      "layout": 88,
+      "x": 23,
+      "y": 21
+    },
+    {
+      "layer": 1,
+      "variable": 96,
+      "minimum": 4,
+      "maximum": 15,
+      "layout": 96,
+      "x": 23,
+      "y": 62
+    },
+    {
+      "layer": 1,
+      "variable": 27,
+      "minimum": 1,
+      "maximum": 5,
+      "layout": 203,
+      "x": 21,
+      "y": 34
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 103,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    440,
+    872,
+    2300,
+    2302,
+    2298,
+    2296,
+    2376,
+    2376,
+    1921,
+    1921,
+    1920,
+    1920,
+    2291,
+    2291,
+    2293,
+    2293
+  ],
+  "previewStory": {
+    "0": 0,
+    "20": 0,
+    "27": 0,
+    "96": 0
+  },
+  "provenance": {
+    "backfill": true,
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "evidence": []
+  },
+  "notes": [
+    "Fixed ROM extents: field edits only; record-count changes require relocation.",
+    "Preview uses initial native graphics and zero story values. Edit previewStory to inspect conditional placements.",
+    "Shared compressed layouts, pixel data and palettes remain separately owned ROM data."
+  ]
+}

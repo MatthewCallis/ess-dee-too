@@ -1,0 +1,1843 @@
+{
+  "format": "som-dialogue-script",
+  "version": 1,
+  "dictionaryHex": "858080949380898e8f959480818e8885859292858f8e8480bfbf8f9288818c8c8f808f978093c080858e85819488939480978081c8808192888980a38993818c8994808d9980819481838180ae888d858f8d8187808385848099968580828c85959380b187888c898f8f9385838b8f86859394c280848199878f",
+  "cpuAddress": "CAA705",
+  "byteLength": 3239,
+  "originalDeclarations": [],
+  "segments": [
+    {
+      "kind": "text",
+      "nativeHex": "7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a3a8a0a6a39daead809e9ba79ba19f80a9a880a3a8ad9f9daeadc0809f7fae9dbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80aaafaead809fa89fa7a39fad80aea980ada69f9faabf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ac9ba3ad9fad80a3a8ae9fa6a6a3a19fa89d9fc1b1a3ad9ea9a7bf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a3a8a0a6a39daead809e9ba79ba19f80a9a880a3a8ad9f9daeadc0809f7fae9dbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f809ba19ba3a8adae80ada6a3a79fadc1a6a3b49b7fac9eadbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80aaa9a3ada9a8ad809fa89fa7a39fadbf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f809ba19ba3a8adae809eac9ba1a9a8adbf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80aea29f80aea9aa80a1a6a9b09fc87f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ac9ba3ad9fad809ba1a3a6a3aeb3c19fb09b9e9f80c7bf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f809ba19ba3a8adae80ada6a3a79fadc1a6a3b49b7fac9eadbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a3a8a0a6a39daead809e9ba79ba19f80a9a880a3a8ad9f9daeadc0809f7fae9dbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f80a9a8809fb0a3a6c1a8a9a8c6a6a3b0a3a8a1807f9fa89fa7a39fadbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ac9ba3ad9fad80c780a9a0809daca3aea39d9ba680a2a3aeadbf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a3a89dac9f9bad9fad80adaeac9fa8a1aea280b780aaaeadbf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f809ba19ba3a8adae809eac9ba1a9a8adbf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80aea29f80aea9aa80adb1a9ac9ec87f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f809ba19ba3a8adae80aaa69ba8aeadc1a0a3ada27fbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a3a89dac9f9bad9fad809da9a8adaea3aeafaea3a9a8809cb380b780aa7faeadbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f809ba19ba3a8adae80aaa69ba8aeadc1a0a3ada27fbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a3a8a0a6a39daead809e9ba79ba19f80a9a880a3a8ad9f9daeadc0809f7fae9dbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80afad9f809ba19ba3a8adae809ba8a3a79ba6adc19ca3ac9eadc19c9f9b7fadaeadbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f809ba19ba3a8adae80aaa69ba8aeadc1a0a3ada27fbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a3a89dac9f9bad9fad80adaeac9fa8a1aea280ba80aaaeadbf7f7f7f7f80",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80aea29f80aea9aa809bb29fc87f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809c9ba6a6a9a9a8ad809fa89fa7a39fadbf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f809ba19ba3a8adae80ada6a3a79fadc1a6a3b49b7fac9eadbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809da9a8a0afad9fad809fa89fa7a39fadbf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80aaafaead809fa89fa7a39fad80aea980ada69f9faabf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a3a89dac9f9bad9fad80adaeac9fa8a1aea280b780aaaeadbf7f7f7f7f80",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f809ba19ba3a8adae809eac9ba1a9a8adbf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80aea29f80aea9aa80adaa9f9bacc87f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ada6a9b1ad809fa89fa7a39fad809ea9b1a8bf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ac9ba3ad9fad809ba1a3a6a3aeb3c19fb09b9e9f80c77f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f809ba19ba3a8adae80ada6a3a79fadc1a6a3b49b7fac9eadbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f80a9a8809fb0a3a6c1a8a9a8c6a6a3b0a3a8a1807f9fa89fa7a39fadbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a3a8a0a6a39daead809e9ba79ba19f80a9a880a3a8ad9f9daeadc0809f7fae9dbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "ada6a9b1ad809fa89fa7a39fad809ea9b1a8bf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a3a8a0a6a39daead809e9ba79ba19f80a9a880a3a8ad9f9daeadc0809f7fae9dbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80aea29f80aea9aa80b1a2a3aac87f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80afad9f809ba19ba3a8adae809ba8a3a79ba6adc19ca3ac9eadc19c9f9b7fadaeadbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809da9a8a0afad9fad809fa89fa7a39fadbf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f80a9a8809fb0a3a6c1a8a9a8c6a6a3b0a3a8a1807f9fa89fa7a39fadbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ac9ba3ad9fad80a3a8ae9fa6a6a3a19fa89d9fc1b1a3ad9ea9a7bf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809da9a8a0afad9fad809fa89fa7a39fadbf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ac9ba3ad9fad80c780a9a0809daca3aea39d9ba680a2a3aeadbf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80aea29f80aea9aa809ca9b1c87f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f809ba19ba3a8adae80ada6a3a79fadc1a6a3b49b7fac9eadbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ada6a9b1ad809fa89fa7a39fad809ea9b1a8bf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a3a8a0a6a39daead809e9ba79ba19f80a9a880a3a8ad9f9daeadc0809f7fae9dbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80aaa9a3ada9a8ad809fa89fa7a39fadbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f809ba19ba3a8adae80ada6a3a79fadc1a6a3b49b7fac9eadbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ac9ba3ad9fad80c780a9a0809daca3aea39d9ba680a2a3aeadbf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80aea29f80aea9aa809ca9a9a79fac9ba8a1c87f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80afad9f809ba19ba3a8adae809ba8a3a79ba6adc19ca3ac9eadc19c9f9b7fadaeadbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809c9ba6a6a9a9a8ad809fa89fa7a39fadbf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f80a9a8809fb0a3a6c1a8a9a8c6a6a3b0a3a8a1807f9fa89fa7a39fadbf7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809c9ba6a6a9a9a8ad809fa89fa7a39fadbf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ac9ba3ad9fad80a3a8ae9fa6a6a3a19fa89d9fc1b1a3ad9ea9a7bf7f7f7f7f80",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa0a09f9daea3b09f809ba19ba3a8adae809eac9ba1a9a8adbf7f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80aea29f80aea9aa80a49bb09fa6a3a8c87f7f7f7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809da9b09facad809fa89fa7a37f9fad80a3a880aca99da580ada6a39e9fbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ac9ba3a8ad80a49ba1a19f9e7f809ea39ba7a9a89ead80a9a8809fa89fa7a39fadbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a6a9b19facad809fb09b9e9f7f80c7809ba89e80ada6a9b1ad809baeae9b9da5bf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80b19f9baaa9a8ad80a19ba3a87f80aea29f80aaa9b19fac80aea980aa9faeaca3a0b3bf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ac9ba3ad9fad809fb09b9e9f7f80c7809ba89e80adaa9f9f9ead809baeae9b9da5bf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ac9ba3ad9fad809e9fa09fa87fad9fc19e9f9dac9f9bad9fad809e9ba79ba19fbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809d9bafad9fad809b80a0ac9f7f9fb4a3a8a180a39d9f80adaea9aca7bf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809b9da39e80ac9ba3a880a6a97fb19facad809fa89fa7b3c2ad809e9fa09fa8ad9fbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ae9ba59fad809bb19bb3809f7fa89fa7b3c2ad80a2aabf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80b19f9baaa9a8ad80a19ba3a87f80aea29f80aaa9b19fac80a9a080b19bae9facc8",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ac9f9da9b09facad80adae9b7faeafadbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ac9f9da9b09facad80a2aabf7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ad9fa89ead80a0a3ac9f9c9b7fa6a6ad809bae809fa89fa7a39fadbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809ba8809fb2aaa6a9ada3a9a87f80aca99da5ad80aea29f809fa89fa7a39fadbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a79ba1a79b809fa8a1afa6a07fad80aea29f809fa89fa7a39fadbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80b19f9baaa9a8ad80a19ba3a87f80aea29f80aaa9b19fac80a9a080a0a3ac9fc8",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ad9d9ba69ead809fa89fa7b37fc1a6a9b19facad809c9baeaea69f80aaa9b19facbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809b80b19ba6a680a9a080a0a37fac9f809fa8a1afa6a0ad80aea29f809fa89fa7a39fadbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80b1a3a89ec69cafaca8809e9b7fa79ba19fad80aea29f809fa89fa7a39fadbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80adaeaca3a59fad80aea29f807f9fa89fa7a39fad80b1a3aea280a6a3a1a2aea8a3a8a1bf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809da9a8a0afad9fad80aea29f7f809fa89fa7a39fadbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80b19f9baaa9a8ad80a19ba3a87f80aea29f80aaa9b19fac80a9a080b1a3a89ec8",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a6a9b19facad80b1a3ad9ea97fa7c19da9a8a0afad9fad809fa89fa7a39fadbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809e9fae9f9daead80aeac9baa7fadc19fa89fa7b3c2ad80b19f9ba580aaa9a3a8aebf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80aeac9ba8ada0a9aca7ad809f7fa89fa7b380aea980b19f9ba59fac80a69fb09fa6bf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ae9ba59fad809fa89fa7b3c27fad80a7aabf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a79ba59fad809fa89fa7b3c17fb3a9af809ea9809dafaca3a9afad80aea2a3a8a1adbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80b19f9baaa9a8ad80a19ba3a87f80aea29f80aaa9b19fac80aea980ae9ba59f80a2aac8",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ac9ba3ad9fad809c9baeaea67f9f80aaa9b19facbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ac9ba3ad9fad809daca3aea37f9d9ba680a2a3ae80c7bf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a6afa6a6ad809fa89fa7a39f7fad80aea980ada69f9faabf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a2a39e9e9fa8809fa89faca17fb380adaeaca3a59fad809fa89fa7a39fadbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ad9f9dac9fae7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ad9fa89ead80aea29f80ac9f7f9baa9fac80acafa8a8a3a8a1bf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80a79ba59fad809b809c9bacac7fa39fac80aea980b19bac9e80a9a0a080a79ba1a39dbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ad9f9dac9fae7f",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80b19bb09f80a9a0809e9baca57fa89fadad80a2a3aead80aea29f809fa89fa7a39fadbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fa89fa7b3c2ad809fa89fac7fa1b3809fb2aaa6a99e9fadbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80ad9faead809fa89fa7b3c2ad7f80a19bafa19f80aea980b5c1a29ba6aead80a79ba1a39dbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80b19f9baaa9a8ad80a19ba3a87f80aea29f80aaa9b19fac80a9a080a6a3a1a2aec8",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "809fb0a3a680a0a99f80a2a3ae7f80b1a3aea280aaafac9f80a6a3a1a2aebf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80aaaca9ae9f9daea3a9a880a07faca9a780b19f9baaa9a8809baeae9b9da5adbf",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    }
+  ],
+  "textFields": [
+    {
+      "name": "entry_00",
+      "offset": 0,
+      "size": 4,
+      "description": "\n\n\n\n"
+    },
+    {
+      "name": "entry_01",
+      "offset": 5,
+      "size": 37,
+      "description": " INFLICTS DAMAGE ON INSECTS, E\nTC.\n\n\n"
+    },
+    {
+      "name": "entry_02",
+      "offset": 43,
+      "size": 27,
+      "description": " PUTS ENEMIES TO SLEEP.\n\n\n\n"
+    },
+    {
+      "name": "entry_03",
+      "offset": 71,
+      "size": 32,
+      "description": " RAISES INTELLIGENCE/WISDOM.\n\n\n\n"
+    },
+    {
+      "name": "entry_04",
+      "offset": 104,
+      "size": 37,
+      "description": " INFLICTS DAMAGE ON INSECTS, E\nTC.\n\n\n"
+    },
+    {
+      "name": "entry_05",
+      "offset": 142,
+      "size": 38,
+      "description": " EFFECTIVE AGAINST SLIMES/LIZA\nRDS.\n\n\n"
+    },
+    {
+      "name": "entry_06",
+      "offset": 181,
+      "size": 21,
+      "description": " POISONS ENEMIES.\n\n\n\n"
+    },
+    {
+      "name": "entry_07",
+      "offset": 203,
+      "size": 31,
+      "description": " EFFECTIVE AGAINST DRAGONS.\n\n\n\n"
+    },
+    {
+      "name": "entry_08",
+      "offset": 235,
+      "size": 19,
+      "description": " THE TOP GLOVE!\n\n\n\n"
+    },
+    {
+      "name": "entry_09",
+      "offset": 255,
+      "size": 4,
+      "description": "\n\n\n\n"
+    },
+    {
+      "name": "entry_0a",
+      "offset": 260,
+      "size": 28,
+      "description": " RAISES AGILITY/EVADE %.\n\n\n\n"
+    },
+    {
+      "name": "entry_0b",
+      "offset": 289,
+      "size": 38,
+      "description": " EFFECTIVE AGAINST SLIMES/LIZA\nRDS.\n\n\n"
+    },
+    {
+      "name": "entry_0c",
+      "offset": 328,
+      "size": 37,
+      "description": " INFLICTS DAMAGE ON INSECTS, E\nTC.\n\n\n"
+    },
+    {
+      "name": "entry_0d",
+      "offset": 366,
+      "size": 42,
+      "description": " EFFECTIVE ON EVIL/NON-LIVING \nENEMIES.\n\n\n"
+    },
+    {
+      "name": "entry_0e",
+      "offset": 409,
+      "size": 31,
+      "description": " RAISES % OF CRITICAL HITS.\n\n\n\n"
+    },
+    {
+      "name": "entry_0f",
+      "offset": 441,
+      "size": 30,
+      "description": " INCREASES STRENGTH 2 PTS.\n\n\n\n"
+    },
+    {
+      "name": "entry_10",
+      "offset": 472,
+      "size": 31,
+      "description": " EFFECTIVE AGAINST DRAGONS.\n\n\n\n"
+    },
+    {
+      "name": "entry_11",
+      "offset": 504,
+      "size": 19,
+      "description": " THE TOP SWORD!\n\n\n\n"
+    },
+    {
+      "name": "entry_12",
+      "offset": 524,
+      "size": 4,
+      "description": "\n\n\n\n"
+    },
+    {
+      "name": "entry_13",
+      "offset": 529,
+      "size": 35,
+      "description": " EFFECTIVE AGAINST PLANTS/FISH\n.\n\n\n"
+    },
+    {
+      "name": "entry_14",
+      "offset": 565,
+      "size": 37,
+      "description": " INCREASES CONSTITUTION BY 2 P\nTS.\n\n\n"
+    },
+    {
+      "name": "entry_15",
+      "offset": 603,
+      "size": 35,
+      "description": " EFFECTIVE AGAINST PLANTS/FISH\n.\n\n\n"
+    },
+    {
+      "name": "entry_16",
+      "offset": 639,
+      "size": 37,
+      "description": " INFLICTS DAMAGE ON INSECTS, E\nTC.\n\n\n"
+    },
+    {
+      "name": "entry_17",
+      "offset": 677,
+      "size": 38,
+      "description": " USE AGAINST ANIMALS/BIRDS/BEA\nSTS.\n\n\n"
+    },
+    {
+      "name": "entry_18",
+      "offset": 716,
+      "size": 35,
+      "description": " EFFECTIVE AGAINST PLANTS/FISH\n.\n\n\n"
+    },
+    {
+      "name": "entry_19",
+      "offset": 752,
+      "size": 31,
+      "description": " INCREASES STRENGTH 5 PTS.\n\n\n\n "
+    },
+    {
+      "name": "entry_1a",
+      "offset": 784,
+      "size": 17,
+      "description": " THE TOP AXE!\n\n\n\n"
+    },
+    {
+      "name": "entry_1b",
+      "offset": 802,
+      "size": 4,
+      "description": "\n\n\n\n"
+    },
+    {
+      "name": "entry_1c",
+      "offset": 807,
+      "size": 4,
+      "description": "\n\n\n\n"
+    },
+    {
+      "name": "entry_1d",
+      "offset": 812,
+      "size": 22,
+      "description": " BALLOONS ENEMIES.\n\n\n\n"
+    },
+    {
+      "name": "entry_1e",
+      "offset": 835,
+      "size": 38,
+      "description": " EFFECTIVE AGAINST SLIMES/LIZA\nRDS.\n\n\n"
+    },
+    {
+      "name": "entry_1f",
+      "offset": 874,
+      "size": 22,
+      "description": " CONFUSES ENEMIES.\n\n\n\n"
+    },
+    {
+      "name": "entry_20",
+      "offset": 897,
+      "size": 27,
+      "description": " PUTS ENEMIES TO SLEEP.\n\n\n\n"
+    },
+    {
+      "name": "entry_21",
+      "offset": 925,
+      "size": 31,
+      "description": " INCREASES STRENGTH 2 PTS.\n\n\n\n "
+    },
+    {
+      "name": "entry_22",
+      "offset": 957,
+      "size": 31,
+      "description": " EFFECTIVE AGAINST DRAGONS.\n\n\n\n"
+    },
+    {
+      "name": "entry_23",
+      "offset": 989,
+      "size": 19,
+      "description": " THE TOP SPEAR!\n\n\n\n"
+    },
+    {
+      "name": "entry_24",
+      "offset": 1009,
+      "size": 4,
+      "description": "\n\n\n\n"
+    },
+    {
+      "name": "entry_25",
+      "offset": 1014,
+      "size": 24,
+      "description": " SLOWS ENEMIES DOWN.\n\n\n\n"
+    },
+    {
+      "name": "entry_26",
+      "offset": 1039,
+      "size": 27,
+      "description": " RAISES AGILITY/EVADE %\n\n\n\n"
+    },
+    {
+      "name": "entry_27",
+      "offset": 1067,
+      "size": 38,
+      "description": " EFFECTIVE AGAINST SLIMES/LIZA\nRDS.\n\n\n"
+    },
+    {
+      "name": "entry_28",
+      "offset": 1106,
+      "size": 42,
+      "description": " EFFECTIVE ON EVIL/NON-LIVING \nENEMIES.\n\n\n"
+    },
+    {
+      "name": "entry_29",
+      "offset": 1149,
+      "size": 37,
+      "description": " INFLICTS DAMAGE ON INSECTS, E\nTC.\n\n\n"
+    },
+    {
+      "name": "entry_2a",
+      "offset": 1187,
+      "size": 23,
+      "description": "SLOWS ENEMIES DOWN.\n\n\n\n"
+    },
+    {
+      "name": "entry_2b",
+      "offset": 1211,
+      "size": 37,
+      "description": " INFLICTS DAMAGE ON INSECTS, E\nTC.\n\n\n"
+    },
+    {
+      "name": "entry_2c",
+      "offset": 1249,
+      "size": 18,
+      "description": " THE TOP WHIP!\n\n\n\n"
+    },
+    {
+      "name": "entry_2d",
+      "offset": 1268,
+      "size": 4,
+      "description": "\n\n\n\n"
+    },
+    {
+      "name": "entry_2e",
+      "offset": 1273,
+      "size": 4,
+      "description": "\n\n\n\n"
+    },
+    {
+      "name": "entry_2f",
+      "offset": 1278,
+      "size": 38,
+      "description": " USE AGAINST ANIMALS/BIRDS/BEA\nSTS.\n\n\n"
+    },
+    {
+      "name": "entry_30",
+      "offset": 1317,
+      "size": 22,
+      "description": " CONFUSES ENEMIES.\n\n\n\n"
+    },
+    {
+      "name": "entry_31",
+      "offset": 1340,
+      "size": 42,
+      "description": " EFFECTIVE ON EVIL/NON-LIVING \nENEMIES.\n\n\n"
+    },
+    {
+      "name": "entry_32",
+      "offset": 1383,
+      "size": 32,
+      "description": " RAISES INTELLIGENCE/WISDOM.\n\n\n\n"
+    },
+    {
+      "name": "entry_33",
+      "offset": 1416,
+      "size": 22,
+      "description": " CONFUSES ENEMIES.\n\n\n\n"
+    },
+    {
+      "name": "entry_34",
+      "offset": 1439,
+      "size": 31,
+      "description": " RAISES % OF CRITICAL HITS.\n\n\n\n"
+    },
+    {
+      "name": "entry_35",
+      "offset": 1471,
+      "size": 17,
+      "description": " THE TOP BOW!\n\n\n\n"
+    },
+    {
+      "name": "entry_36",
+      "offset": 1489,
+      "size": 4,
+      "description": "\n\n\n\n"
+    },
+    {
+      "name": "entry_37",
+      "offset": 1494,
+      "size": 38,
+      "description": " EFFECTIVE AGAINST SLIMES/LIZA\nRDS.\n\n\n"
+    },
+    {
+      "name": "entry_38",
+      "offset": 1533,
+      "size": 24,
+      "description": " SLOWS ENEMIES DOWN.\n\n\n\n"
+    },
+    {
+      "name": "entry_39",
+      "offset": 1558,
+      "size": 4,
+      "description": "\n\n\n\n"
+    },
+    {
+      "name": "entry_3a",
+      "offset": 1563,
+      "size": 37,
+      "description": " INFLICTS DAMAGE ON INSECTS, E\nTC.\n\n\n"
+    },
+    {
+      "name": "entry_3b",
+      "offset": 1601,
+      "size": 20,
+      "description": " POISONS ENEMIES.\n\n\n"
+    },
+    {
+      "name": "entry_3c",
+      "offset": 1622,
+      "size": 38,
+      "description": " EFFECTIVE AGAINST SLIMES/LIZA\nRDS.\n\n\n"
+    },
+    {
+      "name": "entry_3d",
+      "offset": 1661,
+      "size": 31,
+      "description": " RAISES % OF CRITICAL HITS.\n\n\n\n"
+    },
+    {
+      "name": "entry_3e",
+      "offset": 1693,
+      "size": 23,
+      "description": " THE TOP BOOMERANG!\n\n\n\n"
+    },
+    {
+      "name": "entry_3f",
+      "offset": 1717,
+      "size": 4,
+      "description": "\n\n\n\n"
+    },
+    {
+      "name": "entry_40",
+      "offset": 1722,
+      "size": 4,
+      "description": "\n\n\n\n"
+    },
+    {
+      "name": "entry_41",
+      "offset": 1727,
+      "size": 38,
+      "description": " USE AGAINST ANIMALS/BIRDS/BEA\nSTS.\n\n\n"
+    },
+    {
+      "name": "entry_42",
+      "offset": 1766,
+      "size": 22,
+      "description": " BALLOONS ENEMIES.\n\n\n\n"
+    },
+    {
+      "name": "entry_43",
+      "offset": 1789,
+      "size": 42,
+      "description": " EFFECTIVE ON EVIL/NON-LIVING \nENEMIES.\n\n\n"
+    },
+    {
+      "name": "entry_44",
+      "offset": 1832,
+      "size": 22,
+      "description": " BALLOONS ENEMIES.\n\n\n\n"
+    },
+    {
+      "name": "entry_45",
+      "offset": 1855,
+      "size": 33,
+      "description": " RAISES INTELLIGENCE/WISDOM.\n\n\n\n "
+    },
+    {
+      "name": "entry_46",
+      "offset": 1889,
+      "size": 31,
+      "description": " EFFECTIVE AGAINST DRAGONS.\n\n\n\n"
+    },
+    {
+      "name": "entry_47",
+      "offset": 1921,
+      "size": 21,
+      "description": " THE TOP JAVELIN!\n\n\n\n"
+    },
+    {
+      "name": "entry_48",
+      "offset": 1943,
+      "size": 31,
+      "description": " COVERS ENEMI\nES IN ROCK SLIDE."
+    },
+    {
+      "name": "entry_49",
+      "offset": 1975,
+      "size": 35,
+      "description": " RAINS JAGGED\n DIAMONDS ON ENEMIES."
+    },
+    {
+      "name": "entry_4a",
+      "offset": 2011,
+      "size": 34,
+      "description": " LOWERS EVADE\n % AND SLOWS ATTACK."
+    },
+    {
+      "name": "entry_4b",
+      "offset": 2046,
+      "size": 36,
+      "description": " WEAPONS GAIN\n THE POWER TO PETRIFY."
+    },
+    {
+      "name": "entry_4c",
+      "offset": 2083,
+      "size": 35,
+      "description": " RAISES EVADE\n % AND SPEEDS ATTACK."
+    },
+    {
+      "name": "entry_4d",
+      "offset": 2119,
+      "size": 34,
+      "description": " RAISES DEFEN\nSE/DECREASES DAMAGE."
+    },
+    {
+      "name": "entry_4e",
+      "offset": 2154,
+      "size": 30,
+      "description": " CAUSES A FRE\nEZING ICE STORM."
+    },
+    {
+      "name": "entry_4f",
+      "offset": 2185,
+      "size": 35,
+      "description": " ACID RAIN LO\nWERS ENEMY'S DEFENSE."
+    },
+    {
+      "name": "entry_50",
+      "offset": 2221,
+      "size": 24,
+      "description": " TAKES AWAY E\nNEMY'S HP."
+    },
+    {
+      "name": "entry_51",
+      "offset": 2246,
+      "size": 34,
+      "description": " WEAPONS GAIN\n THE POWER OF WATER!"
+    },
+    {
+      "name": "entry_52",
+      "offset": 2281,
+      "size": 18,
+      "description": " RECOVERS STA\nTUS."
+    },
+    {
+      "name": "entry_53",
+      "offset": 2300,
+      "size": 14,
+      "description": " RECOVERS HP.\n"
+    },
+    {
+      "name": "entry_54",
+      "offset": 2315,
+      "size": 29,
+      "description": " SENDS FIREBA\nLLS AT ENEMIES."
+    },
+    {
+      "name": "entry_55",
+      "offset": 2345,
+      "size": 33,
+      "description": " AN EXPLOSION\n ROCKS THE ENEMIES."
+    },
+    {
+      "name": "entry_56",
+      "offset": 2379,
+      "size": 28,
+      "description": " MAGMA ENGULF\nS THE ENEMIES."
+    },
+    {
+      "name": "entry_57",
+      "offset": 2408,
+      "size": 33,
+      "description": " WEAPONS GAIN\n THE POWER OF FIRE!"
+    },
+    {
+      "name": "entry_58",
+      "offset": 2442,
+      "size": 35,
+      "description": " SCALDS ENEMY\n/LOWERS BATTLE POWER."
+    },
+    {
+      "name": "entry_59",
+      "offset": 2478,
+      "size": 37,
+      "description": " A WALL OF FI\nRE ENGULFS THE ENEMIES."
+    },
+    {
+      "name": "entry_5a",
+      "offset": 2516,
+      "size": 32,
+      "description": " WIND-BURN DA\nMAGES THE ENEMIES."
+    },
+    {
+      "name": "entry_5b",
+      "offset": 2549,
+      "size": 37,
+      "description": " STRIKES THE \nENEMIES WITH LIGHTNING."
+    },
+    {
+      "name": "entry_5c",
+      "offset": 2587,
+      "size": 23,
+      "description": " CONFUSES THE\n ENEMIES."
+    },
+    {
+      "name": "entry_5d",
+      "offset": 2611,
+      "size": 33,
+      "description": " WEAPONS GAIN\n THE POWER OF WIND!"
+    },
+    {
+      "name": "entry_5e",
+      "offset": 2645,
+      "size": 33,
+      "description": " LOWERS WISDO\nM/CONFUSES ENEMIES."
+    },
+    {
+      "name": "entry_5f",
+      "offset": 2679,
+      "size": 35,
+      "description": " DETECTS TRAP\nS/ENEMY'S WEAK POINT."
+    },
+    {
+      "name": "entry_60",
+      "offset": 2715,
+      "size": 35,
+      "description": " TRANSFORMS E\nNEMY TO WEAKER LEVEL."
+    },
+    {
+      "name": "entry_61",
+      "offset": 2751,
+      "size": 19,
+      "description": " TAKES ENEMY'\nS MP."
+    },
+    {
+      "name": "entry_62",
+      "offset": 2771,
+      "size": 36,
+      "description": " MAKES ENEMY/\nYOU DO CURIOUS THINGS."
+    },
+    {
+      "name": "entry_63",
+      "offset": 2808,
+      "size": 36,
+      "description": " WEAPONS GAIN\n THE POWER TO TAKE HP!"
+    },
+    {
+      "name": "entry_64",
+      "offset": 2845,
+      "size": 22,
+      "description": " RAISES BATTL\nE POWER."
+    },
+    {
+      "name": "entry_65",
+      "offset": 2868,
+      "size": 24,
+      "description": " RAISES CRITI\nCAL HIT %."
+    },
+    {
+      "name": "entry_66",
+      "offset": 2893,
+      "size": 25,
+      "description": " LULLS ENEMIE\nS TO SLEEP."
+    },
+    {
+      "name": "entry_67",
+      "offset": 2919,
+      "size": 32,
+      "description": " HIDDEN ENERG\nY STRIKES ENEMIES."
+    },
+    {
+      "name": "entry_68",
+      "offset": 2952,
+      "size": 8,
+      "description": " SECRET\n"
+    },
+    {
+      "name": "entry_69",
+      "offset": 2961,
+      "size": 27,
+      "description": " SENDS THE RE\nAPER RUNNING."
+    },
+    {
+      "name": "entry_6a",
+      "offset": 2989,
+      "size": 36,
+      "description": " MAKES A BARR\nIER TO WARD OFF MAGIC."
+    },
+    {
+      "name": "entry_6b",
+      "offset": 3026,
+      "size": 8,
+      "description": " SECRET\n"
+    },
+    {
+      "name": "entry_6c",
+      "offset": 3035,
+      "size": 36,
+      "description": " WAVE OF DARK\nNESS HITS THE ENEMIES."
+    },
+    {
+      "name": "entry_6d",
+      "offset": 3072,
+      "size": 26,
+      "description": " ENEMY'S ENER\nGY EXPLODES."
+    },
+    {
+      "name": "entry_6e",
+      "offset": 3099,
+      "size": 38,
+      "description": " SETS ENEMY'S\n GAUGE TO 0/HALTS MAGIC."
+    },
+    {
+      "name": "entry_6f",
+      "offset": 3138,
+      "size": 34,
+      "description": " WEAPONS GAIN\n THE POWER OF LIGHT!"
+    },
+    {
+      "name": "entry_70",
+      "offset": 3173,
+      "size": 31,
+      "description": " EVIL FOE HIT\n WITH PURE LIGHT."
+    },
+    {
+      "name": "entry_71",
+      "offset": 3205,
+      "size": 33,
+      "description": " PROTECTION F\nROM WEAPON ATTACKS."
+    }
+  ],
+  "pointerTable": {
+    "address": "CA0A9E",
+    "count": 114,
+    "stride": 2
+  },
+  "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+  "anchors": {
+    "entry_01": 5,
+    "entry_02": 43,
+    "entry_03": 71,
+    "entry_04": 104,
+    "entry_05": 142,
+    "entry_06": 181,
+    "entry_07": 203,
+    "entry_08": 235,
+    "entry_09": 255,
+    "entry_0a": 260,
+    "entry_0b": 289,
+    "entry_0c": 328,
+    "entry_0d": 366,
+    "entry_0e": 409,
+    "entry_0f": 441,
+    "entry_10": 472,
+    "entry_11": 504,
+    "entry_12": 524,
+    "entry_13": 529,
+    "entry_14": 565,
+    "entry_15": 603,
+    "entry_16": 639,
+    "entry_17": 677,
+    "entry_18": 716,
+    "entry_19": 752,
+    "entry_1a": 784,
+    "entry_1b": 802,
+    "entry_1c": 807,
+    "entry_1d": 812,
+    "entry_1e": 835,
+    "entry_1f": 874,
+    "entry_20": 897,
+    "entry_21": 925,
+    "entry_22": 957,
+    "entry_23": 989,
+    "entry_24": 1009,
+    "entry_25": 1014,
+    "entry_26": 1039,
+    "entry_27": 1067,
+    "entry_28": 1106,
+    "entry_29": 1149,
+    "entry_2a": 1187,
+    "entry_2b": 1211,
+    "entry_2c": 1249,
+    "entry_2d": 1268,
+    "entry_2e": 1273,
+    "entry_2f": 1278,
+    "entry_30": 1317,
+    "entry_31": 1340,
+    "entry_32": 1383,
+    "entry_33": 1416,
+    "entry_34": 1439,
+    "entry_35": 1471,
+    "entry_36": 1489,
+    "entry_37": 1494,
+    "entry_38": 1533,
+    "entry_39": 1558,
+    "entry_3a": 1563,
+    "entry_3b": 1601,
+    "entry_3c": 1622,
+    "entry_3d": 1661,
+    "entry_3e": 1693,
+    "entry_3f": 1717,
+    "entry_40": 1722,
+    "entry_41": 1727,
+    "entry_42": 1766,
+    "entry_43": 1789,
+    "entry_44": 1832,
+    "entry_45": 1855,
+    "entry_46": 1889,
+    "entry_47": 1921,
+    "entry_48": 1943,
+    "entry_49": 1975,
+    "entry_4a": 2011,
+    "entry_4b": 2046,
+    "entry_4c": 2083,
+    "entry_4d": 2119,
+    "entry_4e": 2154,
+    "entry_4f": 2185,
+    "entry_50": 2221,
+    "entry_51": 2246,
+    "entry_52": 2281,
+    "entry_53": 2300,
+    "entry_54": 2315,
+    "entry_55": 2345,
+    "entry_56": 2379,
+    "entry_57": 2408,
+    "entry_58": 2442,
+    "entry_59": 2478,
+    "entry_5a": 2516,
+    "entry_5b": 2549,
+    "entry_5c": 2587,
+    "entry_5d": 2611,
+    "entry_5e": 2645,
+    "entry_5f": 2679,
+    "entry_60": 2715,
+    "entry_61": 2751,
+    "entry_62": 2771,
+    "entry_63": 2808,
+    "entry_64": 2845,
+    "entry_65": 2868,
+    "entry_66": 2893,
+    "entry_67": 2919,
+    "entry_68": 2952,
+    "entry_69": 2961,
+    "entry_6a": 2989,
+    "entry_6b": 3026,
+    "entry_6c": 3035,
+    "entry_6d": 3072,
+    "entry_6e": 3099,
+    "entry_6f": 3138,
+    "entry_70": 3173,
+    "entry_71": 3205
+  }
+}

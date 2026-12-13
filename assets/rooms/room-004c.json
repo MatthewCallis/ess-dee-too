@@ -1,0 +1,374 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 76,
+  "sections": {
+    "objects": {
+      "address": 13149120,
+      "bytes": 136
+    },
+    "assembly": {
+      "address": 13130404,
+      "bytes": 62
+    },
+    "triggers": {
+      "address": 13125472,
+      "bytes": 14
+    }
+  },
+  "header": [
+    141,
+    165,
+    141,
+    4,
+    128,
+    1,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 21,
+      "y": 29,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 22,
+      "y": 34,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 18,
+      "y": 52,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 12,
+      "y": 55,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 27,
+      "y": 38,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 31,
+      "y": 38,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 27,
+      "event": 1,
+      "interaction": 12,
+      "description": "Howler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 10,
+      "y": 18,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 52,
+      "event": 1,
+      "interaction": 12,
+      "description": "Shellblast"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 25,
+      "y": 53,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 52,
+      "event": 1,
+      "interaction": 12,
+      "description": "Shellblast"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 38,
+      "y": 52,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 52,
+      "event": 1,
+      "interaction": 12,
+      "description": "Shellblast"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 33,
+      "y": 49,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 52,
+      "event": 1,
+      "interaction": 12,
+      "description": "Shellblast"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 38,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 52,
+      "event": 1,
+      "interaction": 12,
+      "description": "Shellblast"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 31,
+      "y": 18,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 52,
+      "event": 1,
+      "interaction": 12,
+      "description": "Shellblast"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 10,
+      "y": 23,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 29,
+      "event": 1,
+      "interaction": 12,
+      "description": "LA Funk"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 15,
+      "y": 41,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 29,
+      "event": 1,
+      "interaction": 12,
+      "description": "LA Funk"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 45,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 29,
+      "event": 1,
+      "interaction": 12,
+      "description": "LA Funk"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 35,
+      "y": 33,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 29,
+      "event": 1,
+      "interaction": 12,
+      "description": "LA Funk"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 425,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 397,
+      "x": 14,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 397,
+      "x": 34,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 427,
+      "x": 33,
+      "y": 55
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 403,
+      "x": 34,
+      "y": 40
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 404,
+      "x": 22,
+      "y": 16
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 426,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 400,
+      "x": 14,
+      "y": 0
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 400,
+      "x": 34,
+      "y": 0
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 428,
+      "x": 33,
+      "y": 55
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 409,
+      "x": 34,
+      "y": 40
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 410,
+      "x": 22,
+      "y": 16
+    }
+  ],
+  "triggers": [
+    1587,
+    2563,
+    2563,
+    2565,
+    2565,
+    898,
+    898
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "post-boss-village.act2",
+    "phaseOrdinal": "145673571",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "post boss village route, room 004C"
+}

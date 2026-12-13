@@ -1,0 +1,204 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 103,
+  "sections": {
+    "objects": {
+      "address": 13150792,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13131538,
+      "bytes": 82
+    },
+    "triggers": {
+      "address": 13125854,
+      "bytes": 0
+    }
+  },
+  "header": [
+    214,
+    227,
+    150,
+    0,
+    0,
+    1,
+    0,
+    19
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 24,
+      "y": 29,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 161,
+      "event": 0,
+      "interaction": 0
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 41,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 241,
+      "x": 16,
+      "y": 23
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 241,
+      "x": 19,
+      "y": 21
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 241,
+      "x": 19,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 241,
+      "x": 26,
+      "y": 21
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 241,
+      "x": 26,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 241,
+      "x": 29,
+      "y": 23
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 240,
+      "x": 16,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 240,
+      "x": 19,
+      "y": 27
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 240,
+      "x": 26,
+      "y": 27
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 240,
+      "x": 29,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 239,
+      "x": 15,
+      "y": 33
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 239,
+      "x": 18,
+      "y": 35
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 239,
+      "x": 28,
+      "y": 35
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 239,
+      "x": 31,
+      "y": 33
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 42,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [],
+  "previewStory": {
+    "0": 0
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "beast.act2",
+    "phaseOrdinal": "969871619",
+    "sourceKind": "Native ROM records with captured room-word/story context."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ]
+}

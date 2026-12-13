@@ -1,0 +1,124 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 102,
+  "sections": {
+    "objects": {
+      "address": 13150752,
+      "bytes": 40
+    },
+    "assembly": {
+      "address": 13131521,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13125854,
+      "bytes": 0
+    }
+  },
+  "header": [
+    192,
+    24,
+    128,
+    0,
+    0,
+    0,
+    0,
+    75
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 18,
+      "y": 25,
+      "flags": 192,
+      "orientationAndLayer": 128,
+      "entity": 192,
+      "event": 0,
+      "interaction": 0
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 18,
+      "y": 23,
+      "flags": 192,
+      "orientationAndLayer": 144,
+      "entity": 193,
+      "event": 0,
+      "interaction": 0
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 19,
+      "y": 24,
+      "flags": 192,
+      "orientationAndLayer": 160,
+      "entity": 201,
+      "event": 0,
+      "interaction": 0
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 19,
+      "y": 26,
+      "flags": 192,
+      "orientationAndLayer": 176,
+      "entity": 200,
+      "event": 0,
+      "interaction": 0
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 14,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 16,
+      "minimum": 6,
+      "maximum": 15,
+      "layout": 13,
+      "x": 29,
+      "y": 28
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 15,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [],
+  "previewStory": {
+    "0": 0,
+    "16": 11
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "beast.act2",
+    "phaseOrdinal": "984459082",
+    "sourceKind": "Native ROM records with captured room-word/story context."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 240,
+  "sections": {
+    "objects": {
+      "address": 13156112,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13135570,
+      "bytes": 207
+    },
+    "triggers": {
+      "address": 13127050,
+      "bytes": 14
+    }
+  },
+  "header": [
+    215,
+    219,
+    151,
+    0,
+    96,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 43,
+      "minimum": 3,
+      "maximum": 3,
+      "x": 16,
+      "y": 19,
+      "flags": 192,
+      "orientationAndLayer": 0,
+      "entity": 85,
+      "event": 1742,
+      "interaction": 0,
+      "description": "Crystal Orb"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 693,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 709,
+      "x": 7,
+      "y": 14
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 709,
+      "x": 11,
+      "y": 14
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 709,
+      "x": 15,
+      "y": 14
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 709,
+      "x": 19,
+      "y": 14
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 709,
+      "x": 23,
+      "y": 14
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 709,
+      "x": 23,
+      "y": 19
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 709,
+      "x": 7,
+      "y": 19
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 709,
+      "x": 11,
+      "y": 19
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 709,
+      "x": 19,
+      "y": 19
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 709,
+      "x": 7,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 709,
+      "x": 11,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 709,
+      "x": 19,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 709,
+      "x": 23,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 3,
+      "maximum": 3,
+      "layout": 696,
+      "x": 7,
+      "y": 14
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 3,
+      "maximum": 3,
+      "layout": 696,
+      "x": 11,
+      "y": 14
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 3,
+      "maximum": 3,
+      "layout": 696,
+      "x": 15,
+      "y": 14
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 3,
+      "maximum": 3,
+      "layout": 696,
+      "x": 19,
+      "y": 14
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 3,
+      "maximum": 3,
+      "layout": 696,
+      "x": 23,
+      "y": 14
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 3,
+      "maximum": 3,
+      "layout": 696,
+      "x": 23,
+      "y": 19
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 3,
+      "maximum": 3,
+      "layout": 696,
+      "x": 7,
+      "y": 19
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 3,
+      "maximum": 3,
+      "layout": 696,
+      "x": 11,
+      "y": 19
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 3,
+      "maximum": 3,
+      "layout": 696,
+      "x": 19,
+      "y": 19
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 3,
+      "maximum": 3,
+      "layout": 696,
+      "x": 7,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 3,
+      "maximum": 3,
+      "layout": 696,
+      "x": 11,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 3,
+      "maximum": 15,
+      "layout": 696,
+      "x": 19,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 3,
+      "maximum": 15,
+      "layout": 696,
+      "x": 23,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 0,
+      "maximum": 3,
+      "layout": 698,
+      "x": 36,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 4,
+      "maximum": 15,
+      "layout": 698,
+      "x": 21,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 3,
+      "maximum": 4,
+      "layout": 416,
+      "x": 15,
+      "y": 23
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 5,
+      "maximum": 15,
+      "layout": 416,
+      "x": 36,
+      "y": 23
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 5,
+      "maximum": 15,
+      "layout": 699,
+      "x": 14,
+      "y": 22
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 8,
+      "maximum": 15,
+      "layout": 703,
+      "x": 14,
+      "y": 21
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 9,
+      "maximum": 15,
+      "layout": 704,
+      "x": 14,
+      "y": 18
+    },
+    {
+      "layer": 1,
+      "variable": 43,
+      "minimum": 10,
+      "maximum": 15,
+      "layout": 706,
+      "x": 14,
+      "y": 15
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 694,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 43,
+      "minimum": 5,
+      "maximum": 15,
+      "layout": 700,
+      "x": 14,
+      "y": 18
+    },
+    {
+      "layer": 2,
+      "variable": 43,
+      "minimum": 6,
+      "maximum": 15,
+      "layout": 701,
+      "x": 14,
+      "y": 20
+    },
+    {
+      "layer": 2,
+      "variable": 43,
+      "minimum": 7,
+      "maximum": 15,
+      "layout": 702,
+      "x": 14,
+      "y": 22
+    },
+    {
+      "layer": 2,
+      "variable": 43,
+      "minimum": 9,
+      "maximum": 15,
+      "layout": 705,
+      "x": 15,
+      "y": 22
+    },
+    {
+      "layer": 2,
+      "variable": 43,
+      "minimum": 10,
+      "maximum": 15,
+      "layout": 707,
+      "x": 14,
+      "y": 19
+    }
+  ],
+  "triggers": [
+    2385,
+    2385,
+    1741,
+    1743,
+    1743,
+    2344,
+    2344
+  ],
+  "previewStory": {
+    "0": 1,
+    "43": 2
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "fire-palace-3.act2",
+    "phaseOrdinal": "83088496",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "fire-palace-3 route, room 00F0"
+}

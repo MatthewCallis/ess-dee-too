@@ -1,0 +1,143 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 161,
+  "name": "Pandora ruins first enemy hall",
+  "sections": {
+    "objects": {
+      "address": 13153488,
+      "bytes": 48
+    },
+    "assembly": {
+      "address": 13133780,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13126516,
+      "bytes": 28
+    }
+  },
+  "header": [
+    137,
+    33,
+    137,
+    4,
+    96,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 18,
+      "y": 18,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 34,
+      "event": 1,
+      "interaction": 12,
+      "description": "Tomato Man"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 12,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 200,
+      "entity": 18,
+      "event": 1,
+      "interaction": 12,
+      "description": "Zombie"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 26,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 136,
+      "entity": 18,
+      "event": 1,
+      "interaction": 12,
+      "description": "Zombie"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 7,
+      "y": 44,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 25,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chess Knight"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 14,
+      "y": 44,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 25,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chess Knight"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 211,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 212,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    351,
+    2081,
+    2082,
+    2083,
+    2084,
+    2085,
+    2085,
+    2085,
+    2085,
+    2109,
+    2109,
+    2108,
+    2108,
+    2108
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

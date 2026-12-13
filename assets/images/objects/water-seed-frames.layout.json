@@ -1,0 +1,1256 @@
+{
+  "version": 1,
+  "width": 288,
+  "height": 150,
+  "paletteRefs": [
+    "C82A22"
+  ],
+  "guideIndex": 16,
+  "frames": [
+    {
+      "id": "SEED-DF-F03",
+      "name": "Seed, angled face without outline.",
+      "bounds": [
+        0,
+        0,
+        71,
+        43
+      ],
+      "origin": [
+        12,
+        44
+      ],
+      "blocks": [
+        {
+          "x": -4,
+          "y": -24,
+          "flipX": false,
+          "priority": false,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14445376,
+            14445408,
+            14445440,
+            14445472
+          ]
+        }
+      ],
+      "nativeFrame": {
+        "address": 13793309,
+        "end": 13793314,
+        "bytes": [
+          1,
+          195,
+          192,
+          104,
+          124
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -4,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 12
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": 4,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 13
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -4,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 14
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": 4,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 15
+        }
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "WaterPalaceFrameD2781D",
+        "kind": "established-comment"
+      }
+    },
+    {
+      "id": "FE-DF-F00-GDC69C0-PC82A22",
+      "name": "Seed, front seam and blue outline.",
+      "blocks": [
+        {
+          "x": -4,
+          "y": -24,
+          "flipX": false,
+          "priority": false,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14444992,
+            14445024,
+            14445056,
+            14445088
+          ],
+          "nativeFrame": {
+            "address": 13793294,
+            "end": 13793299,
+            "bytes": [
+              1,
+              3,
+              192,
+              104,
+              124
+            ]
+          }
+        }
+      ],
+      "nativeFrame": {
+        "address": 13793294,
+        "end": 13793299,
+        "bytes": [
+          1,
+          3,
+          192,
+          104,
+          124
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -4,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 0
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": 4,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 1
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -4,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 2
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": 4,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 3
+        }
+      ],
+      "paletteGroup": 0,
+      "captureEvidence": [
+        {
+          "capture": "fire-palace-5",
+          "frame": "FE-DF-F00",
+          "ordinal": "11314678"
+        }
+      ],
+      "bounds": [
+        72,
+        0,
+        71,
+        43
+      ],
+      "origin": [
+        84,
+        44
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "FrameD2780E",
+        "kind": "established-comment"
+      }
+    },
+    {
+      "id": "FE-DF-F01-GDC69C0-PC82A22",
+      "name": "Seed, broad face and blue outline.",
+      "blocks": [
+        {
+          "x": -4,
+          "y": -24,
+          "flipX": false,
+          "priority": false,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14445120,
+            14445152,
+            14445184,
+            14445216
+          ],
+          "nativeFrame": {
+            "address": 13793299,
+            "end": 13793304,
+            "bytes": [
+              1,
+              67,
+              192,
+              104,
+              124
+            ]
+          }
+        }
+      ],
+      "nativeFrame": {
+        "address": 13793299,
+        "end": 13793304,
+        "bytes": [
+          1,
+          67,
+          192,
+          104,
+          124
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -4,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 4
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": 4,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 5
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -4,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 6
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": 4,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 7
+        }
+      ],
+      "paletteGroup": 0,
+      "captureEvidence": [
+        {
+          "capture": "fire-palace-5",
+          "frame": "FE-DF-F01",
+          "ordinal": "11455000"
+        }
+      ],
+      "bounds": [
+        144,
+        0,
+        71,
+        43
+      ],
+      "origin": [
+        156,
+        44
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "FrameD27813",
+        "kind": "established-comment"
+      }
+    },
+    {
+      "id": "FE-DF-F02-GDC69C0-PC82A22",
+      "name": "Seed, angled face and blue outline.",
+      "blocks": [
+        {
+          "x": -4,
+          "y": -24,
+          "flipX": false,
+          "priority": false,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14445248,
+            14445280,
+            14445312,
+            14445344
+          ],
+          "nativeFrame": {
+            "address": 13793304,
+            "end": 13793309,
+            "bytes": [
+              1,
+              131,
+              192,
+              104,
+              124
+            ]
+          }
+        }
+      ],
+      "nativeFrame": {
+        "address": 13793304,
+        "end": 13793309,
+        "bytes": [
+          1,
+          131,
+          192,
+          104,
+          124
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -4,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 8
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": 4,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 9
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -4,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 10
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": 4,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 11
+        }
+      ],
+      "paletteGroup": 0,
+      "captureEvidence": [
+        {
+          "capture": "fire-palace-5",
+          "frame": "FE-DF-F02",
+          "ordinal": "11595376"
+        }
+      ],
+      "bounds": [
+        216,
+        0,
+        71,
+        43
+      ],
+      "origin": [
+        228,
+        44
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "FrameD27818",
+        "kind": "established-comment"
+      }
+    },
+    {
+      "id": "FE-DF-F04-GDC69C0-PC82A22",
+      "name": "Seed, side seam and blue outline.",
+      "blocks": [
+        {
+          "x": -4,
+          "y": -24,
+          "flipX": true,
+          "priority": false,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14445120,
+            14445152,
+            14445184,
+            14445216
+          ],
+          "nativeFrame": {
+            "address": 13793314,
+            "end": 13793319,
+            "bytes": [
+              1,
+              67,
+              192,
+              104,
+              252
+            ]
+          }
+        }
+      ],
+      "nativeFrame": {
+        "address": 13793314,
+        "end": 13793319,
+        "bytes": [
+          1,
+          67,
+          192,
+          104,
+          252
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": 4,
+          "y": -24,
+          "flipX": true,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 4
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -4,
+          "y": -24,
+          "flipX": true,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 5
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": 4,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 6
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -4,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "water-seed-tiles",
+          "tile": 7
+        }
+      ],
+      "paletteGroup": 0,
+      "captureEvidence": [
+        {
+          "capture": "fire-palace-5",
+          "frame": "FE-DF-F04",
+          "ordinal": "11735885"
+        }
+      ],
+      "bounds": [
+        0,
+        44,
+        71,
+        43
+      ],
+      "origin": [
+        12,
+        88
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "FrameD27822",
+        "kind": "established-comment"
+      }
+    }
+  ],
+  "segments": {
+    "water-seed-tiles": {
+      "romAddress": "DC69C0",
+      "palette": 0,
+      "tileAtlas": {
+        "bounds": [
+          4,
+          108,
+          160,
+          10
+        ],
+        "columns": 16,
+        "step": 10,
+        "sourceOnly": []
+      },
+      "tiles": [
+        {
+          "x": 4,
+          "y": 108
+        },
+        {
+          "x": 14,
+          "y": 108
+        },
+        {
+          "x": 24,
+          "y": 108
+        },
+        {
+          "x": 34,
+          "y": 108
+        },
+        {
+          "x": 44,
+          "y": 108
+        },
+        {
+          "x": 54,
+          "y": 108
+        },
+        {
+          "x": 64,
+          "y": 108
+        },
+        {
+          "x": 74,
+          "y": 108
+        },
+        {
+          "x": 84,
+          "y": 108
+        },
+        {
+          "x": 94,
+          "y": 108
+        },
+        {
+          "x": 104,
+          "y": 108
+        },
+        {
+          "x": 114,
+          "y": 108
+        },
+        {
+          "x": 124,
+          "y": 108
+        },
+        {
+          "x": 134,
+          "y": 108
+        },
+        {
+          "x": 144,
+          "y": 108
+        },
+        {
+          "x": 154,
+          "y": 108
+        }
+      ]
+    }
+  },
+  "tileSources": "native-strip",
+  "frameAliases": [
+    {
+      "frame": "SEED-DF-F03",
+      "record": {
+        "id": "FE-DF-F03-GDC69C0-PC82A22",
+        "name": "FE-DF-F03",
+        "blocks": [
+          {
+            "x": -4,
+            "y": -24,
+            "flipX": false,
+            "priority": false,
+            "id": "block-0",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14445376,
+              14445408,
+              14445440,
+              14445472
+            ],
+            "nativeFrame": {
+              "address": 13793309,
+              "end": 13793314,
+              "bytes": [
+                1,
+                195,
+                192,
+                104,
+                124
+              ]
+            }
+          }
+        ],
+        "nativeFrame": {
+          "address": 13793309,
+          "end": 13793314,
+          "bytes": [
+            1,
+            195,
+            192,
+            104,
+            124
+          ]
+        },
+        "placements": [
+          {
+            "id": "block-0:tile-0",
+            "block": "block-0",
+            "quadrant": 0,
+            "x": -4,
+            "y": -24,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 12
+          },
+          {
+            "id": "block-0:tile-1",
+            "block": "block-0",
+            "quadrant": 1,
+            "x": 4,
+            "y": -24,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 13
+          },
+          {
+            "id": "block-0:tile-2",
+            "block": "block-0",
+            "quadrant": 2,
+            "x": -4,
+            "y": -16,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 14
+          },
+          {
+            "id": "block-0:tile-3",
+            "block": "block-0",
+            "quadrant": 3,
+            "x": 4,
+            "y": -16,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 15
+          }
+        ],
+        "paletteGroup": 0,
+        "captureEvidence": [
+          {
+            "capture": "fire-palace-5",
+            "frame": "FE-DF-F03",
+            "ordinal": "5099567"
+          }
+        ]
+      },
+      "paletteRefs": [
+        "C82A22"
+      ]
+    },
+    {
+      "frame": "FE-DF-F00-GDC69C0-PC82A22",
+      "record": {
+        "id": "PL-DF-F00-GDC69C0-PC82A22",
+        "name": "PL-DF-F00",
+        "blocks": [
+          {
+            "x": -4,
+            "y": -24,
+            "flipX": false,
+            "priority": false,
+            "id": "block-0",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14444992,
+              14445024,
+              14445056,
+              14445088
+            ],
+            "nativeFrame": {
+              "address": 13793294,
+              "end": 13793299,
+              "bytes": [
+                1,
+                3,
+                192,
+                104,
+                124
+              ]
+            }
+          }
+        ],
+        "nativeFrame": {
+          "address": 13793294,
+          "end": 13793299,
+          "bytes": [
+            1,
+            3,
+            192,
+            104,
+            124
+          ]
+        },
+        "placements": [
+          {
+            "id": "block-0:tile-0",
+            "block": "block-0",
+            "quadrant": 0,
+            "x": -4,
+            "y": -24,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 0
+          },
+          {
+            "id": "block-0:tile-1",
+            "block": "block-0",
+            "quadrant": 1,
+            "x": 4,
+            "y": -24,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 1
+          },
+          {
+            "id": "block-0:tile-2",
+            "block": "block-0",
+            "quadrant": 2,
+            "x": -4,
+            "y": -16,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 2
+          },
+          {
+            "id": "block-0:tile-3",
+            "block": "block-0",
+            "quadrant": 3,
+            "x": 4,
+            "y": -16,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 3
+          }
+        ],
+        "paletteGroup": 0,
+        "captureEvidence": [
+          {
+            "capture": "pre-pure-land",
+            "frame": "PL-DF-F00",
+            "ordinal": "40316524"
+          }
+        ]
+      },
+      "paletteRefs": [
+        "C82A22"
+      ]
+    },
+    {
+      "frame": "FE-DF-F01-GDC69C0-PC82A22",
+      "record": {
+        "id": "PL-DF-F01-GDC69C0-PC82A22",
+        "name": "PL-DF-F01",
+        "blocks": [
+          {
+            "x": -4,
+            "y": -24,
+            "flipX": false,
+            "priority": false,
+            "id": "block-0",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14445120,
+              14445152,
+              14445184,
+              14445216
+            ],
+            "nativeFrame": {
+              "address": 13793299,
+              "end": 13793304,
+              "bytes": [
+                1,
+                67,
+                192,
+                104,
+                124
+              ]
+            }
+          }
+        ],
+        "nativeFrame": {
+          "address": 13793299,
+          "end": 13793304,
+          "bytes": [
+            1,
+            67,
+            192,
+            104,
+            124
+          ]
+        },
+        "placements": [
+          {
+            "id": "block-0:tile-0",
+            "block": "block-0",
+            "quadrant": 0,
+            "x": -4,
+            "y": -24,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 4
+          },
+          {
+            "id": "block-0:tile-1",
+            "block": "block-0",
+            "quadrant": 1,
+            "x": 4,
+            "y": -24,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 5
+          },
+          {
+            "id": "block-0:tile-2",
+            "block": "block-0",
+            "quadrant": 2,
+            "x": -4,
+            "y": -16,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 6
+          },
+          {
+            "id": "block-0:tile-3",
+            "block": "block-0",
+            "quadrant": 3,
+            "x": 4,
+            "y": -16,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 7
+          }
+        ],
+        "paletteGroup": 0,
+        "captureEvidence": [
+          {
+            "capture": "pre-pure-land",
+            "frame": "PL-DF-F01",
+            "ordinal": "40457131"
+          }
+        ]
+      },
+      "paletteRefs": [
+        "C82A22"
+      ]
+    },
+    {
+      "frame": "FE-DF-F02-GDC69C0-PC82A22",
+      "record": {
+        "id": "PL-DF-F02-GDC69C0-PC82A22",
+        "name": "PL-DF-F02",
+        "blocks": [
+          {
+            "x": -4,
+            "y": -24,
+            "flipX": false,
+            "priority": false,
+            "id": "block-0",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14445248,
+              14445280,
+              14445312,
+              14445344
+            ],
+            "nativeFrame": {
+              "address": 13793304,
+              "end": 13793309,
+              "bytes": [
+                1,
+                131,
+                192,
+                104,
+                124
+              ]
+            }
+          }
+        ],
+        "nativeFrame": {
+          "address": 13793304,
+          "end": 13793309,
+          "bytes": [
+            1,
+            131,
+            192,
+            104,
+            124
+          ]
+        },
+        "placements": [
+          {
+            "id": "block-0:tile-0",
+            "block": "block-0",
+            "quadrant": 0,
+            "x": -4,
+            "y": -24,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 8
+          },
+          {
+            "id": "block-0:tile-1",
+            "block": "block-0",
+            "quadrant": 1,
+            "x": 4,
+            "y": -24,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 9
+          },
+          {
+            "id": "block-0:tile-2",
+            "block": "block-0",
+            "quadrant": 2,
+            "x": -4,
+            "y": -16,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 10
+          },
+          {
+            "id": "block-0:tile-3",
+            "block": "block-0",
+            "quadrant": 3,
+            "x": 4,
+            "y": -16,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 11
+          }
+        ],
+        "paletteGroup": 0,
+        "captureEvidence": [
+          {
+            "capture": "pre-pure-land",
+            "frame": "PL-DF-F02",
+            "ordinal": "40595919"
+          }
+        ]
+      },
+      "paletteRefs": [
+        "C82A22"
+      ]
+    },
+    {
+      "frame": "SEED-DF-F03",
+      "record": {
+        "id": "PL-DF-F03-GDC69C0-PC82A22",
+        "name": "PL-DF-F03",
+        "blocks": [
+          {
+            "x": -4,
+            "y": -24,
+            "flipX": false,
+            "priority": false,
+            "id": "block-0",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14445376,
+              14445408,
+              14445440,
+              14445472
+            ],
+            "nativeFrame": {
+              "address": 13793309,
+              "end": 13793314,
+              "bytes": [
+                1,
+                195,
+                192,
+                104,
+                124
+              ]
+            }
+          }
+        ],
+        "nativeFrame": {
+          "address": 13793309,
+          "end": 13793314,
+          "bytes": [
+            1,
+            195,
+            192,
+            104,
+            124
+          ]
+        },
+        "placements": [
+          {
+            "id": "block-0:tile-0",
+            "block": "block-0",
+            "quadrant": 0,
+            "x": -4,
+            "y": -24,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 12
+          },
+          {
+            "id": "block-0:tile-1",
+            "block": "block-0",
+            "quadrant": 1,
+            "x": 4,
+            "y": -24,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 13
+          },
+          {
+            "id": "block-0:tile-2",
+            "block": "block-0",
+            "quadrant": 2,
+            "x": -4,
+            "y": -16,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 14
+          },
+          {
+            "id": "block-0:tile-3",
+            "block": "block-0",
+            "quadrant": 3,
+            "x": 4,
+            "y": -16,
+            "flipX": false,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 15
+          }
+        ],
+        "paletteGroup": 0,
+        "captureEvidence": [
+          {
+            "capture": "pre-pure-land",
+            "frame": "PL-DF-F03",
+            "ordinal": "42459326"
+          }
+        ]
+      },
+      "paletteRefs": [
+        "C82A22"
+      ]
+    },
+    {
+      "frame": "FE-DF-F04-GDC69C0-PC82A22",
+      "record": {
+        "id": "PL-DF-F04-GDC69C0-PC82A22",
+        "name": "PL-DF-F04",
+        "blocks": [
+          {
+            "x": -4,
+            "y": -24,
+            "flipX": true,
+            "priority": false,
+            "id": "block-0",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14445120,
+              14445152,
+              14445184,
+              14445216
+            ],
+            "nativeFrame": {
+              "address": 13793314,
+              "end": 13793319,
+              "bytes": [
+                1,
+                67,
+                192,
+                104,
+                252
+              ]
+            }
+          }
+        ],
+        "nativeFrame": {
+          "address": 13793314,
+          "end": 13793319,
+          "bytes": [
+            1,
+            67,
+            192,
+            104,
+            252
+          ]
+        },
+        "placements": [
+          {
+            "id": "block-0:tile-0",
+            "block": "block-0",
+            "quadrant": 0,
+            "x": 4,
+            "y": -24,
+            "flipX": true,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 4
+          },
+          {
+            "id": "block-0:tile-1",
+            "block": "block-0",
+            "quadrant": 1,
+            "x": -4,
+            "y": -24,
+            "flipX": true,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 5
+          },
+          {
+            "id": "block-0:tile-2",
+            "block": "block-0",
+            "quadrant": 2,
+            "x": 4,
+            "y": -16,
+            "flipX": true,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 6
+          },
+          {
+            "id": "block-0:tile-3",
+            "block": "block-0",
+            "quadrant": 3,
+            "x": -4,
+            "y": -16,
+            "flipX": true,
+            "flipY": false,
+            "segment": "water-seed-tiles",
+            "tile": 7
+          }
+        ],
+        "paletteGroup": 0,
+        "captureEvidence": [
+          {
+            "capture": "pre-pure-land",
+            "frame": "PL-DF-F04",
+            "ordinal": "40734806"
+          }
+        ]
+      },
+      "paletteRefs": [
+        "C82A22"
+      ]
+    }
+  ]
+}

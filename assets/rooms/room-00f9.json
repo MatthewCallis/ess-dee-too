@@ -1,0 +1,944 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 249,
+  "name": "Mana Fortress second interior floor",
+  "sections": {
+    "objects": {
+      "address": 13156536,
+      "bytes": 336
+    },
+    "assembly": {
+      "address": 13137386,
+      "bytes": 222
+    },
+    "triggers": {
+      "address": 13127148,
+      "bytes": 10
+    }
+  },
+  "header": [
+    21,
+    173,
+    149,
+    5,
+    0,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 65,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 67,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 49,
+      "y": 23,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 67,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 12,
+      "y": 55,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 67,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 24,
+      "y": 55,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 67,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 63,
+      "y": 59,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 75,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 47,
+      "y": 59,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 75,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 49,
+      "y": 36,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 75,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 68,
+      "y": 64,
+      "flags": 0,
+      "orientationAndLayer": 128,
+      "entity": 77,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 52,
+      "y": 63,
+      "flags": 0,
+      "orientationAndLayer": 128,
+      "entity": 77,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 6,
+      "y": 38,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 77,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 13,
+      "y": 39,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 77,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 33,
+      "y": 36,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 74,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 9,
+      "y": 83,
+      "flags": 0,
+      "orientationAndLayer": 192,
+      "entity": 74,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 22,
+      "y": 83,
+      "flags": 0,
+      "orientationAndLayer": 128,
+      "entity": 74,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 36,
+      "y": 68,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 80,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 21,
+      "y": 68,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 80,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 10,
+      "y": 71,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 80,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 41,
+      "y": 36,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 80,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 63,
+      "y": 79,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 68,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 65,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 68,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 58,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 68,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 43,
+      "y": 13,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 68,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 51,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 68,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 12,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 65,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 20,
+      "y": 14,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 65,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 52,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 57,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 34,
+      "y": 56,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 76,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 66,
+      "y": 83,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 79,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 60,
+      "y": 83,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 79,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 34,
+      "y": 42,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 79,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 8,
+      "y": 66,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 79,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 11,
+      "y": 66,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 79,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 29,
+      "y": 68,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 79,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 67,
+      "y": 13,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 69,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 36,
+      "y": 84,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 49,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 30,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 49,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 37,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 49,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 33,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 61,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 41,
+      "y": 84,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 61,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 47,
+      "y": 84,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 73,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 25,
+      "y": 15,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 73,
+      "event": 1,
+      "interaction": 12
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 841,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 14,
+      "y": 76
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 16,
+      "y": 76
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 27,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 29,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 9,
+      "y": 44
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 17,
+      "y": 44
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 21,
+      "y": 44
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 7,
+      "y": 27
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 9,
+      "y": 27
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 17,
+      "y": 27
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 19,
+      "y": 27
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 38,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 33,
+      "y": 5
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 28,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 25,
+      "y": 8
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 21,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 17,
+      "y": 5
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 13,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 9,
+      "y": 5
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 38,
+      "y": 27
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 41,
+      "y": 28
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 44,
+      "y": 27
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 43,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 45,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 49,
+      "y": 5
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 53,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 55,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 57,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 59,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 63,
+      "y": 5
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 67,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 58,
+      "y": 71
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 67,
+      "y": 71
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 47,
+      "y": 53
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 55,
+      "y": 56
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 839,
+      "x": 63,
+      "y": 53
+    },
+    {
+      "layer": 1,
+      "variable": 79,
+      "minimum": 10,
+      "maximum": 15,
+      "layout": 681,
+      "x": 64,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 79,
+      "minimum": 10,
+      "maximum": 15,
+      "layout": 844,
+      "x": 64,
+      "y": 32
+    },
+    {
+      "layer": 1,
+      "variable": 79,
+      "minimum": 11,
+      "maximum": 15,
+      "layout": 844,
+      "x": 64,
+      "y": 34
+    },
+    {
+      "layer": 1,
+      "variable": 79,
+      "minimum": 12,
+      "maximum": 15,
+      "layout": 844,
+      "x": 64,
+      "y": 36
+    },
+    {
+      "layer": 1,
+      "variable": 79,
+      "minimum": 13,
+      "maximum": 15,
+      "layout": 844,
+      "x": 64,
+      "y": 38
+    },
+    {
+      "layer": 1,
+      "variable": 79,
+      "minimum": 14,
+      "maximum": 15,
+      "layout": 844,
+      "x": 64,
+      "y": 40
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1067,
+    1752,
+    1078,
+    1059,
+    2188
+  ],
+  "previewStory": {
+    "0": 1,
+    "79": 9
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "session": "324ca95a08cefedc9c64a6347f499c75",
+    "ordinal": 292138645,
+    "scope": "header loader"
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 114,
+  "sections": {
+    "objects": {
+      "address": 13151168,
+      "bytes": 80
+    },
+    "assembly": {
+      "address": 13131860,
+      "bytes": 42
+    },
+    "triggers": {
+      "address": 13125906,
+      "bytes": 16
+    }
+  },
+  "header": [
+    152,
+    176,
+    152,
+    4,
+    128,
+    4,
+    0,
+    51
+  ],
+  "entities": [
+    {
+      "variable": 48,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 14,
+      "y": 29,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 203,
+      "event": 920,
+      "interaction": 1,
+      "description": "Mara"
+    },
+    {
+      "variable": 49,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 57,
+      "y": 41,
+      "flags": 192,
+      "orientationAndLayer": 176,
+      "entity": 194,
+      "event": 930,
+      "interaction": 1,
+      "description": "Rebel Sewer Guard"
+    },
+    {
+      "variable": 49,
+      "minimum": 1,
+      "maximum": 14,
+      "x": 59,
+      "y": 26,
+      "flags": 192,
+      "orientationAndLayer": 112,
+      "entity": 194,
+      "event": 931,
+      "interaction": 4,
+      "description": "Rebel Sewer Guard"
+    },
+    {
+      "variable": 48,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 54,
+      "y": 18,
+      "flags": 0,
+      "orientationAndLayer": 144,
+      "entity": 182,
+      "event": 922,
+      "interaction": 12,
+      "description": "Empire Soldier"
+    },
+    {
+      "variable": 48,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 34,
+      "y": 26,
+      "flags": 0,
+      "orientationAndLayer": 32,
+      "entity": 197,
+      "event": 923,
+      "interaction": 12,
+      "description": "Woman (house / village)"
+    },
+    {
+      "variable": 48,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 26,
+      "y": 54,
+      "flags": 0,
+      "orientationAndLayer": 96,
+      "entity": 196,
+      "event": 924,
+      "interaction": 12,
+      "description": "Man (exit guard / house villager)"
+    },
+    {
+      "variable": 48,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 35,
+      "y": 50,
+      "flags": 0,
+      "orientationAndLayer": 96,
+      "entity": 199,
+      "event": 926,
+      "interaction": 12,
+      "description": "Raccoon Cap Boy"
+    },
+    {
+      "variable": 48,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 49,
+      "y": 54,
+      "flags": 0,
+      "orientationAndLayer": 32,
+      "entity": 201,
+      "event": 927,
+      "interaction": 12,
+      "description": "Elderly man model, used for the Potos Elder and Northtown residents with different palettes"
+    },
+    {
+      "variable": 48,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 44,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 144,
+      "entity": 182,
+      "event": 929,
+      "interaction": 12,
+      "description": "Empire Soldier"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 556,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 554,
+      "x": 11,
+      "y": 19
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 557,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 560,
+      "x": 20,
+      "y": 19
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 560,
+      "x": 37,
+      "y": 20
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 560,
+      "x": 42,
+      "y": 45
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 560,
+      "x": 50,
+      "y": 47
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 555,
+      "x": 11,
+      "y": 19
+    }
+  ],
+  "triggers": [
+    1568,
+    2144,
+    2144,
+    2738,
+    2234,
+    2235,
+    2229,
+    2230
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "empire-1.act2",
+    "phaseOrdinal": "33145505",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "empire-1 route, room 0072"
+}

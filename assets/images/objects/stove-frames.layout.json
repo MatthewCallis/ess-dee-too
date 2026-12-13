@@ -1,0 +1,981 @@
+{
+  "version": 1,
+  "paletteRefs": [
+    "C8200E",
+    "C829E6"
+  ],
+  "frames": [
+    {
+      "id": "ICE-89-F00-GDC7880-PC829E6",
+      "name": "Stove, entity 89, observed frame 0.",
+      "blocks": [
+        {
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "priority": true,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14448768,
+            14448800,
+            14448896,
+            14448928
+          ],
+          "nativeFrame": {
+            "address": 13794246,
+            "end": 13794269,
+            "bytes": [
+              4,
+              1,
+              192,
+              65,
+              192,
+              33,
+              192,
+              99,
+              192,
+              193,
+              192,
+              161,
+              192,
+              225,
+              192,
+              240,
+              112,
+              240,
+              0,
+              128,
+              112,
+              128,
+              0
+            ]
+          }
+        },
+        {
+          "x": 0,
+          "y": -16,
+          "flipX": false,
+          "priority": true,
+          "id": "block-1",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14448832,
+            14448864,
+            14448960,
+            14448992
+          ],
+          "nativeFrame": {
+            "address": 13794246,
+            "end": 13794269,
+            "bytes": [
+              4,
+              1,
+              192,
+              65,
+              192,
+              33,
+              192,
+              99,
+              192,
+              193,
+              192,
+              161,
+              192,
+              225,
+              192,
+              240,
+              112,
+              240,
+              0,
+              128,
+              112,
+              128,
+              0
+            ]
+          }
+        },
+        {
+          "x": -16,
+          "y": 0,
+          "flipX": false,
+          "priority": true,
+          "id": "block-2",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14449024,
+            14449056,
+            14449152,
+            14449184
+          ],
+          "nativeFrame": {
+            "address": 13794246,
+            "end": 13794269,
+            "bytes": [
+              4,
+              1,
+              192,
+              65,
+              192,
+              33,
+              192,
+              99,
+              192,
+              193,
+              192,
+              161,
+              192,
+              225,
+              192,
+              240,
+              112,
+              240,
+              0,
+              128,
+              112,
+              128,
+              0
+            ]
+          }
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "flipX": false,
+          "priority": true,
+          "id": "block-3",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14449088,
+            14449120,
+            14449216,
+            14449248
+          ],
+          "nativeFrame": {
+            "address": 13794246,
+            "end": 13794269,
+            "bytes": [
+              4,
+              1,
+              192,
+              65,
+              192,
+              33,
+              192,
+              99,
+              192,
+              193,
+              192,
+              161,
+              192,
+              225,
+              192,
+              240,
+              112,
+              240,
+              0,
+              128,
+              112,
+              128,
+              0
+            ]
+          }
+        }
+      ],
+      "nativeFrame": {
+        "address": 13794246,
+        "end": 13794269,
+        "bytes": [
+          4,
+          1,
+          192,
+          65,
+          192,
+          33,
+          192,
+          99,
+          192,
+          193,
+          192,
+          161,
+          192,
+          225,
+          192,
+          240,
+          112,
+          240,
+          0,
+          128,
+          112,
+          128,
+          0
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 0
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 1
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -16,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 4
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -8,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 5
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 0,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 2
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 3
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 0,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 6
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 8,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 7
+        },
+        {
+          "id": "block-2:tile-0",
+          "block": "block-2",
+          "quadrant": 0,
+          "x": -16,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 8
+        },
+        {
+          "id": "block-2:tile-1",
+          "block": "block-2",
+          "quadrant": 1,
+          "x": -8,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 9
+        },
+        {
+          "id": "block-2:tile-2",
+          "block": "block-2",
+          "quadrant": 2,
+          "x": -16,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 12
+        },
+        {
+          "id": "block-2:tile-3",
+          "block": "block-2",
+          "quadrant": 3,
+          "x": -8,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 13
+        },
+        {
+          "id": "block-3:tile-0",
+          "block": "block-3",
+          "quadrant": 0,
+          "x": 0,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 10
+        },
+        {
+          "id": "block-3:tile-1",
+          "block": "block-3",
+          "quadrant": 1,
+          "x": 8,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 11
+        },
+        {
+          "id": "block-3:tile-2",
+          "block": "block-3",
+          "quadrant": 2,
+          "x": 0,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 14
+        },
+        {
+          "id": "block-3:tile-3",
+          "block": "block-3",
+          "quadrant": 3,
+          "x": 8,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 15
+        }
+      ],
+      "paletteGroup": 1,
+      "captureEvidence": [
+        {
+          "capture": "boreal-face",
+          "id": "ICE-89-F00",
+          "sequence": "134115170"
+        },
+        {
+          "capture": "post-boss-village",
+          "id": "ICE-89-F00",
+          "sequence": "58424"
+        }
+      ],
+      "bounds": [
+        0,
+        0,
+        71,
+        59
+      ],
+      "origin": [
+        24,
+        36
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "SpriteFrameD27BC6",
+        "kind": "established-comment"
+      }
+    },
+    {
+      "id": "ICE-89-F01-GDC7880-PC829E6",
+      "name": "Stove, entity 89, observed frame 1.",
+      "blocks": [
+        {
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "priority": true,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14448768,
+            14448800,
+            14448896,
+            14448928
+          ],
+          "nativeFrame": {
+            "address": 13794269,
+            "end": 13794300,
+            "bytes": [
+              4,
+              1,
+              192,
+              65,
+              192,
+              33,
+              192,
+              98,
+              192,
+              0,
+              1,
+              192,
+              0,
+              32,
+              1,
+              16,
+              1,
+              176,
+              0,
+              48,
+              1,
+              240,
+              0,
+              240,
+              112,
+              240,
+              0,
+              128,
+              112,
+              128,
+              0
+            ]
+          }
+        },
+        {
+          "x": 0,
+          "y": -16,
+          "flipX": false,
+          "priority": true,
+          "id": "block-1",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14448832,
+            14448864,
+            14448960,
+            14448992
+          ],
+          "nativeFrame": {
+            "address": 13794269,
+            "end": 13794300,
+            "bytes": [
+              4,
+              1,
+              192,
+              65,
+              192,
+              33,
+              192,
+              98,
+              192,
+              0,
+              1,
+              192,
+              0,
+              32,
+              1,
+              16,
+              1,
+              176,
+              0,
+              48,
+              1,
+              240,
+              0,
+              240,
+              112,
+              240,
+              0,
+              128,
+              112,
+              128,
+              0
+            ]
+          }
+        },
+        {
+          "x": -16,
+          "y": 0,
+          "flipX": false,
+          "priority": true,
+          "id": "block-2",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14449024,
+            14449280,
+            14449152,
+            14449344
+          ],
+          "nativeFrame": {
+            "address": 13794269,
+            "end": 13794300,
+            "bytes": [
+              4,
+              1,
+              192,
+              65,
+              192,
+              33,
+              192,
+              98,
+              192,
+              0,
+              1,
+              192,
+              0,
+              32,
+              1,
+              16,
+              1,
+              176,
+              0,
+              48,
+              1,
+              240,
+              0,
+              240,
+              112,
+              240,
+              0,
+              128,
+              112,
+              128,
+              0
+            ]
+          }
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "flipX": false,
+          "priority": true,
+          "id": "block-3",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14449312,
+            14449120,
+            14449376,
+            14449248
+          ],
+          "nativeFrame": {
+            "address": 13794269,
+            "end": 13794300,
+            "bytes": [
+              4,
+              1,
+              192,
+              65,
+              192,
+              33,
+              192,
+              98,
+              192,
+              0,
+              1,
+              192,
+              0,
+              32,
+              1,
+              16,
+              1,
+              176,
+              0,
+              48,
+              1,
+              240,
+              0,
+              240,
+              112,
+              240,
+              0,
+              128,
+              112,
+              128,
+              0
+            ]
+          }
+        }
+      ],
+      "nativeFrame": {
+        "address": 13794269,
+        "end": 13794300,
+        "bytes": [
+          4,
+          1,
+          192,
+          65,
+          192,
+          33,
+          192,
+          98,
+          192,
+          0,
+          1,
+          192,
+          0,
+          32,
+          1,
+          16,
+          1,
+          176,
+          0,
+          48,
+          1,
+          240,
+          0,
+          240,
+          112,
+          240,
+          0,
+          128,
+          112,
+          128,
+          0
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 0
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 1
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -16,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 4
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -8,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 5
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 0,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 2
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 3
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 0,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 6
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 8,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 7
+        },
+        {
+          "id": "block-2:tile-0",
+          "block": "block-2",
+          "quadrant": 0,
+          "x": -16,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 8
+        },
+        {
+          "id": "block-2:tile-1",
+          "block": "block-2",
+          "quadrant": 1,
+          "x": -8,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 16
+        },
+        {
+          "id": "block-2:tile-2",
+          "block": "block-2",
+          "quadrant": 2,
+          "x": -16,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 12
+        },
+        {
+          "id": "block-2:tile-3",
+          "block": "block-2",
+          "quadrant": 3,
+          "x": -8,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 18
+        },
+        {
+          "id": "block-3:tile-0",
+          "block": "block-3",
+          "quadrant": 0,
+          "x": 0,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 17
+        },
+        {
+          "id": "block-3:tile-1",
+          "block": "block-3",
+          "quadrant": 1,
+          "x": 8,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 11
+        },
+        {
+          "id": "block-3:tile-2",
+          "block": "block-3",
+          "quadrant": 2,
+          "x": 0,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 19
+        },
+        {
+          "id": "block-3:tile-3",
+          "block": "block-3",
+          "quadrant": 3,
+          "x": 8,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "stove-ice-1",
+          "tile": 15
+        }
+      ],
+      "paletteGroup": 1,
+      "captureEvidence": [
+        {
+          "capture": "post-boss-village",
+          "id": "ICE-89-F01",
+          "sequence": "85156889"
+        }
+      ],
+      "bounds": [
+        72,
+        0,
+        71,
+        59
+      ],
+      "origin": [
+        96,
+        36
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "SpriteFrameD27BDD",
+        "kind": "established-comment"
+      }
+    }
+  ],
+  "segments": {
+    "stove-ice-1": {
+      "romAddress": "DC7880",
+      "palette": 0,
+      "tiles": [
+        {
+          "x": 4,
+          "y": 80
+        },
+        {
+          "x": 14,
+          "y": 80
+        },
+        {
+          "x": 24,
+          "y": 80
+        },
+        {
+          "x": 34,
+          "y": 80
+        },
+        {
+          "x": 44,
+          "y": 80
+        },
+        {
+          "x": 54,
+          "y": 80
+        },
+        {
+          "x": 64,
+          "y": 80
+        },
+        {
+          "x": 74,
+          "y": 80
+        },
+        {
+          "x": 84,
+          "y": 80
+        },
+        {
+          "x": 94,
+          "y": 80
+        },
+        {
+          "x": 104,
+          "y": 80
+        },
+        {
+          "x": 114,
+          "y": 80
+        },
+        {
+          "x": 124,
+          "y": 80
+        },
+        {
+          "x": 134,
+          "y": 80
+        },
+        {
+          "x": 144,
+          "y": 80
+        },
+        {
+          "x": 154,
+          "y": 80
+        },
+        {
+          "x": 4,
+          "y": 90
+        },
+        {
+          "x": 14,
+          "y": 90
+        },
+        {
+          "x": 24,
+          "y": 90
+        },
+        {
+          "x": 34,
+          "y": 90
+        }
+      ],
+      "tileAtlas": {
+        "bounds": [
+          4,
+          80,
+          160,
+          20
+        ],
+        "columns": 16,
+        "step": 10,
+        "sourceOnly": []
+      }
+    }
+  },
+  "width": 288,
+  "height": 132,
+  "tileSources": "native-strip",
+  "guideIndex": 32
+}

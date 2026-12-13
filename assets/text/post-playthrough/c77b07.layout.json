@@ -1,0 +1,30 @@
+{
+  "format": "som-dialogue-script",
+  "version": 1,
+  "dictionaryHex": "858080949380898e8f959480818e8885859292858f8e8480bfbf8f9288818c8c8f808f978093c080858e85819488939480978081c8808192888980a38993818c8994808d9980819481838180ae888d858f8d8187808385848099968580828c85959380b187888c898f8f9385838b8f86859394c280848199878f",
+  "segments": [
+    {
+      "kind": "text",
+      "nativeHex": "ada6a9b19f9e809ea9b1a8"
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    }
+  ],
+  "cpuAddress": "C77B07",
+  "byteLength": 12,
+  "originalDeclaration": "MenuStatusTextSlowed",
+  "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+  "textFields": [
+    {
+      "name": "text",
+      "offset": 0,
+      "size": 11
+    }
+  ],
+  "sources": [],
+  "anchors": {
+    "MenuStatusTextSlowedTerminator": 11
+  }
+}

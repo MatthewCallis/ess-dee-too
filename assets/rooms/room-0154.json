@@ -1,0 +1,81 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 340,
+  "sections": {
+    "objects": {
+      "address": 13160424,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13139603,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13142986,
+      "bytes": 0
+    }
+  },
+  "header": [
+    3,
+    155,
+    131,
+    0,
+    33,
+    6,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 40,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 16,
+      "y": 16,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 96,
+      "event": 673,
+      "interaction": 4,
+      "description": "Mech Rider"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 498,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 499,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "boat-boss.act2",
+    "phaseOrdinal": "6811805",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "boat-boss capture review route, room 0154"
+}

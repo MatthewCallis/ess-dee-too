@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "uttori-asm",
+      "request": "launch",
+      "name": "Debug Ess Dee Too (ares)",
+      "backend": "ares",
+      "buildBeforeLaunch": true
+    }
+  ]
+}

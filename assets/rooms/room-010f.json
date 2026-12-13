@@ -1,0 +1,175 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 271,
+  "sections": {
+    "objects": {
+      "address": 13158008,
+      "bytes": 72
+    },
+    "assembly": {
+      "address": 13138040,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13127288,
+      "bytes": 4
+    }
+  },
+  "header": [
+    147,
+    43,
+    147,
+    0,
+    32,
+    0,
+    0,
+    40
+  ],
+  "entities": [
+    {
+      "variable": 40,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 14,
+      "y": 19,
+      "flags": 192,
+      "orientationAndLayer": 80,
+      "entity": 183,
+      "event": 653,
+      "interaction": 4,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 40,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 15,
+      "y": 19,
+      "flags": 192,
+      "orientationAndLayer": 80,
+      "entity": 183,
+      "event": 653,
+      "interaction": 4,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 40,
+      "minimum": 4,
+      "maximum": 9,
+      "x": 14,
+      "y": 19,
+      "flags": 64,
+      "orientationAndLayer": 80,
+      "entity": 183,
+      "event": 653,
+      "interaction": 12,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 40,
+      "minimum": 4,
+      "maximum": 9,
+      "x": 15,
+      "y": 19,
+      "flags": 64,
+      "orientationAndLayer": 80,
+      "entity": 183,
+      "event": 653,
+      "interaction": 12,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 40,
+      "minimum": 0,
+      "maximum": 9,
+      "x": 10,
+      "y": 19,
+      "flags": 64,
+      "orientationAndLayer": 16,
+      "entity": 183,
+      "event": 654,
+      "interaction": 12,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 40,
+      "minimum": 0,
+      "maximum": 9,
+      "x": 6,
+      "y": 16,
+      "flags": 64,
+      "orientationAndLayer": 144,
+      "entity": 183,
+      "event": 655,
+      "interaction": 12,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 40,
+      "minimum": 0,
+      "maximum": 9,
+      "x": 10,
+      "y": 13,
+      "flags": 64,
+      "orientationAndLayer": 224,
+      "entity": 196,
+      "event": 656,
+      "interaction": 12,
+      "description": "Man (exit guard / house villager)"
+    },
+    {
+      "variable": 40,
+      "minimum": 0,
+      "maximum": 9,
+      "x": 10,
+      "y": 7,
+      "flags": 64,
+      "orientationAndLayer": 48,
+      "entity": 168,
+      "event": 657,
+      "interaction": 12,
+      "description": "Sergo"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 488,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 489,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2475,
+    2475
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "desert-2.act2",
+    "phaseOrdinal": "99026758",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "desert-2 capture review route, room 010F"
+}

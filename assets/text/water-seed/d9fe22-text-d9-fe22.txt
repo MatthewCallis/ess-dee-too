@@ -1,0 +1,2 @@
+
+${clearDialogue}Thank you!{raw:1}

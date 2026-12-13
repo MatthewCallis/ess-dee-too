@@ -1,0 +1,401 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 23,
+  "sections": {
+    "objects": {
+      "address": 13144976,
+      "bytes": 208
+    },
+    "assembly": {
+      "address": 13129032,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13124772,
+      "bytes": 16
+    }
+  },
+  "header": [
+    193,
+    153,
+    129,
+    4,
+    128,
+    4,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 63,
+      "y": 89,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 40,
+      "y": 71,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 39,
+      "y": 72,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 38,
+      "y": 62,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 50,
+      "y": 79,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 32,
+      "y": 57,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 79,
+      "y": 55,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 76,
+      "y": 36,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 66,
+      "y": 87,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 2,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mushboom"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 56,
+      "y": 56,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 2,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mushboom"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 64,
+      "y": 62,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 2,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mushboom"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 81,
+      "y": 35,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 2,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mushboom"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 57,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 2,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mushboom"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 53,
+      "y": 34,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 2,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mushboom"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 47,
+      "y": 42,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 2,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mushboom"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 26,
+      "y": 39,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 2,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mushboom"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 61,
+      "y": 81,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 38,
+      "y": 55,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 25,
+      "y": 62,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 74,
+      "y": 63,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 36,
+      "y": 38,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 74,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 0,
+      "event": 1,
+      "interaction": 12,
+      "description": "Rabite"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 48,
+      "y": 76,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 0,
+      "event": 1,
+      "interaction": 12,
+      "description": "Rabite"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 79,
+      "y": 45,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 0,
+      "event": 1,
+      "interaction": 12,
+      "description": "Rabite"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 19,
+      "y": 36,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 0,
+      "event": 1,
+      "interaction": 12,
+      "description": "Rabite"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 73,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 74,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1797,
+    2141,
+    2141,
+    1538,
+    2072,
+    2072,
+    2073,
+    2073
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "potos-route-room",
+    "ordinal": "73476",
+    "sourceKind": "Static ROM decode selected by observed room word and physical story writes"
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Pandora-Gaia Navel route"
+}

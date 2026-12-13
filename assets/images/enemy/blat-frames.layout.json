@@ -1,0 +1,2787 @@
+{
+  "version": 1,
+  "width": 288,
+  "height": 148,
+  "paletteRefs": [
+    "C8112C",
+    "C81384"
+  ],
+  "guideIndex": 32,
+  "frames": [
+    {
+      "id": "WOODS-A-F00",
+      "name": "Blat Up",
+      "bounds": [
+        0,
+        0,
+        71,
+        51
+      ],
+      "origin": [
+        24,
+        27
+      ],
+      "blocks": [
+        {
+          "x": -16,
+          "y": -7,
+          "flipX": false,
+          "priority": true,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14161920,
+            14161952,
+            14161984,
+            14162016
+          ]
+        },
+        {
+          "x": 0,
+          "y": -7,
+          "flipX": false,
+          "priority": true,
+          "id": "block-1",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14162048,
+            14162080,
+            14162112,
+            14162144
+          ]
+        }
+      ],
+      "nativeFrame": {
+        "address": 13830631,
+        "end": 13830640,
+        "bytes": [
+          66,
+          7,
+          192,
+          249,
+          112,
+          249,
+          0,
+          0,
+          85
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -16,
+          "y": -7,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-tiles-1",
+          "tile": 0
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -8,
+          "y": -7,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-tiles-1",
+          "tile": 1
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -16,
+          "y": 1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-tiles-1",
+          "tile": 2
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -8,
+          "y": 1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-tiles-1",
+          "tile": 3
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 0,
+          "y": -7,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-tiles-1",
+          "tile": 4
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 8,
+          "y": -7,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-tiles-1",
+          "tile": 5
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 0,
+          "y": 1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-tiles-1",
+          "tile": 6
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 8,
+          "y": 1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-tiles-1",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "id": "WOODS-A-F01",
+      "name": "Blat Down",
+      "bounds": [
+        72,
+        0,
+        71,
+        51
+      ],
+      "origin": [
+        95,
+        29
+      ],
+      "blocks": [
+        {
+          "x": -15,
+          "y": -9,
+          "flipX": false,
+          "priority": true,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14188512,
+            14162176,
+            14162208,
+            14162240
+          ]
+        },
+        {
+          "x": 1,
+          "y": -9,
+          "flipX": false,
+          "priority": true,
+          "id": "block-1",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14162272,
+            14188512,
+            14162304,
+            14162336
+          ]
+        }
+      ],
+      "nativeFrame": {
+        "address": 13830640,
+        "end": 13830655,
+        "bytes": [
+          66,
+          240,
+          51,
+          131,
+          192,
+          240,
+          51,
+          193,
+          192,
+          247,
+          113,
+          247,
+          1,
+          0,
+          85
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -15,
+          "y": -9,
+          "flipX": false,
+          "flipY": false,
+          "external": {
+            "romAddress": "D87FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -7,
+          "y": -9,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-tiles-1",
+          "tile": 8
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -15,
+          "y": -1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-tiles-1",
+          "tile": 9
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -7,
+          "y": -1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-tiles-1",
+          "tile": 10
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 1,
+          "y": -9,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-tiles-1",
+          "tile": 11
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 9,
+          "y": -9,
+          "flipX": false,
+          "flipY": false,
+          "external": {
+            "romAddress": "D87FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 1,
+          "y": -1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-tiles-1",
+          "tile": 12
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 9,
+          "y": -1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-tiles-1",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "id": "NT-1E-F02-GD81800-PC81384",
+      "name": "Blat, frame 02; pose unresolved",
+      "blocks": [
+        {
+          "x": 3,
+          "y": -10,
+          "flipX": false,
+          "priority": true,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14162464,
+            14188512,
+            14162496,
+            14162528
+          ],
+          "nativeFrame": {
+            "address": 13830655,
+            "end": 13830672,
+            "bytes": [
+              66,
+              16,
+              1,
+              240,
+              51,
+              33,
+              193,
+              240,
+              51,
+              226,
+              192,
+              246,
+              3,
+              247,
+              115,
+              0,
+              70
+            ]
+          }
+        },
+        {
+          "x": -13,
+          "y": -9,
+          "flipX": false,
+          "priority": true,
+          "id": "block-1",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14188512,
+            14162368,
+            14162400,
+            14162432
+          ],
+          "nativeFrame": {
+            "address": 13830655,
+            "end": 13830672,
+            "bytes": [
+              66,
+              16,
+              1,
+              240,
+              51,
+              33,
+              193,
+              240,
+              51,
+              226,
+              192,
+              246,
+              3,
+              247,
+              115,
+              0,
+              70
+            ]
+          }
+        }
+      ],
+      "nativeFrame": {
+        "address": 13830655,
+        "end": 13830672,
+        "bytes": [
+          66,
+          16,
+          1,
+          240,
+          51,
+          33,
+          193,
+          240,
+          51,
+          226,
+          192,
+          246,
+          3,
+          247,
+          115,
+          0,
+          70
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": 3,
+          "y": -10,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-capture-d819c0",
+          "tile": 3
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": 11,
+          "y": -10,
+          "flipX": false,
+          "flipY": false,
+          "external": {
+            "romAddress": "D87FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": 3,
+          "y": -2,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-capture-d819c0",
+          "tile": 4
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": 11,
+          "y": -2,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-capture-d819c0",
+          "tile": 5
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": -13,
+          "y": -9,
+          "flipX": false,
+          "flipY": false,
+          "external": {
+            "romAddress": "D87FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": -5,
+          "y": -9,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-capture-d819c0",
+          "tile": 0
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": -13,
+          "y": -1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-capture-d819c0",
+          "tile": 1
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": -5,
+          "y": -1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-capture-d819c0",
+          "tile": 2
+        }
+      ],
+      "paletteGroup": 1,
+      "captureEvidence": [
+        {
+          "capture": "northtown-ruins-2",
+          "frame": "NT-1E-F02",
+          "ordinal": "2570294"
+        },
+        {
+          "capture": "northtown-ruins-3",
+          "frame": "NT-1E-F02",
+          "ordinal": "44832143"
+        },
+        {
+          "capture": "northtown-ruins-4",
+          "frame": "NT-1E-F02",
+          "ordinal": "21873058"
+        },
+        {
+          "capture": "northern-ruins-5",
+          "frame": "NT-1E-F02",
+          "ordinal": "4114100"
+        }
+      ],
+      "bounds": [
+        144,
+        0,
+        71,
+        51
+      ],
+      "origin": [
+        165,
+        30
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "CastleFrameD309FF",
+        "kind": "entity-only"
+      }
+    },
+    {
+      "id": "NT-1E-F03-GD81800-PC81384",
+      "name": "Blat frame 3.",
+      "blocks": [
+        {
+          "x": -16,
+          "y": -5,
+          "flipX": false,
+          "priority": true,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14162560,
+            14162592,
+            14162624,
+            14162656
+          ],
+          "nativeFrame": {
+            "address": 13830672,
+            "end": 13830681,
+            "bytes": [
+              66,
+              71,
+              193,
+              251,
+              112,
+              251,
+              0,
+              0,
+              71
+            ]
+          }
+        },
+        {
+          "x": 0,
+          "y": -5,
+          "flipX": false,
+          "priority": true,
+          "id": "block-1",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14162688,
+            14162720,
+            14162752,
+            14162784
+          ],
+          "nativeFrame": {
+            "address": 13830672,
+            "end": 13830681,
+            "bytes": [
+              66,
+              71,
+              193,
+              251,
+              112,
+              251,
+              0,
+              0,
+              71
+            ]
+          }
+        }
+      ],
+      "nativeFrame": {
+        "address": 13830672,
+        "end": 13830681,
+        "bytes": [
+          66,
+          71,
+          193,
+          251,
+          112,
+          251,
+          0,
+          0,
+          71
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -16,
+          "y": -5,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-capture-d819c0",
+          "tile": 6
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -8,
+          "y": -5,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-capture-d819c0",
+          "tile": 7
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -16,
+          "y": 3,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-capture-d819c0",
+          "tile": 8
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -8,
+          "y": 3,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-capture-d819c0",
+          "tile": 9
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 0,
+          "y": -5,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-capture-d819c0",
+          "tile": 10
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 8,
+          "y": -5,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-capture-d819c0",
+          "tile": 11
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 0,
+          "y": 3,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-capture-d819c0",
+          "tile": 12
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 8,
+          "y": 3,
+          "flipX": false,
+          "flipY": false,
+          "segment": "blat-capture-d819c0",
+          "tile": 13
+        }
+      ],
+      "paletteGroup": 1,
+      "captureEvidence": [
+        {
+          "capture": "northtown-ruins-2",
+          "frame": "NT-1E-F03",
+          "ordinal": "2728141"
+        },
+        {
+          "capture": "northtown-ruins-3",
+          "frame": "NT-1E-F03",
+          "ordinal": "44975963"
+        },
+        {
+          "capture": "northtown-ruins-4",
+          "frame": "NT-1E-F03",
+          "ordinal": "24096001"
+        },
+        {
+          "capture": "northern-ruins-5",
+          "frame": "NT-1E-F03",
+          "ordinal": "4392496"
+        }
+      ],
+      "bounds": [
+        216,
+        0,
+        71,
+        51
+      ],
+      "origin": [
+        240,
+        25
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "FrameD30A10",
+        "kind": "established-comment"
+      }
+    }
+  ],
+  "segments": {
+    "blat-tiles-1": {
+      "romAddress": "D81800",
+      "palette": 0,
+      "tileAtlas": {
+        "bounds": [
+          4,
+          72,
+          160,
+          10
+        ],
+        "columns": 16,
+        "step": 10,
+        "sourceOnly": []
+      },
+      "tiles": [
+        {
+          "x": 4,
+          "y": 72
+        },
+        {
+          "x": 14,
+          "y": 72
+        },
+        {
+          "x": 24,
+          "y": 72
+        },
+        {
+          "x": 34,
+          "y": 72
+        },
+        {
+          "x": 44,
+          "y": 72
+        },
+        {
+          "x": 54,
+          "y": 72
+        },
+        {
+          "x": 64,
+          "y": 72
+        },
+        {
+          "x": 74,
+          "y": 72
+        },
+        {
+          "x": 84,
+          "y": 72
+        },
+        {
+          "x": 94,
+          "y": 72
+        },
+        {
+          "x": 104,
+          "y": 72
+        },
+        {
+          "x": 114,
+          "y": 72
+        },
+        {
+          "x": 124,
+          "y": 72
+        },
+        {
+          "x": 134,
+          "y": 72
+        }
+      ]
+    },
+    "blat-capture-d819c0": {
+      "romAddress": "D819C0",
+      "palette": 1,
+      "tiles": [
+        {
+          "x": 4,
+          "y": 106
+        },
+        {
+          "x": 14,
+          "y": 106
+        },
+        {
+          "x": 24,
+          "y": 106
+        },
+        {
+          "x": 34,
+          "y": 106
+        },
+        {
+          "x": 44,
+          "y": 106
+        },
+        {
+          "x": 54,
+          "y": 106
+        },
+        {
+          "x": 64,
+          "y": 106
+        },
+        {
+          "x": 74,
+          "y": 106
+        },
+        {
+          "x": 84,
+          "y": 106
+        },
+        {
+          "x": 94,
+          "y": 106
+        },
+        {
+          "x": 104,
+          "y": 106
+        },
+        {
+          "x": 114,
+          "y": 106
+        },
+        {
+          "x": 124,
+          "y": 106
+        },
+        {
+          "x": 134,
+          "y": 106
+        }
+      ],
+      "tileAtlas": {
+        "bounds": [
+          4,
+          106,
+          160,
+          10
+        ],
+        "columns": 16,
+        "step": 10,
+        "sourceOnly": []
+      }
+    }
+  },
+  "frameAliases": [
+    {
+      "frame": "WOODS-A-F00",
+      "record": {
+        "id": "WOODS-A-F04",
+        "name": "Blat Up (Alt)",
+        "bounds": [
+          144,
+          0,
+          71,
+          57
+        ],
+        "origin": [
+          168,
+          24
+        ],
+        "blocks": [
+          {
+            "x": -16,
+            "y": -7,
+            "flipX": false,
+            "priority": true,
+            "id": "block-0",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14161920,
+              14161952,
+              14161984,
+              14162016
+            ]
+          },
+          {
+            "x": 0,
+            "y": -7,
+            "flipX": false,
+            "priority": true,
+            "id": "block-1",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14162048,
+              14162080,
+              14162112,
+              14162144
+            ]
+          }
+        ],
+        "nativeFrame": {
+          "address": 13830681,
+          "end": 13830690,
+          "bytes": [
+            34,
+            7,
+            192,
+            249,
+            112,
+            249,
+            0,
+            0,
+            51
+          ]
+        },
+        "placements": [
+          {
+            "id": "block-0:tile-0",
+            "block": "block-0",
+            "quadrant": 0,
+            "x": -16,
+            "y": -7,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 0
+          },
+          {
+            "id": "block-0:tile-1",
+            "block": "block-0",
+            "quadrant": 1,
+            "x": -8,
+            "y": -7,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 1
+          },
+          {
+            "id": "block-0:tile-2",
+            "block": "block-0",
+            "quadrant": 2,
+            "x": -16,
+            "y": 1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 2
+          },
+          {
+            "id": "block-0:tile-3",
+            "block": "block-0",
+            "quadrant": 3,
+            "x": -8,
+            "y": 1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 3
+          },
+          {
+            "id": "block-1:tile-0",
+            "block": "block-1",
+            "quadrant": 0,
+            "x": 0,
+            "y": -7,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 4
+          },
+          {
+            "id": "block-1:tile-1",
+            "block": "block-1",
+            "quadrant": 1,
+            "x": 8,
+            "y": -7,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 5
+          },
+          {
+            "id": "block-1:tile-2",
+            "block": "block-1",
+            "quadrant": 2,
+            "x": 0,
+            "y": 1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 6
+          },
+          {
+            "id": "block-1:tile-3",
+            "block": "block-1",
+            "quadrant": 3,
+            "x": 8,
+            "y": 1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 7
+          }
+        ]
+      },
+      "paletteRefs": [
+        "C8112C",
+        "C81384"
+      ]
+    },
+    {
+      "frame": "WOODS-A-F01",
+      "record": {
+        "id": "WOODS-A-F05",
+        "name": "Blat Down (Alt)",
+        "bounds": [
+          216,
+          0,
+          71,
+          57
+        ],
+        "origin": [
+          239,
+          26
+        ],
+        "blocks": [
+          {
+            "x": -15,
+            "y": -9,
+            "flipX": false,
+            "priority": true,
+            "id": "block-0",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14188512,
+              14162176,
+              14162208,
+              14162240
+            ]
+          },
+          {
+            "x": 1,
+            "y": -9,
+            "flipX": false,
+            "priority": true,
+            "id": "block-1",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14162272,
+              14188512,
+              14162304,
+              14162336
+            ]
+          }
+        ],
+        "nativeFrame": {
+          "address": 13830690,
+          "end": 13830705,
+          "bytes": [
+            34,
+            240,
+            51,
+            131,
+            192,
+            240,
+            51,
+            193,
+            192,
+            247,
+            113,
+            247,
+            1,
+            0,
+            51
+          ]
+        },
+        "placements": [
+          {
+            "id": "block-0:tile-0",
+            "block": "block-0",
+            "quadrant": 0,
+            "x": -15,
+            "y": -9,
+            "flipX": false,
+            "flipY": false,
+            "external": {
+              "romAddress": "D87FE0",
+              "indexes": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "id": "block-0:tile-1",
+            "block": "block-0",
+            "quadrant": 1,
+            "x": -7,
+            "y": -9,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 8
+          },
+          {
+            "id": "block-0:tile-2",
+            "block": "block-0",
+            "quadrant": 2,
+            "x": -15,
+            "y": -1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 9
+          },
+          {
+            "id": "block-0:tile-3",
+            "block": "block-0",
+            "quadrant": 3,
+            "x": -7,
+            "y": -1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 10
+          },
+          {
+            "id": "block-1:tile-0",
+            "block": "block-1",
+            "quadrant": 0,
+            "x": 1,
+            "y": -9,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 11
+          },
+          {
+            "id": "block-1:tile-1",
+            "block": "block-1",
+            "quadrant": 1,
+            "x": 9,
+            "y": -9,
+            "flipX": false,
+            "flipY": false,
+            "external": {
+              "romAddress": "D87FE0",
+              "indexes": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "id": "block-1:tile-2",
+            "block": "block-1",
+            "quadrant": 2,
+            "x": 1,
+            "y": -1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 12
+          },
+          {
+            "id": "block-1:tile-3",
+            "block": "block-1",
+            "quadrant": 3,
+            "x": 9,
+            "y": -1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 13
+          }
+        ]
+      },
+      "paletteRefs": [
+        "C8112C",
+        "C81384"
+      ]
+    },
+    {
+      "frame": "WOODS-A-F00",
+      "record": {
+        "id": "NT-1E-F04-GD81800-PC81384",
+        "name": "NT-1E-F04",
+        "blocks": [
+          {
+            "x": -16,
+            "y": -7,
+            "flipX": false,
+            "priority": true,
+            "id": "block-0",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14161920,
+              14161952,
+              14161984,
+              14162016
+            ],
+            "nativeFrame": {
+              "address": 13830681,
+              "end": 13830690,
+              "bytes": [
+                34,
+                7,
+                192,
+                249,
+                112,
+                249,
+                0,
+                0,
+                51
+              ]
+            }
+          },
+          {
+            "x": 0,
+            "y": -7,
+            "flipX": false,
+            "priority": true,
+            "id": "block-1",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14162048,
+              14162080,
+              14162112,
+              14162144
+            ],
+            "nativeFrame": {
+              "address": 13830681,
+              "end": 13830690,
+              "bytes": [
+                34,
+                7,
+                192,
+                249,
+                112,
+                249,
+                0,
+                0,
+                51
+              ]
+            }
+          }
+        ],
+        "nativeFrame": {
+          "address": 13830681,
+          "end": 13830690,
+          "bytes": [
+            34,
+            7,
+            192,
+            249,
+            112,
+            249,
+            0,
+            0,
+            51
+          ]
+        },
+        "placements": [
+          {
+            "id": "block-0:tile-0",
+            "block": "block-0",
+            "quadrant": 0,
+            "x": -16,
+            "y": -7,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 0
+          },
+          {
+            "id": "block-0:tile-1",
+            "block": "block-0",
+            "quadrant": 1,
+            "x": -8,
+            "y": -7,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 1
+          },
+          {
+            "id": "block-0:tile-2",
+            "block": "block-0",
+            "quadrant": 2,
+            "x": -16,
+            "y": 1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 2
+          },
+          {
+            "id": "block-0:tile-3",
+            "block": "block-0",
+            "quadrant": 3,
+            "x": -8,
+            "y": 1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 3
+          },
+          {
+            "id": "block-1:tile-0",
+            "block": "block-1",
+            "quadrant": 0,
+            "x": 0,
+            "y": -7,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 4
+          },
+          {
+            "id": "block-1:tile-1",
+            "block": "block-1",
+            "quadrant": 1,
+            "x": 8,
+            "y": -7,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 5
+          },
+          {
+            "id": "block-1:tile-2",
+            "block": "block-1",
+            "quadrant": 2,
+            "x": 0,
+            "y": 1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 6
+          },
+          {
+            "id": "block-1:tile-3",
+            "block": "block-1",
+            "quadrant": 3,
+            "x": 8,
+            "y": 1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 7
+          }
+        ],
+        "paletteGroup": 1,
+        "captureEvidence": [
+          {
+            "capture": "northtown-ruins-2",
+            "frame": "NT-1E-F04",
+            "ordinal": "1674939"
+          },
+          {
+            "capture": "northtown-ruins-3",
+            "frame": "NT-1E-F04",
+            "ordinal": "44283467"
+          },
+          {
+            "capture": "northtown-ruins-4",
+            "frame": "NT-1E-F04",
+            "ordinal": "20001220"
+          },
+          {
+            "capture": "northern-ruins-5",
+            "frame": "NT-1E-F04",
+            "ordinal": "2122956"
+          }
+        ]
+      },
+      "paletteRefs": [
+        "C8112C",
+        "C81384"
+      ]
+    },
+    {
+      "frame": "WOODS-A-F01",
+      "record": {
+        "id": "NT-1E-F05-GD81800-PC81384",
+        "name": "NT-1E-F05",
+        "blocks": [
+          {
+            "x": -15,
+            "y": -9,
+            "flipX": false,
+            "priority": true,
+            "id": "block-0",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14188512,
+              14162176,
+              14162208,
+              14162240
+            ],
+            "nativeFrame": {
+              "address": 13830690,
+              "end": 13830705,
+              "bytes": [
+                34,
+                240,
+                51,
+                131,
+                192,
+                240,
+                51,
+                193,
+                192,
+                247,
+                113,
+                247,
+                1,
+                0,
+                51
+              ]
+            }
+          },
+          {
+            "x": 1,
+            "y": -9,
+            "flipX": false,
+            "priority": true,
+            "id": "block-1",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14162272,
+              14188512,
+              14162304,
+              14162336
+            ],
+            "nativeFrame": {
+              "address": 13830690,
+              "end": 13830705,
+              "bytes": [
+                34,
+                240,
+                51,
+                131,
+                192,
+                240,
+                51,
+                193,
+                192,
+                247,
+                113,
+                247,
+                1,
+                0,
+                51
+              ]
+            }
+          }
+        ],
+        "nativeFrame": {
+          "address": 13830690,
+          "end": 13830705,
+          "bytes": [
+            34,
+            240,
+            51,
+            131,
+            192,
+            240,
+            51,
+            193,
+            192,
+            247,
+            113,
+            247,
+            1,
+            0,
+            51
+          ]
+        },
+        "placements": [
+          {
+            "id": "block-0:tile-0",
+            "block": "block-0",
+            "quadrant": 0,
+            "x": -15,
+            "y": -9,
+            "flipX": false,
+            "flipY": false,
+            "external": {
+              "romAddress": "D87FE0",
+              "indexes": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "id": "block-0:tile-1",
+            "block": "block-0",
+            "quadrant": 1,
+            "x": -7,
+            "y": -9,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 8
+          },
+          {
+            "id": "block-0:tile-2",
+            "block": "block-0",
+            "quadrant": 2,
+            "x": -15,
+            "y": -1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 9
+          },
+          {
+            "id": "block-0:tile-3",
+            "block": "block-0",
+            "quadrant": 3,
+            "x": -7,
+            "y": -1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 10
+          },
+          {
+            "id": "block-1:tile-0",
+            "block": "block-1",
+            "quadrant": 0,
+            "x": 1,
+            "y": -9,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 11
+          },
+          {
+            "id": "block-1:tile-1",
+            "block": "block-1",
+            "quadrant": 1,
+            "x": 9,
+            "y": -9,
+            "flipX": false,
+            "flipY": false,
+            "external": {
+              "romAddress": "D87FE0",
+              "indexes": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "id": "block-1:tile-2",
+            "block": "block-1",
+            "quadrant": 2,
+            "x": 1,
+            "y": -1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 12
+          },
+          {
+            "id": "block-1:tile-3",
+            "block": "block-1",
+            "quadrant": 3,
+            "x": 9,
+            "y": -1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 13
+          }
+        ],
+        "paletteGroup": 1,
+        "captureEvidence": [
+          {
+            "capture": "northtown-ruins-2",
+            "frame": "NT-1E-F05",
+            "ordinal": "1753885"
+          },
+          {
+            "capture": "northtown-ruins-3",
+            "frame": "NT-1E-F05",
+            "ordinal": "44380281"
+          },
+          {
+            "capture": "northtown-ruins-4",
+            "frame": "NT-1E-F05",
+            "ordinal": "20083743"
+          },
+          {
+            "capture": "northern-ruins-5",
+            "frame": "NT-1E-F05",
+            "ordinal": "2205601"
+          }
+        ]
+      },
+      "paletteRefs": [
+        "C8112C",
+        "C81384"
+      ]
+    },
+    {
+      "frame": "WOODS-A-F00",
+      "record": {
+        "id": "NT-1E-F00-GD81800-PC81384",
+        "name": "Blat Up",
+        "blocks": [
+          {
+            "x": -16,
+            "y": -7,
+            "flipX": false,
+            "priority": true,
+            "id": "block-0",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14161920,
+              14161952,
+              14161984,
+              14162016
+            ],
+            "nativeFrame": {
+              "address": 13830631,
+              "end": 13830640,
+              "bytes": [
+                66,
+                7,
+                192,
+                249,
+                112,
+                249,
+                0,
+                0,
+                85
+              ]
+            }
+          },
+          {
+            "x": 0,
+            "y": -7,
+            "flipX": false,
+            "priority": true,
+            "id": "block-1",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14162048,
+              14162080,
+              14162112,
+              14162144
+            ],
+            "nativeFrame": {
+              "address": 13830631,
+              "end": 13830640,
+              "bytes": [
+                66,
+                7,
+                192,
+                249,
+                112,
+                249,
+                0,
+                0,
+                85
+              ]
+            }
+          }
+        ],
+        "nativeFrame": {
+          "address": 13830631,
+          "end": 13830640,
+          "bytes": [
+            66,
+            7,
+            192,
+            249,
+            112,
+            249,
+            0,
+            0,
+            85
+          ]
+        },
+        "placements": [
+          {
+            "id": "block-0:tile-0",
+            "block": "block-0",
+            "quadrant": 0,
+            "x": -16,
+            "y": -7,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 0
+          },
+          {
+            "id": "block-0:tile-1",
+            "block": "block-0",
+            "quadrant": 1,
+            "x": -8,
+            "y": -7,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 1
+          },
+          {
+            "id": "block-0:tile-2",
+            "block": "block-0",
+            "quadrant": 2,
+            "x": -16,
+            "y": 1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 2
+          },
+          {
+            "id": "block-0:tile-3",
+            "block": "block-0",
+            "quadrant": 3,
+            "x": -8,
+            "y": 1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 3
+          },
+          {
+            "id": "block-1:tile-0",
+            "block": "block-1",
+            "quadrant": 0,
+            "x": 0,
+            "y": -7,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 4
+          },
+          {
+            "id": "block-1:tile-1",
+            "block": "block-1",
+            "quadrant": 1,
+            "x": 8,
+            "y": -7,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 5
+          },
+          {
+            "id": "block-1:tile-2",
+            "block": "block-1",
+            "quadrant": 2,
+            "x": 0,
+            "y": 1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 6
+          },
+          {
+            "id": "block-1:tile-3",
+            "block": "block-1",
+            "quadrant": 3,
+            "x": 8,
+            "y": 1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 7
+          }
+        ],
+        "paletteGroup": 1,
+        "captureEvidence": [
+          {
+            "capture": "northtown-ruins-2",
+            "frame": "NT-1E-F00",
+            "ordinal": "1959320"
+          },
+          {
+            "capture": "northtown-ruins-3",
+            "frame": "NT-1E-F00",
+            "ordinal": "44111065"
+          },
+          {
+            "capture": "northtown-ruins-4",
+            "frame": "NT-1E-F00",
+            "ordinal": "20289694"
+          },
+          {
+            "capture": "northern-ruins-5",
+            "frame": "NT-1E-F00",
+            "ordinal": "2410929"
+          }
+        ],
+        "bounds": [
+          144,
+          0,
+          71,
+          51
+        ],
+        "origin": [
+          168,
+          27
+        ],
+        "nameEvidence": {
+          "source": "disassembly/struct-map.json",
+          "binding": "WoodsFrameD309E7",
+          "kind": "established-comment"
+        }
+      },
+      "paletteRefs": [
+        "C8112C",
+        "C81384"
+      ]
+    },
+    {
+      "frame": "WOODS-A-F01",
+      "record": {
+        "id": "NT-1E-F01-GD81800-PC81384",
+        "name": "Blat Down",
+        "blocks": [
+          {
+            "x": -15,
+            "y": -9,
+            "flipX": false,
+            "priority": true,
+            "id": "block-0",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14188512,
+              14162176,
+              14162208,
+              14162240
+            ],
+            "nativeFrame": {
+              "address": 13830640,
+              "end": 13830655,
+              "bytes": [
+                66,
+                240,
+                51,
+                131,
+                192,
+                240,
+                51,
+                193,
+                192,
+                247,
+                113,
+                247,
+                1,
+                0,
+                85
+              ]
+            }
+          },
+          {
+            "x": 1,
+            "y": -9,
+            "flipX": false,
+            "priority": true,
+            "id": "block-1",
+            "size": 16,
+            "flipY": false,
+            "tiles": [
+              14162272,
+              14188512,
+              14162304,
+              14162336
+            ],
+            "nativeFrame": {
+              "address": 13830640,
+              "end": 13830655,
+              "bytes": [
+                66,
+                240,
+                51,
+                131,
+                192,
+                240,
+                51,
+                193,
+                192,
+                247,
+                113,
+                247,
+                1,
+                0,
+                85
+              ]
+            }
+          }
+        ],
+        "nativeFrame": {
+          "address": 13830640,
+          "end": 13830655,
+          "bytes": [
+            66,
+            240,
+            51,
+            131,
+            192,
+            240,
+            51,
+            193,
+            192,
+            247,
+            113,
+            247,
+            1,
+            0,
+            85
+          ]
+        },
+        "placements": [
+          {
+            "id": "block-0:tile-0",
+            "block": "block-0",
+            "quadrant": 0,
+            "x": -15,
+            "y": -9,
+            "flipX": false,
+            "flipY": false,
+            "external": {
+              "romAddress": "D87FE0",
+              "indexes": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "id": "block-0:tile-1",
+            "block": "block-0",
+            "quadrant": 1,
+            "x": -7,
+            "y": -9,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 8
+          },
+          {
+            "id": "block-0:tile-2",
+            "block": "block-0",
+            "quadrant": 2,
+            "x": -15,
+            "y": -1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 9
+          },
+          {
+            "id": "block-0:tile-3",
+            "block": "block-0",
+            "quadrant": 3,
+            "x": -7,
+            "y": -1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 10
+          },
+          {
+            "id": "block-1:tile-0",
+            "block": "block-1",
+            "quadrant": 0,
+            "x": 1,
+            "y": -9,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 11
+          },
+          {
+            "id": "block-1:tile-1",
+            "block": "block-1",
+            "quadrant": 1,
+            "x": 9,
+            "y": -9,
+            "flipX": false,
+            "flipY": false,
+            "external": {
+              "romAddress": "D87FE0",
+              "indexes": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "id": "block-1:tile-2",
+            "block": "block-1",
+            "quadrant": 2,
+            "x": 1,
+            "y": -1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 12
+          },
+          {
+            "id": "block-1:tile-3",
+            "block": "block-1",
+            "quadrant": 3,
+            "x": 9,
+            "y": -1,
+            "flipX": false,
+            "flipY": false,
+            "segment": "blat-tiles-1",
+            "tile": 13
+          }
+        ],
+        "paletteGroup": 1,
+        "captureEvidence": [
+          {
+            "capture": "northtown-ruins-2",
+            "frame": "NT-1E-F01",
+            "ordinal": "2025338"
+          },
+          {
+            "capture": "northtown-ruins-3",
+            "frame": "NT-1E-F01",
+            "ordinal": "44248850"
+          },
+          {
+            "capture": "northtown-ruins-4",
+            "frame": "NT-1E-F01",
+            "ordinal": "20356316"
+          },
+          {
+            "capture": "northern-ruins-5",
+            "frame": "NT-1E-F01",
+            "ordinal": "2492368"
+          }
+        ],
+        "bounds": [
+          216,
+          0,
+          71,
+          51
+        ],
+        "origin": [
+          239,
+          29
+        ],
+        "nameEvidence": {
+          "source": "disassembly/struct-map.json",
+          "binding": "WoodsFrameD309F0",
+          "kind": "established-comment"
+        }
+      },
+      "paletteRefs": [
+        "C8112C",
+        "C81384"
+      ]
+    }
+  ],
+  "tileSources": "native-strip",
+  "paletteVariants": [
+    {
+      "group": 0,
+      "palette": "C81384",
+      "label": "Captured colorway"
+    },
+    {
+      "group": 1,
+      "palette": "C8112C",
+      "label": "Blat"
+    }
+  ]
+}

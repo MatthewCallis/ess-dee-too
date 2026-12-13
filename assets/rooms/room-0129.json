@@ -1,0 +1,138 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 297,
+  "name": "Sprite showroom",
+  "sections": {
+    "objects": {
+      "address": 13158872,
+      "bytes": 48
+    },
+    "assembly": {
+      "address": 13138490,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13127540,
+      "bytes": 10
+    }
+  },
+  "header": [
+    10,
+    69,
+    138,
+    4,
+    32,
+    0,
+    0,
+    28
+  ],
+  "entities": [
+    {
+      "variable": 21,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 22,
+      "y": 18,
+      "flags": 192,
+      "orientationAndLayer": 144,
+      "entity": 155,
+      "event": 0,
+      "interaction": 12,
+      "description": "Dwarf Elder"
+    },
+    {
+      "variable": 21,
+      "minimum": 1,
+      "maximum": 1,
+      "x": 20,
+      "y": 9,
+      "flags": 192,
+      "orientationAndLayer": 96,
+      "entity": 154,
+      "event": 0,
+      "interaction": 12,
+      "description": "Dwarf (shop clerk and village NPCs)"
+    },
+    {
+      "variable": 21,
+      "minimum": 1,
+      "maximum": 1,
+      "x": 19,
+      "y": 11,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 0,
+      "event": 0,
+      "interaction": 12,
+      "description": "Rabite"
+    },
+    {
+      "variable": 21,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 19,
+      "y": 10,
+      "flags": 192,
+      "orientationAndLayer": 112,
+      "entity": 226,
+      "event": 0,
+      "interaction": 12
+    },
+    {
+      "variable": 21,
+      "minimum": 3,
+      "maximum": 3,
+      "x": 19,
+      "y": 10,
+      "flags": 192,
+      "orientationAndLayer": 112,
+      "entity": 140,
+      "event": 0,
+      "interaction": 12,
+      "description": "Sprite NPC"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 119,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 120,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    460,
+    2308,
+    2308,
+    2134,
+    2134
+  ],
+  "previewStory": {
+    "0": 0
+  },
+  "provenance": {
+    "backfill": true,
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "evidence": []
+  },
+  "notes": [
+    "Fixed ROM extents: field edits only; record-count changes require relocation.",
+    "Preview uses initial native graphics and zero story values. Edit previewStory to inspect conditional placements.",
+    "Shared compressed layouts, pixel data and palettes remain separately owned ROM data."
+  ]
+}

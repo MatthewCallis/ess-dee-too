@@ -1,0 +1,305 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 402,
+  "sections": {
+    "objects": {
+      "address": 13162560,
+      "bytes": 48
+    },
+    "assembly": {
+      "address": 13140784,
+      "bytes": 102
+    },
+    "triggers": {
+      "address": 13143526,
+      "bytes": 18
+    }
+  },
+  "header": [
+    137,
+    79,
+    137,
+    4,
+    104,
+    8,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 66,
+      "y": 23,
+      "flags": 192,
+      "orientationAndLayer": 8,
+      "entity": 172,
+      "event": 1365,
+      "interaction": 1,
+      "description": "Dyluck"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 5,
+      "x": 76,
+      "y": 28,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 169,
+      "event": 1366,
+      "interaction": 4,
+      "description": "Silent helmeted ruins resident"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 5,
+      "x": 61,
+      "y": 40,
+      "flags": 0,
+      "orientationAndLayer": 8,
+      "entity": 169,
+      "event": 1366,
+      "interaction": 4,
+      "description": "Silent helmeted ruins resident"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 5,
+      "x": 70,
+      "y": 35,
+      "flags": 0,
+      "orientationAndLayer": 200,
+      "entity": 169,
+      "event": 1366,
+      "interaction": 4,
+      "description": "Silent helmeted ruins resident"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 5,
+      "x": 54,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 136,
+      "entity": 169,
+      "event": 1366,
+      "interaction": 4,
+      "description": "Silent helmeted ruins resident"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 90
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 90
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 90
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 90
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 611,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 528,
+      "x": 51,
+      "y": 7
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 527,
+      "x": 7,
+      "y": 7
+    }
+  ],
+  "triggers": [
+    1364,
+    1357,
+    1358,
+    1370,
+    1371,
+    2847,
+    2833,
+    2838,
+    2838
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "northern-ruins-6.act2",
+    "phaseOrdinal": "325050",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "northern-ruins-6 route, room 0192"
+}

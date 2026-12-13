@@ -1,0 +1,299 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 125,
+  "sections": {
+    "objects": {
+      "address": 13151712,
+      "bytes": 88
+    },
+    "assembly": {
+      "address": 13132457,
+      "bytes": 57
+    },
+    "triggers": {
+      "address": 13126142,
+      "bytes": 38
+    }
+  },
+  "header": [
+    156,
+    73,
+    156,
+    4,
+    0,
+    3,
+    0,
+    60
+  ],
+  "entities": [
+    {
+      "variable": 55,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 54,
+      "y": 10,
+      "flags": 192,
+      "orientationAndLayer": 80,
+      "entity": 189,
+      "event": 192,
+      "interaction": 4,
+      "description": "King model"
+    },
+    {
+      "variable": 55,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 42,
+      "y": 13,
+      "flags": 64,
+      "orientationAndLayer": 48,
+      "entity": 187,
+      "event": 184,
+      "interaction": 4,
+      "description": "Village Elder"
+    },
+    {
+      "variable": 55,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 56,
+      "y": 9,
+      "flags": 192,
+      "orientationAndLayer": 112,
+      "entity": 188,
+      "event": 185,
+      "interaction": 4,
+      "description": "Young woman (shared model)"
+    },
+    {
+      "variable": 55,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 13,
+      "y": 50,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 156,
+      "event": 188,
+      "interaction": 5,
+      "description": "Watts (entity 9C): shared Dwarf graphics, separate eight-frame list"
+    },
+    {
+      "variable": 55,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 24,
+      "y": 32,
+      "flags": 64,
+      "orientationAndLayer": 96,
+      "entity": 207,
+      "event": 808,
+      "interaction": 5,
+      "description": "Merchant (bar, inn and shop)"
+    },
+    {
+      "variable": 55,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 40,
+      "y": 50,
+      "flags": 64,
+      "orientationAndLayer": 96,
+      "entity": 207,
+      "event": 781,
+      "interaction": 5,
+      "description": "Merchant (bar, inn and shop)"
+    },
+    {
+      "variable": 55,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 46,
+      "y": 32,
+      "flags": 128,
+      "orientationAndLayer": 112,
+      "entity": 202,
+      "event": 189,
+      "interaction": 5,
+      "description": "Grandmother / elderly villager"
+    },
+    {
+      "variable": 55,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 66,
+      "y": 34,
+      "flags": 0,
+      "orientationAndLayer": 112,
+      "entity": 198,
+      "event": 190,
+      "interaction": 12,
+      "description": "Woman (bar / house villager)"
+    },
+    {
+      "variable": 55,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 16,
+      "y": 13,
+      "flags": 0,
+      "orientationAndLayer": 112,
+      "entity": 198,
+      "event": 186,
+      "interaction": 12,
+      "description": "Woman (bar / house villager)"
+    },
+    {
+      "variable": 55,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 13,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 48,
+      "entity": 198,
+      "event": 187,
+      "interaction": 12,
+      "description": "Woman (bar / house villager)"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 562,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 564,
+      "x": 23,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 564,
+      "x": 6,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 564,
+      "x": 29,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 564,
+      "x": 39,
+      "y": 25
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 561,
+      "x": 39,
+      "y": 12
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 561,
+      "x": 45,
+      "y": 12
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 561,
+      "x": 10,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 561,
+      "x": 13,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 561,
+      "x": 16,
+      "y": 30
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 563,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1570,
+    2708,
+    2708,
+    2706,
+    2706,
+    2707,
+    2707,
+    2709,
+    2709,
+    2716,
+    2716,
+    2704,
+    2704,
+    2705,
+    2705,
+    2717,
+    2717,
+    2703,
+    2715
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "gold-tower.act2",
+    "phaseOrdinal": "21742293",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Room identity checked against the recorded route."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Gold City interiors"
+}

@@ -1,0 +1,185 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 448,
+  "sections": {
+    "objects": {
+      "address": 13164504,
+      "bytes": 80
+    },
+    "assembly": {
+      "address": 13142108,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13143970,
+      "bytes": 0
+    }
+  },
+  "header": [
+    134,
+    30,
+    134,
+    0,
+    0,
+    0,
+    0,
+    67
+  ],
+  "entities": [
+    {
+      "variable": 111,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 40,
+      "y": 33,
+      "flags": 64,
+      "orientationAndLayer": 72,
+      "entity": 196,
+      "event": 752,
+      "interaction": 12,
+      "description": "Man (exit guard / house villager)"
+    },
+    {
+      "variable": 111,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 37,
+      "y": 37,
+      "flags": 64,
+      "orientationAndLayer": 200,
+      "entity": 197,
+      "event": 753,
+      "interaction": 12,
+      "description": "Woman (house / village)"
+    },
+    {
+      "variable": 111,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 43,
+      "y": 37,
+      "flags": 64,
+      "orientationAndLayer": 232,
+      "entity": 199,
+      "event": 754,
+      "interaction": 12,
+      "description": "Raccoon Cap Boy"
+    },
+    {
+      "variable": 111,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 40,
+      "y": 11,
+      "flags": 64,
+      "orientationAndLayer": 232,
+      "entity": 201,
+      "event": 755,
+      "interaction": 12,
+      "description": "Elderly man model, used for the Potos Elder and Northtown residents with different palettes"
+    },
+    {
+      "variable": 111,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 36,
+      "y": 14,
+      "flags": 64,
+      "orientationAndLayer": 152,
+      "entity": 198,
+      "event": 756,
+      "interaction": 12,
+      "description": "Woman (bar / house villager)"
+    },
+    {
+      "variable": 111,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 11,
+      "y": 10,
+      "flags": 64,
+      "orientationAndLayer": 72,
+      "entity": 187,
+      "event": 757,
+      "interaction": 12,
+      "description": "Village Elder"
+    },
+    {
+      "variable": 111,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 16,
+      "y": 14,
+      "flags": 64,
+      "orientationAndLayer": 72,
+      "entity": 188,
+      "event": 758,
+      "interaction": 12,
+      "description": "Young woman (shared model)"
+    },
+    {
+      "variable": 111,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 10,
+      "y": 34,
+      "flags": 64,
+      "orientationAndLayer": 232,
+      "entity": 199,
+      "event": 760,
+      "interaction": 12,
+      "description": "Raccoon Cap Boy"
+    },
+    {
+      "variable": 111,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 14,
+      "y": 33,
+      "flags": 64,
+      "orientationAndLayer": 168,
+      "entity": 200,
+      "event": 759,
+      "interaction": 12,
+      "description": "Young woman model, used in the Potos Elder's basement and by Northtown residents with different palettes"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 644,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 645,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "flammie-flying.act2",
+    "phaseOrdinal": "152119619",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "flammie-flying route, room 01C0"
+}

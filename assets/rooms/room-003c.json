@@ -1,0 +1,129 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 60,
+  "name": "Spring Beak arena",
+  "sections": {
+    "objects": {
+      "address": 13148288,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13129934,
+      "bytes": 32
+    },
+    "triggers": {
+      "address": 13125240,
+      "bytes": 20
+    }
+  },
+  "header": [
+    1,
+    25,
+    129,
+    0,
+    0,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 33,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 15,
+      "y": 10,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 93,
+      "event": 593,
+      "interaction": 12,
+      "description": "Spring Beak"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 294,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 33,
+      "minimum": 0,
+      "maximum": 2,
+      "layout": 296,
+      "x": 12,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 33,
+      "minimum": 0,
+      "maximum": 2,
+      "layout": 298,
+      "x": 16,
+      "y": 23
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 295,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 33,
+      "minimum": 0,
+      "maximum": 2,
+      "layout": 297,
+      "x": 12,
+      "y": 0
+    },
+    {
+      "layer": 2,
+      "variable": 33,
+      "minimum": 0,
+      "maximum": 2,
+      "layout": 299,
+      "x": 16,
+      "y": 23
+    }
+  ],
+  "triggers": [
+    2598,
+    2598,
+    2598,
+    2598,
+    2598,
+    2530,
+    2530,
+    2530,
+    2530,
+    2530
+  ],
+  "previewStory": {
+    "0": 1,
+    "33": 2
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "axe-beak",
+    "evidence": "axe-beak/findings.json",
+    "sourceKind": "native ROM records; preview uses first observed room-entry story state"
+  },
+  "notes": [
+    "Fixed ROM extents; shared map layouts and graphics retain separate ownership.",
+    "Initial background view omits later animation, actors, camera, BG3 and color math."
+  ]
+}

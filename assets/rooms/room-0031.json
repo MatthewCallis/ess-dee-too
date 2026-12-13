@@ -1,0 +1,299 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 49,
+  "name": "Upper Lands winter",
+  "sections": {
+    "objects": {
+      "address": 13147488,
+      "bytes": 96
+    },
+    "assembly": {
+      "address": 13129579,
+      "bytes": 57
+    },
+    "triggers": {
+      "address": 13125104,
+      "bytes": 12
+    }
+  },
+  "header": [
+    193,
+    194,
+    129,
+    4,
+    128,
+    4,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 1,
+      "maximum": 15,
+      "x": 23,
+      "y": 22,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 24,
+      "event": 1,
+      "interaction": 12,
+      "description": "Steamed Crab"
+    },
+    {
+      "variable": 0,
+      "minimum": 1,
+      "maximum": 15,
+      "x": 27,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 24,
+      "event": 1,
+      "interaction": 12,
+      "description": "Steamed Crab"
+    },
+    {
+      "variable": 0,
+      "minimum": 1,
+      "maximum": 15,
+      "x": 38,
+      "y": 29,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 24,
+      "event": 1,
+      "interaction": 12,
+      "description": "Steamed Crab"
+    },
+    {
+      "variable": 0,
+      "minimum": 1,
+      "maximum": 15,
+      "x": 36,
+      "y": 44,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 24,
+      "event": 1,
+      "interaction": 12,
+      "description": "Steamed Crab"
+    },
+    {
+      "variable": 0,
+      "minimum": 1,
+      "maximum": 15,
+      "x": 25,
+      "y": 46,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 24,
+      "event": 1,
+      "interaction": 12,
+      "description": "Steamed Crab"
+    },
+    {
+      "variable": 0,
+      "minimum": 1,
+      "maximum": 15,
+      "x": 39,
+      "y": 40,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 24,
+      "event": 1,
+      "interaction": 12,
+      "description": "Steamed Crab"
+    },
+    {
+      "variable": 0,
+      "minimum": 1,
+      "maximum": 15,
+      "x": 19,
+      "y": 31,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 24,
+      "event": 1,
+      "interaction": 12,
+      "description": "Steamed Crab"
+    },
+    {
+      "variable": 0,
+      "minimum": 1,
+      "maximum": 15,
+      "x": 11,
+      "y": 23,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 21,
+      "event": 1,
+      "interaction": 12,
+      "description": "Nemesis Owl"
+    },
+    {
+      "variable": 0,
+      "minimum": 1,
+      "maximum": 15,
+      "x": 11,
+      "y": 38,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 21,
+      "event": 1,
+      "interaction": 12,
+      "description": "Nemesis Owl"
+    },
+    {
+      "variable": 0,
+      "minimum": 1,
+      "maximum": 15,
+      "x": 36,
+      "y": 42,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 21,
+      "event": 1,
+      "interaction": 12,
+      "description": "Nemesis Owl"
+    },
+    {
+      "variable": 0,
+      "minimum": 1,
+      "maximum": 15,
+      "x": 36,
+      "y": 42,
+      "flags": 0,
+      "orientationAndLayer": 71,
+      "entity": 204,
+      "event": 0,
+      "interaction": 0,
+      "description": "Flying Dragon"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 275,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 265,
+      "x": 32,
+      "y": 14
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 264,
+      "x": 7,
+      "y": 45
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 262,
+      "x": 17,
+      "y": 35
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 283,
+      "x": 18,
+      "y": 32
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 371,
+      "x": 24,
+      "y": 20
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 276,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 274,
+      "x": 32,
+      "y": 10
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 273,
+      "x": 7,
+      "y": 46
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 289,
+      "x": 16,
+      "y": 31
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 372,
+      "x": 24,
+      "y": 20
+    }
+  ],
+  "triggers": [
+    1561,
+    580,
+    580,
+    580,
+    583,
+    583
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "sprite-village",
+    "evidence": "sprite-village/findings.json",
+    "sourceKind": "native ROM records; preview uses first observed room-entry story state"
+  },
+  "notes": [
+    "Fixed ROM extents; shared map layouts and graphics retain separate ownership.",
+    "Initial background view omits later animation, actors, camera, BG3 and color math."
+  ]
+}

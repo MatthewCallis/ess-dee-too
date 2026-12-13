@@ -1,0 +1,3097 @@
+{
+  "version": 1,
+  "width": 288,
+  "height": 356,
+  "paletteRefs": [
+    "C825CC"
+  ],
+  "guideIndex": 16,
+  "frames": [
+    {
+      "id": "CASTLE-BA-F00",
+      "name": "Elinee, frame 00; pose unresolved",
+      "bounds": [
+        0,
+        0,
+        71,
+        59
+      ],
+      "origin": [
+        24,
+        37
+      ],
+      "blocks": [
+        {
+          "x": -16,
+          "y": -17,
+          "flipX": false,
+          "priority": true,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14450656,
+            14422656,
+            14422688,
+            14422720
+          ]
+        },
+        {
+          "x": 0,
+          "y": -17,
+          "flipX": true,
+          "priority": true,
+          "id": "block-1",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14450656,
+            14422656,
+            14422688,
+            14422720
+          ]
+        },
+        {
+          "x": -16,
+          "y": -1,
+          "flipX": false,
+          "priority": false,
+          "id": "block-2",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14422752,
+            14422784,
+            14422816,
+            14422848
+          ]
+        },
+        {
+          "x": 0,
+          "y": -1,
+          "flipX": true,
+          "priority": false,
+          "id": "block-3",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14422752,
+            14422784,
+            14422816,
+            14422848
+          ]
+        }
+      ],
+      "nativeFrame": {
+        "address": 13789420,
+        "end": 13789439,
+        "bytes": [
+          4,
+          176,
+          54,
+          2,
+          192,
+          176,
+          54,
+          6,
+          192,
+          51,
+          192,
+          239,
+          112,
+          239,
+          128,
+          127,
+          112,
+          127,
+          128
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -16,
+          "y": -17,
+          "flipX": false,
+          "flipY": false,
+          "external": {
+            "romAddress": "DC7FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -8,
+          "y": -17,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 0
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -16,
+          "y": -9,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 1
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -8,
+          "y": -9,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 2
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 8,
+          "y": -17,
+          "flipX": true,
+          "flipY": false,
+          "external": {
+            "romAddress": "DC7FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 0,
+          "y": -17,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 0
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 8,
+          "y": -9,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 1
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 0,
+          "y": -9,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 2
+        },
+        {
+          "id": "block-2:tile-0",
+          "block": "block-2",
+          "quadrant": 0,
+          "x": -16,
+          "y": -1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 3
+        },
+        {
+          "id": "block-2:tile-1",
+          "block": "block-2",
+          "quadrant": 1,
+          "x": -8,
+          "y": -1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 4
+        },
+        {
+          "id": "block-2:tile-2",
+          "block": "block-2",
+          "quadrant": 2,
+          "x": -16,
+          "y": 7,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 5
+        },
+        {
+          "id": "block-2:tile-3",
+          "block": "block-2",
+          "quadrant": 3,
+          "x": -8,
+          "y": 7,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 6
+        },
+        {
+          "id": "block-3:tile-0",
+          "block": "block-3",
+          "quadrant": 0,
+          "x": 8,
+          "y": -1,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 3
+        },
+        {
+          "id": "block-3:tile-1",
+          "block": "block-3",
+          "quadrant": 1,
+          "x": 0,
+          "y": -1,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 4
+        },
+        {
+          "id": "block-3:tile-2",
+          "block": "block-3",
+          "quadrant": 2,
+          "x": 8,
+          "y": 7,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 5
+        },
+        {
+          "id": "block-3:tile-3",
+          "block": "block-3",
+          "quadrant": 3,
+          "x": 0,
+          "y": 7,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 6
+        }
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "CastleFrameD268EC",
+        "kind": "entity-only"
+      }
+    },
+    {
+      "id": "CASTLE-BA-F01",
+      "name": "Elinee, frame 01; pose unresolved",
+      "bounds": [
+        72,
+        0,
+        71,
+        59
+      ],
+      "origin": [
+        96,
+        36
+      ],
+      "blocks": [
+        {
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "priority": true,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14450656,
+            14422880,
+            14422688,
+            14422912
+          ]
+        },
+        {
+          "x": 0,
+          "y": -16,
+          "flipX": true,
+          "priority": true,
+          "id": "block-1",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14450656,
+            14422880,
+            14422688,
+            14422912
+          ]
+        },
+        {
+          "x": -16,
+          "y": 0,
+          "flipX": false,
+          "priority": false,
+          "id": "block-2",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14422944,
+            14422976,
+            14423008,
+            14423040
+          ]
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "flipX": true,
+          "priority": false,
+          "id": "block-3",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14422944,
+            14422976,
+            14423008,
+            14423040
+          ]
+        }
+      ],
+      "nativeFrame": {
+        "address": 13789439,
+        "end": 13789466,
+        "bytes": [
+          4,
+          176,
+          54,
+          112,
+          0,
+          16,
+          0,
+          128,
+          0,
+          176,
+          54,
+          112,
+          0,
+          16,
+          0,
+          132,
+          192,
+          147,
+          192,
+          240,
+          112,
+          240,
+          128,
+          0,
+          112,
+          0,
+          128
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "external": {
+            "romAddress": "DC7FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 7
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -16,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 1
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -8,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 8
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 8,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "external": {
+            "romAddress": "DC7FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 0,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 7
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 8,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 1
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 0,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 8
+        },
+        {
+          "id": "block-2:tile-0",
+          "block": "block-2",
+          "quadrant": 0,
+          "x": -16,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 9
+        },
+        {
+          "id": "block-2:tile-1",
+          "block": "block-2",
+          "quadrant": 1,
+          "x": -8,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 10
+        },
+        {
+          "id": "block-2:tile-2",
+          "block": "block-2",
+          "quadrant": 2,
+          "x": -16,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 11
+        },
+        {
+          "id": "block-2:tile-3",
+          "block": "block-2",
+          "quadrant": 3,
+          "x": -8,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 12
+        },
+        {
+          "id": "block-3:tile-0",
+          "block": "block-3",
+          "quadrant": 0,
+          "x": 8,
+          "y": 0,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 9
+        },
+        {
+          "id": "block-3:tile-1",
+          "block": "block-3",
+          "quadrant": 1,
+          "x": 0,
+          "y": 0,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 10
+        },
+        {
+          "id": "block-3:tile-2",
+          "block": "block-3",
+          "quadrant": 2,
+          "x": 8,
+          "y": 8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 11
+        },
+        {
+          "id": "block-3:tile-3",
+          "block": "block-3",
+          "quadrant": 3,
+          "x": 0,
+          "y": 8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 12
+        }
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "CastleFrameD268FF",
+        "kind": "entity-only"
+      }
+    },
+    {
+      "id": "CASTLE-BA-F02",
+      "name": "Elinee, frame 02; pose unresolved",
+      "bounds": [
+        144,
+        0,
+        71,
+        59
+      ],
+      "origin": [
+        176,
+        37
+      ],
+      "blocks": [
+        {
+          "x": -8,
+          "y": -17,
+          "flipX": false,
+          "priority": true,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14423072,
+            14423104,
+            14423136,
+            14423168
+          ]
+        },
+        {
+          "x": -24,
+          "y": -1,
+          "flipX": false,
+          "priority": false,
+          "id": "block-1",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14450656,
+            14450656,
+            14450656,
+            14423328
+          ]
+        },
+        {
+          "x": -8,
+          "y": -1,
+          "flipX": false,
+          "priority": false,
+          "id": "block-2",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14423200,
+            14423232,
+            14423264,
+            14423296
+          ]
+        }
+      ],
+      "nativeFrame": {
+        "address": 13789466,
+        "end": 13789481,
+        "bytes": [
+          3,
+          211,
+          192,
+          178,
+          182,
+          80,
+          1,
+          19,
+          193,
+          239,
+          120,
+          127,
+          104,
+          127,
+          120
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -8,
+          "y": -17,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 13
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": 0,
+          "y": -17,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 14
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -8,
+          "y": -9,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 15
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": 0,
+          "y": -9,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 16
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": -24,
+          "y": -1,
+          "flipX": false,
+          "flipY": false,
+          "external": {
+            "romAddress": "DC7FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": -16,
+          "y": -1,
+          "flipX": false,
+          "flipY": false,
+          "external": {
+            "romAddress": "DC7FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": -24,
+          "y": 7,
+          "flipX": false,
+          "flipY": false,
+          "external": {
+            "romAddress": "DC7FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": -16,
+          "y": 7,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 21
+        },
+        {
+          "id": "block-2:tile-0",
+          "block": "block-2",
+          "quadrant": 0,
+          "x": -8,
+          "y": -1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 17
+        },
+        {
+          "id": "block-2:tile-1",
+          "block": "block-2",
+          "quadrant": 1,
+          "x": 0,
+          "y": -1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 18
+        },
+        {
+          "id": "block-2:tile-2",
+          "block": "block-2",
+          "quadrant": 2,
+          "x": -8,
+          "y": 7,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 19
+        },
+        {
+          "id": "block-2:tile-3",
+          "block": "block-2",
+          "quadrant": 3,
+          "x": 0,
+          "y": 7,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 20
+        }
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "CastleFrameD2691A",
+        "kind": "entity-only"
+      }
+    },
+    {
+      "id": "CASTLE-BA-F03",
+      "name": "Elinee, frame 03; pose unresolved",
+      "bounds": [
+        216,
+        0,
+        71,
+        59
+      ],
+      "origin": [
+        240,
+        36
+      ],
+      "blocks": [
+        {
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "priority": true,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14423360,
+            14422656,
+            14423392,
+            14423424
+          ]
+        },
+        {
+          "x": 0,
+          "y": -16,
+          "flipX": true,
+          "priority": true,
+          "id": "block-1",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14423360,
+            14422656,
+            14423392,
+            14423424
+          ]
+        },
+        {
+          "x": -16,
+          "y": 0,
+          "flipX": true,
+          "priority": false,
+          "id": "block-2",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14423456,
+            14423488,
+            14423520,
+            14423552
+          ]
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "flipX": false,
+          "priority": false,
+          "id": "block-3",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14423456,
+            14423488,
+            14423520,
+            14423552
+          ]
+        }
+      ],
+      "nativeFrame": {
+        "address": 13789481,
+        "end": 13789504,
+        "bytes": [
+          4,
+          96,
+          1,
+          0,
+          0,
+          113,
+          193,
+          96,
+          1,
+          0,
+          0,
+          117,
+          193,
+          147,
+          193,
+          240,
+          112,
+          240,
+          128,
+          0,
+          240,
+          0,
+          0
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 22
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 0
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -16,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 23
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -8,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 24
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 8,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 22
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 0,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 0
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 8,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 23
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 0,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 24
+        },
+        {
+          "id": "block-2:tile-0",
+          "block": "block-2",
+          "quadrant": 0,
+          "x": -8,
+          "y": 0,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 25
+        },
+        {
+          "id": "block-2:tile-1",
+          "block": "block-2",
+          "quadrant": 1,
+          "x": -16,
+          "y": 0,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 26
+        },
+        {
+          "id": "block-2:tile-2",
+          "block": "block-2",
+          "quadrant": 2,
+          "x": -8,
+          "y": 8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 27
+        },
+        {
+          "id": "block-2:tile-3",
+          "block": "block-2",
+          "quadrant": 3,
+          "x": -16,
+          "y": 8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 28
+        },
+        {
+          "id": "block-3:tile-0",
+          "block": "block-3",
+          "quadrant": 0,
+          "x": 0,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 25
+        },
+        {
+          "id": "block-3:tile-1",
+          "block": "block-3",
+          "quadrant": 1,
+          "x": 8,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 26
+        },
+        {
+          "id": "block-3:tile-2",
+          "block": "block-3",
+          "quadrant": 2,
+          "x": 0,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 27
+        },
+        {
+          "id": "block-3:tile-3",
+          "block": "block-3",
+          "quadrant": 3,
+          "x": 8,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 28
+        }
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "CastleFrameD26929",
+        "kind": "entity-only"
+      }
+    },
+    {
+      "id": "CASTLE-BA-F04",
+      "name": "Elinee, frame 04; pose unresolved",
+      "bounds": [
+        0,
+        60,
+        71,
+        59
+      ],
+      "origin": [
+        24,
+        96
+      ],
+      "blocks": [
+        {
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "priority": true,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14450656,
+            14422656,
+            14423584,
+            14423616
+          ]
+        },
+        {
+          "x": 0,
+          "y": -16,
+          "flipX": false,
+          "priority": true,
+          "id": "block-1",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14423744,
+            14423776,
+            14423808,
+            14423840
+          ]
+        },
+        {
+          "x": -16,
+          "y": 0,
+          "flipX": false,
+          "priority": false,
+          "id": "block-2",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14423648,
+            14423680,
+            14424096,
+            14423712
+          ]
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "flipX": false,
+          "priority": false,
+          "id": "block-3",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14423872,
+            14423904,
+            14423520,
+            14423552
+          ]
+        }
+      ],
+      "nativeFrame": {
+        "address": 13789504,
+        "end": 13789531,
+        "bytes": [
+          4,
+          176,
+          54,
+          0,
+          0,
+          209,
+          193,
+          35,
+          194,
+          241,
+          193,
+          208,
+          2,
+          16,
+          2,
+          97,
+          194,
+          177,
+          193,
+          240,
+          112,
+          240,
+          0,
+          0,
+          112,
+          0,
+          0
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "external": {
+            "romAddress": "DC7FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 0
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -16,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 29
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -8,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 30
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 0,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 34
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 35
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 0,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 36
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 8,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 37
+        },
+        {
+          "id": "block-2:tile-0",
+          "block": "block-2",
+          "quadrant": 0,
+          "x": -16,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 31
+        },
+        {
+          "id": "block-2:tile-1",
+          "block": "block-2",
+          "quadrant": 1,
+          "x": -8,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 32
+        },
+        {
+          "id": "block-2:tile-2",
+          "block": "block-2",
+          "quadrant": 2,
+          "x": -16,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-2",
+          "tile": 0
+        },
+        {
+          "id": "block-2:tile-3",
+          "block": "block-2",
+          "quadrant": 3,
+          "x": -8,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 33
+        },
+        {
+          "id": "block-3:tile-0",
+          "block": "block-3",
+          "quadrant": 0,
+          "x": 0,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 38
+        },
+        {
+          "id": "block-3:tile-1",
+          "block": "block-3",
+          "quadrant": 1,
+          "x": 8,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 39
+        },
+        {
+          "id": "block-3:tile-2",
+          "block": "block-3",
+          "quadrant": 2,
+          "x": 0,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 27
+        },
+        {
+          "id": "block-3:tile-3",
+          "block": "block-3",
+          "quadrant": 3,
+          "x": 8,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 28
+        }
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "CastleFrameD26940",
+        "kind": "entity-only"
+      }
+    },
+    {
+      "id": "ENTITY-BA-F005",
+      "name": "Static frame 5; pose unresolved",
+      "blocks": [
+        {
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "priority": true,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14450656,
+            14423936,
+            14423584,
+            14423968
+          ]
+        },
+        {
+          "x": 0,
+          "y": -16,
+          "flipX": true,
+          "priority": true,
+          "id": "block-1",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14450656,
+            14423936,
+            14423584,
+            14423968
+          ]
+        },
+        {
+          "x": -16,
+          "y": 0,
+          "flipX": false,
+          "priority": false,
+          "id": "block-2",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14422752,
+            14424000,
+            14422816,
+            14422848
+          ]
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "flipX": true,
+          "priority": false,
+          "id": "block-3",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14422752,
+            14424000,
+            14422816,
+            14422848
+          ]
+        }
+      ],
+      "nativeFrame": {
+        "address": 13789531,
+        "end": 13789568,
+        "bytes": [
+          4,
+          176,
+          54,
+          128,
+          2,
+          208,
+          1,
+          144,
+          2,
+          176,
+          54,
+          128,
+          2,
+          208,
+          1,
+          144,
+          2,
+          48,
+          0,
+          160,
+          2,
+          81,
+          192,
+          48,
+          0,
+          160,
+          2,
+          81,
+          192,
+          240,
+          112,
+          240,
+          128,
+          0,
+          112,
+          0,
+          128
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "external": {
+            "romAddress": "DC7FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "neighbor-dc1780",
+          "tile": 0
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -16,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 29
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -8,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "neighbor-dc1780",
+          "tile": 1
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 8,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "external": {
+            "romAddress": "DC7FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 0,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "neighbor-dc1780",
+          "tile": 0
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 8,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 29
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 0,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "neighbor-dc1780",
+          "tile": 1
+        },
+        {
+          "id": "block-2:tile-0",
+          "block": "block-2",
+          "quadrant": 0,
+          "x": -16,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 3
+        },
+        {
+          "id": "block-2:tile-1",
+          "block": "block-2",
+          "quadrant": 1,
+          "x": -8,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "neighbor-dc1780",
+          "tile": 2
+        },
+        {
+          "id": "block-2:tile-2",
+          "block": "block-2",
+          "quadrant": 2,
+          "x": -16,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 5
+        },
+        {
+          "id": "block-2:tile-3",
+          "block": "block-2",
+          "quadrant": 3,
+          "x": -8,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 6
+        },
+        {
+          "id": "block-3:tile-0",
+          "block": "block-3",
+          "quadrant": 0,
+          "x": 8,
+          "y": 0,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 3
+        },
+        {
+          "id": "block-3:tile-1",
+          "block": "block-3",
+          "quadrant": 1,
+          "x": 0,
+          "y": 0,
+          "flipX": true,
+          "flipY": false,
+          "segment": "neighbor-dc1780",
+          "tile": 2
+        },
+        {
+          "id": "block-3:tile-2",
+          "block": "block-3",
+          "quadrant": 2,
+          "x": 8,
+          "y": 8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 5
+        },
+        {
+          "id": "block-3:tile-3",
+          "block": "block-3",
+          "quadrant": 3,
+          "x": 0,
+          "y": 8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 6
+        }
+      ],
+      "paletteGroup": 0,
+      "staticEvidence": {
+        "directoryPointer": 13764784,
+        "entity": 186,
+        "scope": "ROM directory geometry with an existing atlas palette; no capture/timing claim."
+      },
+      "bounds": [
+        72,
+        60,
+        71,
+        59
+      ],
+      "origin": [
+        96,
+        96
+      ]
+    },
+    {
+      "id": "ENTITY-BA-F006",
+      "name": "Static frame 6; pose unresolved",
+      "blocks": [
+        {
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "priority": true,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14450656,
+            14424128,
+            14422688,
+            14424032
+          ]
+        },
+        {
+          "x": 0,
+          "y": -16,
+          "flipX": true,
+          "priority": true,
+          "id": "block-1",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14450656,
+            14424128,
+            14422688,
+            14424032
+          ]
+        },
+        {
+          "x": -16,
+          "y": 0,
+          "flipX": false,
+          "priority": false,
+          "id": "block-2",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14422752,
+            14424064,
+            14422816,
+            14422848
+          ]
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "flipX": true,
+          "priority": false,
+          "id": "block-3",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14422752,
+            14424064,
+            14422816,
+            14422848
+          ]
+        }
+      ],
+      "nativeFrame": {
+        "address": 13789568,
+        "end": 13789605,
+        "bytes": [
+          4,
+          176,
+          54,
+          224,
+          2,
+          16,
+          0,
+          176,
+          2,
+          176,
+          54,
+          224,
+          2,
+          16,
+          0,
+          176,
+          2,
+          48,
+          0,
+          192,
+          2,
+          81,
+          192,
+          48,
+          0,
+          192,
+          2,
+          81,
+          192,
+          240,
+          112,
+          240,
+          128,
+          0,
+          112,
+          0,
+          128
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "external": {
+            "romAddress": "DC7FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "neighbor-dc1840",
+          "tile": 0
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -16,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 1
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -8,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "neighbor-dc17e0",
+          "tile": 0
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 8,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "external": {
+            "romAddress": "DC7FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 0,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "neighbor-dc1840",
+          "tile": 0
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 8,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 1
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 0,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "neighbor-dc17e0",
+          "tile": 0
+        },
+        {
+          "id": "block-2:tile-0",
+          "block": "block-2",
+          "quadrant": 0,
+          "x": -16,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 3
+        },
+        {
+          "id": "block-2:tile-1",
+          "block": "block-2",
+          "quadrant": 1,
+          "x": -8,
+          "y": 0,
+          "flipX": false,
+          "flipY": false,
+          "segment": "neighbor-dc17e0",
+          "tile": 1
+        },
+        {
+          "id": "block-2:tile-2",
+          "block": "block-2",
+          "quadrant": 2,
+          "x": -16,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 5
+        },
+        {
+          "id": "block-2:tile-3",
+          "block": "block-2",
+          "quadrant": 3,
+          "x": -8,
+          "y": 8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 6
+        },
+        {
+          "id": "block-3:tile-0",
+          "block": "block-3",
+          "quadrant": 0,
+          "x": 8,
+          "y": 0,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 3
+        },
+        {
+          "id": "block-3:tile-1",
+          "block": "block-3",
+          "quadrant": 1,
+          "x": 0,
+          "y": 0,
+          "flipX": true,
+          "flipY": false,
+          "segment": "neighbor-dc17e0",
+          "tile": 1
+        },
+        {
+          "id": "block-3:tile-2",
+          "block": "block-3",
+          "quadrant": 2,
+          "x": 8,
+          "y": 8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 5
+        },
+        {
+          "id": "block-3:tile-3",
+          "block": "block-3",
+          "quadrant": 3,
+          "x": 0,
+          "y": 8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "elinee-tiles-1",
+          "tile": 6
+        }
+      ],
+      "paletteGroup": 0,
+      "staticEvidence": {
+        "directoryPointer": 13764786,
+        "entity": 186,
+        "scope": "ROM directory geometry with an existing atlas palette; no capture/timing claim."
+      },
+      "bounds": [
+        144,
+        60,
+        71,
+        59
+      ],
+      "origin": [
+        168,
+        96
+      ]
+    }
+  ],
+  "segments": {
+    "elinee-tiles-1": {
+      "romAddress": "DC1280",
+      "palette": 0,
+      "tileAtlas": {
+        "bounds": [
+          4,
+          140,
+          160,
+          30
+        ],
+        "columns": 16,
+        "step": 10,
+        "sourceOnly": []
+      },
+      "tiles": [
+        {
+          "x": 4,
+          "y": 140
+        },
+        {
+          "x": 14,
+          "y": 140
+        },
+        {
+          "x": 24,
+          "y": 140
+        },
+        {
+          "x": 34,
+          "y": 140
+        },
+        {
+          "x": 44,
+          "y": 140
+        },
+        {
+          "x": 54,
+          "y": 140
+        },
+        {
+          "x": 64,
+          "y": 140
+        },
+        {
+          "x": 74,
+          "y": 140
+        },
+        {
+          "x": 84,
+          "y": 140
+        },
+        {
+          "x": 94,
+          "y": 140
+        },
+        {
+          "x": 104,
+          "y": 140
+        },
+        {
+          "x": 114,
+          "y": 140
+        },
+        {
+          "x": 124,
+          "y": 140
+        },
+        {
+          "x": 134,
+          "y": 140
+        },
+        {
+          "x": 144,
+          "y": 140
+        },
+        {
+          "x": 154,
+          "y": 140
+        },
+        {
+          "x": 4,
+          "y": 150
+        },
+        {
+          "x": 14,
+          "y": 150
+        },
+        {
+          "x": 24,
+          "y": 150
+        },
+        {
+          "x": 34,
+          "y": 150
+        },
+        {
+          "x": 44,
+          "y": 150
+        },
+        {
+          "x": 54,
+          "y": 150
+        },
+        {
+          "x": 64,
+          "y": 150
+        },
+        {
+          "x": 74,
+          "y": 150
+        },
+        {
+          "x": 84,
+          "y": 150
+        },
+        {
+          "x": 94,
+          "y": 150
+        },
+        {
+          "x": 104,
+          "y": 150
+        },
+        {
+          "x": 114,
+          "y": 150
+        },
+        {
+          "x": 124,
+          "y": 150
+        },
+        {
+          "x": 134,
+          "y": 150
+        },
+        {
+          "x": 144,
+          "y": 150
+        },
+        {
+          "x": 154,
+          "y": 150
+        },
+        {
+          "x": 4,
+          "y": 160
+        },
+        {
+          "x": 14,
+          "y": 160
+        },
+        {
+          "x": 24,
+          "y": 160
+        },
+        {
+          "x": 34,
+          "y": 160
+        },
+        {
+          "x": 44,
+          "y": 160
+        },
+        {
+          "x": 54,
+          "y": 160
+        },
+        {
+          "x": 64,
+          "y": 160
+        },
+        {
+          "x": 74,
+          "y": 160
+        }
+      ]
+    },
+    "elinee-tiles-2": {
+      "romAddress": "DC1820",
+      "palette": 0,
+      "tileAtlas": {
+        "bounds": [
+          4,
+          194,
+          160,
+          10
+        ],
+        "columns": 16,
+        "step": 10,
+        "sourceOnly": []
+      },
+      "tiles": [
+        {
+          "x": 4,
+          "y": 194
+        }
+      ]
+    },
+    "neighbor-dc1780": {
+      "romAddress": "DC1780",
+      "palette": 0,
+      "tiles": [
+        {
+          "x": 4,
+          "y": 228
+        },
+        {
+          "x": 14,
+          "y": 228
+        },
+        {
+          "x": 24,
+          "y": 228
+        }
+      ],
+      "tileAtlas": {
+        "bounds": [
+          4,
+          228,
+          160,
+          10
+        ],
+        "columns": 16,
+        "step": 10,
+        "sourceOnly": []
+      }
+    },
+    "neighbor-dc17e0": {
+      "romAddress": "DC17E0",
+      "palette": 0,
+      "tiles": [
+        {
+          "x": 4,
+          "y": 262
+        },
+        {
+          "x": 14,
+          "y": 262
+        }
+      ],
+      "tileAtlas": {
+        "bounds": [
+          4,
+          262,
+          160,
+          10
+        ],
+        "columns": 16,
+        "step": 10,
+        "sourceOnly": []
+      }
+    },
+    "neighbor-dc1840": {
+      "romAddress": "DC1840",
+      "palette": 0,
+      "tiles": [
+        {
+          "x": 4,
+          "y": 296
+        }
+      ],
+      "tileAtlas": {
+        "bounds": [
+          4,
+          296,
+          160,
+          10
+        ],
+        "columns": 16,
+        "step": 10,
+        "sourceOnly": []
+      }
+    },
+    "stored-dc1860": {
+      "romAddress": "DC1860",
+      "palette": 0,
+      "tiles": [
+        {
+          "x": 4,
+          "y": 342
+        }
+      ],
+      "tileAtlas": {
+        "bounds": [
+          4,
+          342,
+          10,
+          10
+        ],
+        "columns": 28,
+        "step": 10,
+        "sourceOnly": [
+          0
+        ]
+      }
+    }
+  },
+  "tileSources": "native-strip"
+}

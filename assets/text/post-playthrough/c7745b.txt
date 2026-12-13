@@ -1,0 +1,1 @@
+ R WEAPON SKILL              MAGIC SKILL{raw:0}

@@ -1,0 +1,324 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 409,
+  "sections": {
+    "objects": {
+      "address": 13163128,
+      "bytes": 56
+    },
+    "assembly": {
+      "address": 13141302,
+      "bytes": 107
+    },
+    "triggers": {
+      "address": 13143646,
+      "bytes": 12
+    }
+  },
+  "header": [
+    137,
+    80,
+    137,
+    0,
+    96,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 12,
+      "y": 24,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 54,
+      "event": 1,
+      "interaction": 12,
+      "description": "Ghoul"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 20,
+      "y": 24,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 54,
+      "event": 1,
+      "interaction": 12,
+      "description": "Ghoul"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 12,
+      "y": 23,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 55,
+      "event": 1,
+      "interaction": 12,
+      "description": "Imp"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 18,
+      "y": 23,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 55,
+      "event": 1,
+      "interaction": 12,
+      "description": "Imp"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 16,
+      "y": 15,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 55,
+      "event": 1,
+      "interaction": 12,
+      "description": "Imp"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 16,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 35,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mystic Book"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 137,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 229,
+      "x": 11,
+      "y": 21
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 227,
+      "x": 13,
+      "y": 11
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 226,
+      "x": 41,
+      "y": 10
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 229,
+      "x": 11,
+      "y": 53
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 227,
+      "x": 13,
+      "y": 43
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 228,
+      "x": 42,
+      "y": 43
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 229,
+      "x": 43,
+      "y": 53
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 611,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 225,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 230,
+      "x": 9,
+      "y": 10
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 225,
+      "x": 32,
+      "y": 0
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 231,
+      "x": 41,
+      "y": 10
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 225,
+      "x": 0,
+      "y": 32
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 230,
+      "x": 9,
+      "y": 42
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 225,
+      "x": 32,
+      "y": 32
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 255,
+      "x": 47,
+      "y": 28
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 255,
+      "x": 47,
+      "y": 60
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 255,
+      "x": 15,
+      "y": 28
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 255,
+      "x": 15,
+      "y": 60
+    }
+  ],
+  "triggers": [
+    2843,
+    2844,
+    2841,
+    2841,
+    2846,
+    2846
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "northtown-ruins-3.act2",
+    "phaseOrdinal": "3538455",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "northtown-ruins-3 route, room 0199"
+}

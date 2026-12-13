@@ -1,0 +1,101 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 109,
+  "name": "Room $06D",
+  "sections": {
+    "objects": {
+      "address": 13151024,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13131740,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13125854,
+      "bytes": 12
+    }
+  },
+  "header": [
+    194,
+    154,
+    130,
+    4,
+    128,
+    1,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 17,
+      "minimum": 13,
+      "maximum": 13,
+      "x": 15,
+      "y": 11,
+      "flags": 0,
+      "orientationAndLayer": 128,
+      "entity": 5,
+      "event": 1,
+      "interaction": 4
+    },
+    {
+      "variable": 17,
+      "minimum": 13,
+      "maximum": 13,
+      "x": 8,
+      "y": 10,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 5,
+      "event": 1,
+      "interaction": 4
+    },
+    {
+      "variable": 17,
+      "minimum": 13,
+      "maximum": 13,
+      "x": 11,
+      "y": 14,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 5,
+      "event": 1,
+      "interaction": 4
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 246,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 247,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    560,
+    561,
+    561,
+    2367,
+    2367,
+    2367
+  ],
+  "previewStory": {
+    "0": 0
+  }
+}

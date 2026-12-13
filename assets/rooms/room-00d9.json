@@ -1,0 +1,120 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 217,
+  "name": "Pure Land room $00D9",
+  "sections": {
+    "objects": {
+      "address": 13155344,
+      "bytes": 40
+    },
+    "assembly": {
+      "address": 13135175,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13126848,
+      "bytes": 8
+    }
+  },
+  "header": [
+    30,
+    182,
+    158,
+    0,
+    224,
+    21,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 21,
+      "y": 24,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 17,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 25,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 17,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 26,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 48,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 20,
+      "y": 32,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 48,
+      "event": 1,
+      "interaction": 12
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 797,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 798,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2969,
+    2969,
+    2968,
+    2968
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "red-dragon",
+    "ordinal": "121942717",
+    "scope": "Verified room header loader operand."
+  },
+  "notes": [
+    "Native initial room composition uses the observed entry story page and display settings."
+  ]
+}

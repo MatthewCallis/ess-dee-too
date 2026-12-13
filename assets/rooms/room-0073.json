@@ -1,0 +1,276 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 115,
+  "sections": {
+    "objects": {
+      "address": 13151248,
+      "bytes": 80
+    },
+    "assembly": {
+      "address": 13131902,
+      "bytes": 52
+    },
+    "triggers": {
+      "address": 13125922,
+      "bytes": 36
+    }
+  },
+  "header": [
+    152,
+    176,
+    152,
+    4,
+    128,
+    4,
+    0,
+    52
+  ],
+  "entities": [
+    {
+      "variable": 51,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 36,
+      "y": 43,
+      "flags": 0,
+      "orientationAndLayer": 128,
+      "entity": 198,
+      "event": 940,
+      "interaction": 12,
+      "description": "Woman (bar / house villager)"
+    },
+    {
+      "variable": 51,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 42,
+      "y": 39,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 197,
+      "event": 941,
+      "interaction": 12,
+      "description": "Woman (house / village)"
+    },
+    {
+      "variable": 51,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 31,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 80,
+      "entity": 196,
+      "event": 942,
+      "interaction": 12,
+      "description": "Man (exit guard / house villager)"
+    },
+    {
+      "variable": 51,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 43,
+      "y": 27,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 200,
+      "event": 943,
+      "interaction": 12,
+      "description": "Young woman model, used in the Potos Elder's basement and by Northtown residents with different palettes"
+    },
+    {
+      "variable": 51,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 46,
+      "y": 50,
+      "flags": 0,
+      "orientationAndLayer": 80,
+      "entity": 199,
+      "event": 944,
+      "interaction": 12,
+      "description": "Raccoon Cap Boy"
+    },
+    {
+      "variable": 51,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 16,
+      "y": 40,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 201,
+      "event": 945,
+      "interaction": 12,
+      "description": "Elderly man model, used for the Potos Elder and Northtown residents with different palettes"
+    },
+    {
+      "variable": 51,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 62,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 80,
+      "entity": 202,
+      "event": 946,
+      "interaction": 12,
+      "description": "Grandmother / elderly villager"
+    },
+    {
+      "variable": 51,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 22,
+      "y": 16,
+      "flags": 128,
+      "orientationAndLayer": 96,
+      "entity": 182,
+      "event": 947,
+      "interaction": 4,
+      "description": "Empire Soldier"
+    },
+    {
+      "variable": 51,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 46,
+      "y": 15,
+      "flags": 0,
+      "orientationAndLayer": 160,
+      "entity": 182,
+      "event": 948,
+      "interaction": 12,
+      "description": "Empire Soldier"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 558,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 554,
+      "x": 25,
+      "y": 21
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 554,
+      "x": 32,
+      "y": 21
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 559,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 560,
+      "x": 48,
+      "y": 44
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 560,
+      "x": 39,
+      "y": 50
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 560,
+      "x": 12,
+      "y": 32
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 560,
+      "x": 52,
+      "y": 9
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 555,
+      "x": 25,
+      "y": 21
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 555,
+      "x": 32,
+      "y": 21
+    }
+  ],
+  "triggers": [
+    1569,
+    2427,
+    2427,
+    2237,
+    2238,
+    2428,
+    2428,
+    2243,
+    2244,
+    2248,
+    2249,
+    2306,
+    2307,
+    2348,
+    2349,
+    2360,
+    2361,
+    2107
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "sewer-1.act2",
+    "phaseOrdinal": "283054656",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "sewer-1 route, room 0073"
+}

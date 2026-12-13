@@ -1,0 +1,56 @@
+{
+  "format": "som-dialogue-script",
+  "version": 1,
+  "dictionaryHex": "858080949380898e8f959480818e8885859292858f8e8480bfbf8f9288818c8c8f808f978093c080858e85819488939480978081c8808192888980a38993818c8994808d9980819481838180ae888d858f8d8187808385848099968580828c85959380b187888c898f8f9385838b8f86859394c280848199878f",
+  "segments": [
+    {
+      "kind": "text",
+      "nativeHex": "7f"
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "52",
+      "commands": [
+        {
+          "offset": 0,
+          "token": "${clearDialogue}",
+          "editable": false
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "nativeHex": "b38f95808e858584808d8f9285809f8e8592879980a99282c8"
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    }
+  ],
+  "cpuAddress": "D9FEB5",
+  "byteLength": 28,
+  "originalDeclaration": "TextD9FEB7",
+  "originalStructure": "TextD9FEB7Layout",
+  "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+  "textFields": [
+    {
+      "name": "line_break",
+      "offset": 0,
+      "size": 1
+    },
+    {
+      "name": "glyphs",
+      "offset": 2,
+      "size": 25,
+      "description": "\"You need more Energy Orb!\""
+    }
+  ],
+  "sources": [
+    "water-seed-upper-lands"
+  ],
+  "notes": [],
+  "anchors": {
+    "StoredMenuMessagePrefixByteD9FEB6": 1,
+    "StoredMenuMessageEndD9FED0": 27
+  }
+}

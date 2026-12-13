@@ -1,0 +1,106 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 347,
+  "sections": {
+    "objects": {
+      "address": 13160696,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13139702,
+      "bytes": 22
+    },
+    "triggers": {
+      "address": 13143026,
+      "bytes": 10
+    }
+  },
+  "header": [
+    151,
+    91,
+    151,
+    4,
+    32,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 44,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 16,
+      "y": 17,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 90,
+      "event": 714,
+      "interaction": 4,
+      "description": "Minotaur"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 391,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 44,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 238,
+      "x": 15,
+      "y": 8
+    },
+    {
+      "layer": 1,
+      "variable": 44,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 238,
+      "x": 15,
+      "y": 26
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 392,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1598,
+    2656,
+    2657,
+    2655,
+    2655
+  ],
+  "previewStory": {
+    "0": 1,
+    "44": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "fire-palace-4.act2",
+    "phaseOrdinal": "52566372",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "fire-palace-4 route, room 015B"
+}

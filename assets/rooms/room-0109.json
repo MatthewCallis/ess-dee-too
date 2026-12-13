@@ -1,0 +1,174 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 265,
+  "name": "Pandora castle corridors",
+  "sections": {
+    "objects": {
+      "address": 13157704,
+      "bytes": 64
+    },
+    "assembly": {
+      "address": 13137913,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13127218,
+      "bytes": 20
+    }
+  },
+  "header": [
+    207,
+    87,
+    143,
+    1,
+    96,
+    2,
+    0,
+    30
+  ],
+  "entities": [
+    {
+      "variable": 19,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 33,
+      "y": 7,
+      "flags": 192,
+      "orientationAndLayer": 80,
+      "entity": 139,
+      "event": 0,
+      "interaction": 4
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 8,
+      "x": 46,
+      "y": 7,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 183,
+      "event": 396,
+      "interaction": 12,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 8,
+      "x": 64,
+      "y": 7,
+      "flags": 0,
+      "orientationAndLayer": 224,
+      "entity": 187,
+      "event": 393,
+      "interaction": 12,
+      "description": "Village Elder"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 14,
+      "y": 26,
+      "flags": 192,
+      "orientationAndLayer": 7,
+      "entity": 183,
+      "event": 408,
+      "interaction": 4,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 10,
+      "y": 33,
+      "flags": 64,
+      "orientationAndLayer": 0,
+      "entity": 183,
+      "event": 409,
+      "interaction": 12,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 9,
+      "y": 27,
+      "flags": 64,
+      "orientationAndLayer": 192,
+      "entity": 183,
+      "event": 410,
+      "interaction": 12,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 14,
+      "y": 34,
+      "flags": 192,
+      "orientationAndLayer": 162,
+      "entity": 196,
+      "event": 411,
+      "interaction": 4,
+      "description": "Man (exit guard / house villager)"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 62,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 19,
+      "minimum": 2,
+      "maximum": 15,
+      "layout": 72,
+      "x": 32,
+      "y": 12
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 63,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    392,
+    2272,
+    2267,
+    2268,
+    2273,
+    2264,
+    2265,
+    2266,
+    2275,
+    2277
+  ],
+  "previewStory": {
+    "0": 1,
+    "19": 7
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

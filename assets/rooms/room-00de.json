@@ -1,0 +1,257 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 222,
+  "sections": {
+    "objects": {
+      "address": 13155552,
+      "bytes": 88
+    },
+    "assembly": {
+      "address": 13135260,
+      "bytes": 42
+    },
+    "triggers": {
+      "address": 13126892,
+      "bytes": 8
+    }
+  },
+  "header": [
+    144,
+    40,
+    80,
+    4,
+    128,
+    10,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 28,
+      "y": 11,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 16,
+      "event": 1,
+      "interaction": 12,
+      "description": "Crawler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 30,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 16,
+      "event": 1,
+      "interaction": 12,
+      "description": "Crawler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 28,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 16,
+      "event": 1,
+      "interaction": 12,
+      "description": "Crawler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 40,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 24,
+      "event": 1,
+      "interaction": 12,
+      "description": "Steamed Crab"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 24,
+      "y": 34,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 24,
+      "event": 1,
+      "interaction": 12,
+      "description": "Steamed Crab"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 26,
+      "y": 22,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 24,
+      "event": 1,
+      "interaction": 12,
+      "description": "Steamed Crab"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 30,
+      "y": 33,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 24,
+      "event": 1,
+      "interaction": 12,
+      "description": "Steamed Crab"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 21,
+      "y": 29,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 12,
+      "event": 1,
+      "interaction": 12,
+      "description": "Water Thug"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 20,
+      "y": 45,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 12,
+      "event": 1,
+      "interaction": 12,
+      "description": "Water Thug"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 10,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 12,
+      "event": 1,
+      "interaction": 12,
+      "description": "Water Thug"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 359,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 24,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 0,
+      "y": 28
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 24,
+      "y": 28
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 0,
+      "y": 56
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 24,
+      "y": 56
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 359,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    620,
+    2447,
+    2446,
+    2446
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "boss-snake.act2",
+    "phaseOrdinal": "12813180",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "boss-snake: scene research route, room 00DE"
+}

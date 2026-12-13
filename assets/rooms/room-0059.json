@@ -1,0 +1,214 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 89,
+  "sections": {
+    "objects": {
+      "address": 13150040,
+      "bytes": 80
+    },
+    "assembly": {
+      "address": 13130975,
+      "bytes": 22
+    },
+    "triggers": {
+      "address": 13125668,
+      "bytes": 18
+    }
+  },
+  "header": [
+    160,
+    71,
+    153,
+    4,
+    128,
+    4,
+    0,
+    45
+  ],
+  "entities": [
+    {
+      "variable": 41,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 23,
+      "y": 16,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 207,
+      "event": 688,
+      "interaction": 4,
+      "description": "Merchant (bar, inn and shop)"
+    },
+    {
+      "variable": 41,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 25,
+      "y": 16,
+      "flags": 192,
+      "orientationAndLayer": 80,
+      "entity": 187,
+      "event": 692,
+      "interaction": 4,
+      "description": "Village Elder"
+    },
+    {
+      "variable": 41,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 29,
+      "y": 33,
+      "flags": 64,
+      "orientationAndLayer": 96,
+      "entity": 207,
+      "event": 693,
+      "interaction": 12,
+      "description": "Merchant (bar, inn and shop)"
+    },
+    {
+      "variable": 41,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 33,
+      "y": 14,
+      "flags": 64,
+      "orientationAndLayer": 96,
+      "entity": 207,
+      "event": 694,
+      "interaction": 12,
+      "description": "Merchant (bar, inn and shop)"
+    },
+    {
+      "variable": 41,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 33,
+      "y": 25,
+      "flags": 64,
+      "orientationAndLayer": 96,
+      "entity": 207,
+      "event": 777,
+      "interaction": 5,
+      "description": "Merchant (bar, inn and shop)"
+    },
+    {
+      "variable": 41,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 11,
+      "y": 11,
+      "flags": 64,
+      "orientationAndLayer": 208,
+      "entity": 198,
+      "event": 695,
+      "interaction": 12,
+      "description": "Woman (bar / house villager)"
+    },
+    {
+      "variable": 41,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 24,
+      "y": 23,
+      "flags": 64,
+      "orientationAndLayer": 80,
+      "entity": 199,
+      "event": 696,
+      "interaction": 12,
+      "description": "Raccoon Cap Boy"
+    },
+    {
+      "variable": 41,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 17,
+      "y": 40,
+      "flags": 64,
+      "orientationAndLayer": 144,
+      "entity": 200,
+      "event": 697,
+      "interaction": 12,
+      "description": "Young woman model, used in the Potos Elder's basement and by Northtown residents with different palettes"
+    },
+    {
+      "variable": 36,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 37,
+      "y": 15,
+      "flags": 192,
+      "orientationAndLayer": 48,
+      "entity": 156,
+      "event": 700,
+      "interaction": 4,
+      "description": "Watts (entity 9C): shared Dwarf graphics, separate eight-frame list"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 369,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 41,
+      "minimum": 2,
+      "maximum": 15,
+      "layout": 418,
+      "x": 21,
+      "y": 17
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 370,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 41,
+      "minimum": 2,
+      "maximum": 15,
+      "layout": 419,
+      "x": 21,
+      "y": 17
+    }
+  ],
+  "triggers": [
+    1567,
+    2444,
+    2541,
+    2541,
+    2541,
+    2541,
+    2623,
+    2623,
+    2623
+  ],
+  "previewStory": {
+    "0": 1,
+    "41": 0
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "desert-rescue.act2",
+    "phaseOrdinal": "40435080",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "desert-rescue capture review route, room 0059"
+}

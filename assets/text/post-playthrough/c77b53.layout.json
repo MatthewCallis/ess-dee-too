@@ -1,0 +1,52 @@
+{
+  "format": "som-dialogue-script",
+  "version": 1,
+  "dictionaryHex": "858080949380898e8f959480818e8885859292858f8e8480bfbf8f9288818c8c8f808f978093c080858e85819488939480978081c8808192888980a38993818c8994808d9980819481838180ae888d858f8d8187808385848099968580828c85959380b187888c898f8f9385838b8f86859394c280848199878f",
+  "segments": [
+    {
+      "kind": "text",
+      "nativeHex": "a79ba89b80aaa9b19fac"
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "5c16",
+      "commands": [
+        {
+          "offset": 0,
+          "token": "${column:22}"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "nativeHex": "80"
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00",
+      "commands": [
+        {
+          "offset": 0,
+          "token": "${end}"
+        }
+      ]
+    }
+  ],
+  "cpuAddress": "C77B53",
+  "byteLength": 14,
+  "originalDeclaration": "MenuDetailTextManaPower",
+  "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+  "textFields": [
+    {
+      "name": "text",
+      "offset": 0,
+      "size": 10
+    },
+    {
+      "name": "trailing_space",
+      "offset": 12,
+      "size": 1
+    }
+  ],
+  "sources": []
+}

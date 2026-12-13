@@ -1,0 +1,191 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 418,
+  "sections": {
+    "objects": {
+      "address": 13163760,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13141688,
+      "bytes": 57
+    },
+    "triggers": {
+      "address": 13143836,
+      "bytes": 10
+    }
+  },
+  "header": [
+    151,
+    97,
+    151,
+    5,
+    32,
+    13,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 68,
+      "minimum": 0,
+      "maximum": 4,
+      "x": 15,
+      "y": 25,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 178,
+      "event": 0,
+      "interaction": 4
+    },
+    {
+      "variable": 68,
+      "minimum": 4,
+      "maximum": 4,
+      "x": 16,
+      "y": 20,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 191,
+      "event": 0,
+      "interaction": 4
+    },
+    {
+      "variable": 68,
+      "minimum": 5,
+      "maximum": 5,
+      "x": 15,
+      "y": 20,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 111,
+      "event": 1186,
+      "interaction": 4
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 130,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 12,
+      "y": 7
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 17,
+      "y": 7
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 20,
+      "y": 9
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 9,
+      "y": 9
+    },
+    {
+      "layer": 1,
+      "variable": 68,
+      "minimum": 0,
+      "maximum": 5,
+      "layout": 138,
+      "x": 14,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 692,
+      "x": 13,
+      "y": 27
+    },
+    {
+      "layer": 1,
+      "variable": 68,
+      "minimum": 0,
+      "maximum": 5,
+      "layout": 130,
+      "x": 0,
+      "y": 29
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 130,
+      "x": 0,
+      "y": 31
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 131,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 68,
+      "minimum": 0,
+      "maximum": 5,
+      "layout": 139,
+      "x": 14,
+      "y": 6
+    }
+  ],
+  "triggers": [
+    1185,
+    3037,
+    3038,
+    3038,
+    3038
+  ],
+  "previewStory": {
+    "0": 1,
+    "68": 3
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "grand-palace-5",
+    "ordinal": "17950115",
+    "sourceKind": "Static ROM decode selected by observed room word and physical story writes"
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Hexas arena"
+}

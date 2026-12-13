@@ -1,0 +1,93 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 377,
+  "sections": {
+    "objects": {
+      "address": 13161704,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13140315,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13143308,
+      "bytes": 2
+    }
+  },
+  "header": [
+    206,
+    83,
+    142,
+    0,
+    0,
+    2,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 52,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 12,
+      "y": 16,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 99,
+      "event": 1319,
+      "interaction": 0,
+      "description": "Metal Mantis"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 606,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 15,
+      "layout": 604,
+      "x": 15,
+      "y": 16
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 607,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2886
+  ],
+  "previewStory": {
+    "0": 1,
+    "52": 3
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "emporer-castle.act2",
+    "phaseOrdinal": "69876432",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "emporer-castle route, room 0179"
+}

@@ -1,0 +1,85 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 78,
+  "sections": {
+    "objects": {
+      "address": 13149400,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13130508,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13125496,
+      "bytes": 6
+    }
+  },
+  "header": [
+    141,
+    165,
+    141,
+    4,
+    128,
+    1,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 16,
+      "y": 16,
+      "flags": 128,
+      "orientationAndLayer": 64,
+      "entity": 153,
+      "event": 1631,
+      "interaction": 4,
+      "description": "Neko"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 417,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 422,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1587,
+    2564,
+    2564
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "ice-neko.act2",
+    "phaseOrdinal": "0",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "ice neko route, room 004E"
+}

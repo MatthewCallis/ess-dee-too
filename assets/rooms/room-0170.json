@@ -1,0 +1,250 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 368,
+  "sections": {
+    "objects": {
+      "address": 13161280,
+      "bytes": 88
+    },
+    "assembly": {
+      "address": 13140147,
+      "bytes": 27
+    },
+    "triggers": {
+      "address": 13143170,
+      "bytes": 46
+    }
+  },
+  "header": [
+    215,
+    92,
+    151,
+    0,
+    96,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 222,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 20,
+      "y": 36,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 235,
+      "event": 1678,
+      "interaction": 12,
+      "description": "Chest"
+    },
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 10,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 78,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Knight"
+    },
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 19,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 78,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Knight"
+    },
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 31,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 78,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Knight"
+    },
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 1,
+      "y": 39,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 78,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Knight"
+    },
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 15,
+      "y": 37,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 78,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Knight"
+    },
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 25,
+      "y": 37,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 78,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Knight"
+    },
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 39,
+      "y": 39,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 78,
+      "event": 1,
+      "interaction": 12,
+      "description": "Dark Knight"
+    },
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 10,
+      "y": 39,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 58,
+      "event": 1,
+      "interaction": 12,
+      "description": "Fierce Head"
+    },
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 29,
+      "y": 45,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 58,
+      "event": 1,
+      "interaction": 12,
+      "description": "Fierce Head"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 536,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 57,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 724,
+      "x": 19,
+      "y": 14
+    },
+    {
+      "layer": 1,
+      "variable": 57,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 552,
+      "x": 24,
+      "y": 10
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 537,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 57,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 725,
+      "x": 19,
+      "y": 14
+    }
+  ],
+  "triggers": [
+    1921,
+    1921,
+    1921,
+    1921,
+    2661,
+    2661,
+    2663,
+    2663,
+    1713,
+    2685,
+    2685,
+    1920,
+    2665,
+    2665,
+    2662,
+    2662,
+    2667,
+    2667,
+    1920,
+    1920,
+    1920,
+    2660,
+    2660
+  ],
+  "previewStory": {
+    "0": 1,
+    "57": 0
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "mandala-3.act2",
+    "phaseOrdinal": "51581024",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "mandala-3 route, room 0170"
+}

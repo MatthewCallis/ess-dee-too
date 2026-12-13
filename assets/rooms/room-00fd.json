@@ -1,0 +1,68 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 253,
+  "sections": {
+    "objects": {
+      "address": 13157224,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13137632,
+      "bytes": 6
+    },
+    "triggers": {
+      "address": 13127168,
+      "bytes": 0
+    }
+  },
+  "header": [
+    23,
+    47,
+    23,
+    248,
+    0,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 78,
+      "minimum": 8,
+      "maximum": 8,
+      "x": 18,
+      "y": 18,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 127,
+      "event": 1071,
+      "interaction": 4
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 753,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    }
+  ],
+  "triggers": [],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "fortress.act2",
+    "phaseOrdinal": "724658199",
+    "sourceKind": "Native ROM records with captured room-word/story context."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ]
+}

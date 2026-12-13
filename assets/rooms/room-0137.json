@@ -1,0 +1,65 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 311,
+  "name": "Scorpion ship entrance",
+  "sections": {
+    "objects": {
+      "address": 13159296,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13138808,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13142616,
+      "bytes": 4
+    }
+  },
+  "header": [
+    18,
+    170,
+    146,
+    0,
+    96,
+    0,
+    0,
+    255
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 141,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 142,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2459,
+    2459
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

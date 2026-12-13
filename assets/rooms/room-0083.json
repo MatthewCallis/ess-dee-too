@@ -1,0 +1,219 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 131,
+  "name": "Potos village",
+  "sections": {
+    "objects": {
+      "address": 13152104,
+      "bytes": 88
+    },
+    "assembly": {
+      "address": 13132689,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13126272,
+      "bytes": 20
+    }
+  },
+  "header": [
+    192,
+    24,
+    128,
+    4,
+    128,
+    0,
+    0,
+    16
+  ],
+  "entities": [
+    {
+      "variable": 16,
+      "minimum": 0,
+      "maximum": 5,
+      "x": 35,
+      "y": 18,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 192,
+      "event": 0,
+      "interaction": 4,
+      "description": "Elliott"
+    },
+    {
+      "variable": 16,
+      "minimum": 0,
+      "maximum": 9,
+      "x": 35,
+      "y": 19,
+      "flags": 192,
+      "orientationAndLayer": 208,
+      "entity": 193,
+      "event": 270,
+      "interaction": 4,
+      "description": "Timothy"
+    },
+    {
+      "variable": 16,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 36,
+      "y": 19,
+      "flags": 192,
+      "orientationAndLayer": 160,
+      "entity": 201,
+      "event": 268,
+      "interaction": 2,
+      "description": "Elderly man model, used for the Potos Elder and Northtown residents with different palettes"
+    },
+    {
+      "variable": 16,
+      "minimum": 6,
+      "maximum": 6,
+      "x": 27,
+      "y": 25,
+      "flags": 192,
+      "orientationAndLayer": 112,
+      "entity": 160,
+      "event": 0,
+      "interaction": 4,
+      "description": "Jema"
+    },
+    {
+      "variable": 16,
+      "minimum": 7,
+      "maximum": 8,
+      "x": 29,
+      "y": 26,
+      "flags": 192,
+      "orientationAndLayer": 112,
+      "entity": 160,
+      "event": 0,
+      "interaction": 4,
+      "description": "Jema"
+    },
+    {
+      "variable": 16,
+      "minimum": 7,
+      "maximum": 7,
+      "x": 31,
+      "y": 26,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 192,
+      "event": 0,
+      "interaction": 4,
+      "description": "Elliott"
+    },
+    {
+      "variable": 16,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 10,
+      "y": 21,
+      "flags": 64,
+      "orientationAndLayer": 160,
+      "entity": 202,
+      "event": 263,
+      "interaction": 4,
+      "description": "Grandmother / elderly villager"
+    },
+    {
+      "variable": 16,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 20,
+      "y": 31,
+      "flags": 64,
+      "orientationAndLayer": 224,
+      "entity": 197,
+      "event": 264,
+      "interaction": 4,
+      "description": "Woman (house / village)"
+    },
+    {
+      "variable": 16,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 29,
+      "y": 25,
+      "flags": 192,
+      "orientationAndLayer": 96,
+      "entity": 199,
+      "event": 265,
+      "interaction": 4,
+      "description": "Raccoon Cap Boy"
+    },
+    {
+      "variable": 16,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 33,
+      "y": 37,
+      "flags": 192,
+      "orientationAndLayer": 96,
+      "entity": 196,
+      "event": 267,
+      "interaction": 4,
+      "description": "Man (exit guard / house villager)"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 14,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 16,
+      "minimum": 6,
+      "maximum": 15,
+      "layout": 13,
+      "x": 29,
+      "y": 28
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 15,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1552,
+    2138,
+    2136,
+    2123,
+    2123,
+    2139,
+    2137,
+    2140,
+    2050,
+    2050
+  ],
+  "previewStory": {
+    "0": 0,
+    "16": 0
+  },
+  "provenance": {
+    "backfill": true,
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "evidence": []
+  },
+  "notes": [
+    "Fixed ROM extents: field edits only; record-count changes require relocation.",
+    "Preview uses initial native graphics and zero story values. Edit previewStory to inspect conditional placements.",
+    "Shared compressed layouts, pixel data and palettes remain separately owned ROM data."
+  ]
+}

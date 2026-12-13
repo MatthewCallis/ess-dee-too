@@ -1,0 +1,22 @@
+{
+  "format": "som-dialogue-script",
+  "version": 1,
+  "dictionaryHex": "858080949380898e8f959480818e8885859292858f8e8480bfbf8f9288818c8c8f808f978093c080858e85819488939480978081c8808192888980a38993818c8994808d9980819481838180ae888d858f8d8187808385848099968580828c85959380b187888c898f8f9385838b8f86859394c280848199878f",
+  "segments": [
+    {
+      "kind": "text",
+      "nativeHex": "aaa69b9d9f80a0a9ac809b9daea3a9a880aeb3aa9fbf80aaafada280c39baeae9b9da5c4809cafaeaea9a880aea980ad9faebf7fa59f9faa80a19bafa19f80afaa80aea980b1a2a39da280a69fb09fa6ca80aaafada280c39baeae9b9da5c4809cafaeaea9a880aea980ad9faebf7f80b580b680b780b880b980ba80bb80bc80bd"
+    }
+  ],
+  "cpuAddress": "C03620",
+  "byteLength": 129,
+  "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+  "textFields": [
+    {
+      "name": "text_0",
+      "offset": 0,
+      "size": 129,
+      "description": "PLACE FOR ACTION TYPE. PUSH \\xC3ATTACK\\xC4 BUTTON TO SET.\nKEEP GAUGE UP TO WHICH LEVEL? PUSH \\xC3ATTACK\\xC4 BUTTON TO SET.\n 0 1 2 3 4 5 6 7 8"
+    }
+  ]
+}

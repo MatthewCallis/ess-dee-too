@@ -1,0 +1,117 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 211,
+  "name": "Pure Land room $00D3",
+  "sections": {
+    "objects": {
+      "address": 13155152,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13135068,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13126794,
+      "bytes": 8
+    }
+  },
+  "header": [
+    138,
+    229,
+    10,
+    0,
+    96,
+    13,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 11,
+      "y": 14,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 17,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 8,
+      "y": 18,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 17,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 48,
+      "event": 1,
+      "interaction": 12
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 780,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 782,
+      "x": 16,
+      "y": 18
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 781,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2952,
+    2952,
+    2953,
+    2953
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "bird-boss",
+    "ordinal": "1327113",
+    "scope": "Verified room header loader operand."
+  },
+  "notes": [
+    "Native initial room composition uses the observed entry story page and display settings."
+  ]
+}

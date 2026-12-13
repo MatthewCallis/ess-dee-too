@@ -1,0 +1,251 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 97,
+  "sections": {
+    "objects": {
+      "address": 13150520,
+      "bytes": 48
+    },
+    "assembly": {
+      "address": 13131381,
+      "bytes": 72
+    },
+    "triggers": {
+      "address": 13125786,
+      "bytes": 20
+    }
+  },
+  "header": [
+    3,
+    155,
+    131,
+    4,
+    129,
+    6,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 15,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 37,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mad Mallard"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 26,
+      "y": 23,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 37,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mad Mallard"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 21,
+      "y": 27,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 37,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mad Mallard"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 20,
+      "y": 33,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 37,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mad Mallard"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 27,
+      "y": 26,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 37,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mad Mallard"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 347,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 346,
+      "x": 20,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 337,
+      "x": 18,
+      "y": 37
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 349,
+      "x": 10,
+      "y": 19
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 349,
+      "x": 25,
+      "y": 27
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 350,
+      "x": 19,
+      "y": 19
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 350,
+      "x": 29,
+      "y": 28
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 350,
+      "x": 13,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 351,
+      "x": 22,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 351,
+      "x": 11,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 351,
+      "x": 28,
+      "y": 19
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 342,
+      "x": 0,
+      "y": 23
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 875,
+      "x": 12,
+      "y": 16
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 348,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1606,
+    2606,
+    2606,
+    2606,
+    2602,
+    2602,
+    2602,
+    2607,
+    2607,
+    2607
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "returned-salamando.act2",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "returned-salamando route, room 0061"
+}

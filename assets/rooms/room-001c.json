@@ -1,0 +1,210 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 28,
+  "name": "Haunted woods entrance",
+  "sections": {
+    "objects": {
+      "address": 13145464,
+      "bytes": 96
+    },
+    "assembly": {
+      "address": 13129092,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13124846,
+      "bytes": 6
+    }
+  },
+  "header": [
+    135,
+    159,
+    135,
+    4,
+    103,
+    5,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 23,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 33,
+      "y": 17,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 153,
+      "event": 471,
+      "interaction": 4,
+      "description": "Neko"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 16,
+      "y": 33,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 12,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 25,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 32,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 34,
+      "y": 8,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 19,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 36,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 25,
+      "y": 24,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 21,
+      "y": 34,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 16,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 160,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 164,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1558,
+    472,
+    1104
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

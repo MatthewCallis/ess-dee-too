@@ -1,0 +1,454 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 142,
+  "name": "Occupied Water Palace seed chamber",
+  "sections": {
+    "objects": {
+      "address": 13152552,
+      "bytes": 72
+    },
+    "assembly": {
+      "address": 13133169,
+      "bytes": 162
+    },
+    "triggers": {
+      "address": 13126396,
+      "bytes": 16
+    }
+  },
+  "header": [
+    215,
+    216,
+    151,
+    4,
+    32,
+    13,
+    0,
+    20
+  ],
+  "entities": [
+    {
+      "variable": 30,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 17,
+      "y": 17,
+      "flags": 192,
+      "orientationAndLayer": 0,
+      "entity": 161,
+      "event": 304,
+      "interaction": 4,
+      "description": "Luka"
+    },
+    {
+      "variable": 30,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 18,
+      "y": 17,
+      "flags": 192,
+      "orientationAndLayer": 80,
+      "entity": 177,
+      "event": 320,
+      "interaction": 4,
+      "description": "Geshtar (Ghestal)"
+    },
+    {
+      "variable": 30,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 16,
+      "y": 17,
+      "flags": 192,
+      "orientationAndLayer": 112,
+      "entity": 182,
+      "event": 0,
+      "interaction": 4,
+      "description": "Empire Soldier"
+    },
+    {
+      "variable": 30,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 14,
+      "y": 14,
+      "flags": 192,
+      "orientationAndLayer": 112,
+      "entity": 182,
+      "event": 0,
+      "interaction": 4,
+      "description": "Empire Soldier"
+    },
+    {
+      "variable": 30,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 20,
+      "y": 14,
+      "flags": 192,
+      "orientationAndLayer": 112,
+      "entity": 182,
+      "event": 0,
+      "interaction": 4,
+      "description": "Empire Soldier"
+    },
+    {
+      "variable": 30,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 11,
+      "y": 18,
+      "flags": 192,
+      "orientationAndLayer": 176,
+      "entity": 182,
+      "event": 0,
+      "interaction": 4,
+      "description": "Empire Soldier"
+    },
+    {
+      "variable": 30,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 22,
+      "y": 18,
+      "flags": 192,
+      "orientationAndLayer": 240,
+      "entity": 182,
+      "event": 0,
+      "interaction": 4,
+      "description": "Empire Soldier"
+    },
+    {
+      "variable": 144,
+      "minimum": 2,
+      "maximum": 2,
+      "x": 17,
+      "y": 12,
+      "flags": 192,
+      "orientationAndLayer": 231,
+      "entity": 223,
+      "event": 302,
+      "interaction": 4,
+      "description": "Mana Seed"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 37,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 12,
+      "y": 56
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 20,
+      "y": 56
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 12,
+      "y": 51
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 20,
+      "y": 51
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 8,
+      "y": 45
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 24,
+      "y": 45
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 8,
+      "y": 40
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 24,
+      "y": 40
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 8,
+      "y": 35
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 24,
+      "y": 35
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 8,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 24,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 6,
+      "y": 16
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 11,
+      "y": 15
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 22,
+      "y": 15
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 6,
+      "y": 12
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 236,
+      "x": 5,
+      "y": 41
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 236,
+      "x": 27,
+      "y": 41
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 236,
+      "x": 5,
+      "y": 33
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 236,
+      "x": 27,
+      "y": 33
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 12,
+      "y": 7
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 14,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 19,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 27,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 21,
+      "y": 7
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 236,
+      "x": 8,
+      "y": 54
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 236,
+      "x": 24,
+      "y": 54
+    },
+    {
+      "layer": 1,
+      "variable": 164,
+      "minimum": 0,
+      "maximum": 0,
+      "layout": 33,
+      "x": 15,
+      "y": 48
+    },
+    {
+      "layer": 1,
+      "variable": 165,
+      "minimum": 0,
+      "maximum": 0,
+      "layout": 34,
+      "x": 12,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 166,
+      "minimum": 0,
+      "maximum": 0,
+      "layout": 34,
+      "x": 19,
+      "y": 26
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 38,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    296,
+    2197,
+    2197,
+    1769,
+    1770,
+    1776,
+    2205,
+    2205
+  ],
+  "previewStory": {
+    "0": 1,
+    "164": 0,
+    "165": 0,
+    "166": 0
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "water-palace-3",
+    "evidence": "water-palace-3/findings.json",
+    "sourceKind": "native ROM records; preview uses first observed room-entry story state"
+  },
+  "notes": [
+    "Fixed ROM extents; shared map layouts and graphics retain separate ownership.",
+    "Initial background view omits later animation, actors, camera, BG3 and color math."
+  ]
+}

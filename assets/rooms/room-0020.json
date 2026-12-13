@@ -1,0 +1,137 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 32,
+  "sections": {
+    "objects": {
+      "address": 13145768,
+      "bytes": 24
+    },
+    "assembly": {
+      "address": 13129160,
+      "bytes": 32
+    },
+    "triggers": {
+      "address": 13124878,
+      "bytes": 12
+    }
+  },
+  "header": [
+    18,
+    185,
+    146,
+    2,
+    32,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 148,
+      "minimum": 1,
+      "maximum": 15,
+      "x": 21,
+      "y": 17,
+      "flags": 192,
+      "orientationAndLayer": 192,
+      "entity": 28,
+      "event": 0,
+      "interaction": 12,
+      "description": "Robin Foot"
+    },
+    {
+      "variable": 148,
+      "minimum": 1,
+      "maximum": 15,
+      "x": 21,
+      "y": 45,
+      "flags": 192,
+      "orientationAndLayer": 192,
+      "entity": 28,
+      "event": 0,
+      "interaction": 12,
+      "description": "Robin Foot"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 505,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 867,
+      "x": 9,
+      "y": 2
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 868,
+      "x": 24,
+      "y": 16
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 867,
+      "x": 9,
+      "y": 32
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 868,
+      "x": 24,
+      "y": 44
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 506,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2620,
+    2622,
+    706,
+    706,
+    705,
+    705
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "sage-event-pre-moon-palace.act2",
+    "phaseOrdinal": "60611090",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "sage event pre moon palace route, room 0020"
+}

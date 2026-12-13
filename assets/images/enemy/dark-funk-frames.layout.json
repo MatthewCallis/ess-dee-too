@@ -1,0 +1,484 @@
+{
+  "version": 1,
+  "paletteRefs": [
+    "C811C2"
+  ],
+  "frames": [
+    {
+      "id": "FE-F-F04-GDA0000-PC811C2",
+      "name": "Dark Funk, frame 04; pose unresolved",
+      "blocks": [
+        {
+          "x": -8,
+          "y": -7,
+          "flipX": false,
+          "priority": true,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14287936,
+            14287968,
+            14288000,
+            14288032
+          ],
+          "nativeFrame": {
+            "address": 13835173,
+            "end": 13835178,
+            "bytes": [
+              1,
+              35,
+              194,
+              249,
+              120
+            ]
+          }
+        }
+      ],
+      "nativeFrame": {
+        "address": 13835173,
+        "end": 13835178,
+        "bytes": [
+          1,
+          35,
+          194,
+          249,
+          120
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -8,
+          "y": -7,
+          "flipX": false,
+          "flipY": false,
+          "segment": "dark-funk-capture-1",
+          "tile": 0
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": 0,
+          "y": -7,
+          "flipX": false,
+          "flipY": false,
+          "segment": "dark-funk-capture-1",
+          "tile": 1
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -8,
+          "y": 1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "dark-funk-capture-1",
+          "tile": 2
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": 0,
+          "y": 1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "dark-funk-capture-1",
+          "tile": 3
+        }
+      ],
+      "paletteGroup": 0,
+      "captureEvidence": [
+        {
+          "capture": "fire-palace",
+          "frame": "FE-F-F04",
+          "ordinal": "82508335"
+        }
+      ],
+      "bounds": [
+        0,
+        0,
+        71,
+        43
+      ],
+      "origin": [
+        16,
+        27
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "FrameD31BA5",
+        "kind": "entity-only"
+      }
+    },
+    {
+      "id": "FE-F-F05-GDA0000-PC811C2",
+      "name": "Dark Funk, frame 05; pose unresolved",
+      "blocks": [
+        {
+          "x": -4,
+          "y": -9,
+          "flipX": false,
+          "priority": true,
+          "id": "block-0",
+          "size": 16,
+          "flipY": false,
+          "tiles": [
+            14290912,
+            14290912,
+            14288064,
+            14290912
+          ],
+          "nativeFrame": {
+            "address": 13835178,
+            "end": 13835187,
+            "bytes": [
+              1,
+              241,
+              135,
+              96,
+              2,
+              240,
+              7,
+              247,
+              124
+            ]
+          }
+        }
+      ],
+      "nativeFrame": {
+        "address": 13835178,
+        "end": 13835187,
+        "bytes": [
+          1,
+          241,
+          135,
+          96,
+          2,
+          240,
+          7,
+          247,
+          124
+        ]
+      },
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -4,
+          "y": -9,
+          "flipX": false,
+          "flipY": false,
+          "external": {
+            "romAddress": "DA0FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": 4,
+          "y": -9,
+          "flipX": false,
+          "flipY": false,
+          "external": {
+            "romAddress": "DA0FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -4,
+          "y": -1,
+          "flipX": false,
+          "flipY": false,
+          "segment": "dark-funk-capture-1",
+          "tile": 4
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": 4,
+          "y": -1,
+          "flipX": false,
+          "flipY": false,
+          "external": {
+            "romAddress": "DA0FE0",
+            "indexes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "paletteGroup": 0,
+      "captureEvidence": [
+        {
+          "capture": "fire-palace",
+          "frame": "FE-F-F05",
+          "ordinal": "82575657"
+        }
+      ],
+      "bounds": [
+        72,
+        0,
+        71,
+        43
+      ],
+      "origin": [
+        84,
+        29
+      ],
+      "nameEvidence": {
+        "source": "disassembly/struct-map.json",
+        "binding": "FrameD31BAA",
+        "kind": "entity-only"
+      }
+    }
+  ],
+  "segments": {
+    "dark-funk-capture-1": {
+      "romAddress": "DA0440",
+      "palette": 0,
+      "tiles": [
+        {
+          "x": 4,
+          "y": 64
+        },
+        {
+          "x": 14,
+          "y": 64
+        },
+        {
+          "x": 24,
+          "y": 64
+        },
+        {
+          "x": 34,
+          "y": 64
+        },
+        {
+          "x": 44,
+          "y": 64
+        }
+      ],
+      "tileAtlas": {
+        "bounds": [
+          4,
+          64,
+          160,
+          10
+        ],
+        "columns": 16,
+        "step": 10,
+        "sourceOnly": []
+      }
+    }
+  },
+  "width": 288,
+  "height": 106,
+  "tileSources": "native-strip",
+  "guideIndex": 16
+}

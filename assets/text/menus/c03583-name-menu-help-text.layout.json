@@ -1,0 +1,38 @@
+{
+  "format": "som-dialogue-script",
+  "version": 1,
+  "dictionaryHex": "858080949380898e8f959480818e8885859292858f8e8480bfbf8f9288818c8c8f808f978093c080858e85819488939480978081c8808192888980a38993818c8994808d9980819481838180ae888d858f8d8187808385848099968580828c85959380b187888c898f8f9385838b8f86859394c280848199878f",
+  "segments": [
+    {
+      "kind": "text",
+      "nativeHex": "80ad9fa69f9dae809b80a69faeae9fac80afada3a8a180aea29f809da9a8aeaca9a680aa9b9ebf80aaac9fadad80aea29f80c39baeae9b9da5c47f80cba9ac809c809cafaeaea9a8cc80aea9809fa8ae9facbf80a89ba79fad809d9ba8809c9f80afaa80aea980bb80a69faeae9facad80a6a9a8a1bf7f80aaac9fadad80aea29f80adae9bacae809cafaeaea9a880aea9809da9a8aea3a8af9fbf7f"
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    }
+  ],
+  "cpuAddress": "C03583",
+  "byteLength": 157,
+  "originalDeclaration": "NameMenuHelpText",
+  "originalStructure": "MenuHelpText",
+  "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+  "textFields": [
+    {
+      "name": "text",
+      "offset": 0,
+      "size": 156,
+      "description": "Encoded game text: $80 space and $7F line break where present; bytes retain their game encoding."
+    }
+  ],
+  "sources": [
+    "menu:ROM data suitable for typing",
+    "usa-rom"
+  ],
+  "notes": [
+    "Help ID 3 resolves C03583. All 157 bytes through its first zero terminator occur in the saved text-read inventory."
+  ],
+  "anchors": {
+    "NameMenuHelpTextTerminator": 156
+  }
+}

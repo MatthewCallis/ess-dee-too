@@ -1,0 +1,377 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 163,
+  "name": "Pandora ruins final passages",
+  "sections": {
+    "objects": {
+      "address": 13153616,
+      "bytes": 88
+    },
+    "assembly": {
+      "address": 13133899,
+      "bytes": 112
+    },
+    "triggers": {
+      "address": 13126554,
+      "bytes": 6
+    }
+  },
+  "header": [
+    137,
+    33,
+    137,
+    0,
+    104,
+    8,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 51,
+      "y": 33,
+      "flags": 0,
+      "orientationAndLayer": 8,
+      "entity": 18,
+      "event": 1,
+      "interaction": 12,
+      "description": "Zombie"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 27,
+      "y": 28,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 18,
+      "event": 1,
+      "interaction": 12,
+      "description": "Zombie"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 49,
+      "y": 51,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 33,
+      "event": 1,
+      "interaction": 12,
+      "description": "Evil Sword"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 35,
+      "y": 36,
+      "flags": 0,
+      "orientationAndLayer": 200,
+      "entity": 25,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chess Knight"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 39,
+      "y": 13,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 34,
+      "event": 1,
+      "interaction": 12,
+      "description": "Tomato Man"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 49,
+      "y": 23,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 34,
+      "event": 1,
+      "interaction": 12,
+      "description": "Tomato Man"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 54,
+      "y": 42,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 34,
+      "event": 1,
+      "interaction": 12,
+      "description": "Tomato Man"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 42,
+      "y": 43,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 34,
+      "event": 1,
+      "interaction": 12,
+      "description": "Tomato Man"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 12,
+      "y": 27,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 34,
+      "event": 1,
+      "interaction": 12,
+      "description": "Tomato Man"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 19,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 34,
+      "event": 1,
+      "interaction": 12,
+      "description": "Tomato Man"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 90
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 90
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 90
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 90
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 217,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 215,
+      "x": 46,
+      "y": 27
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 216,
+      "x": 16,
+      "y": 12
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 216,
+      "x": 31,
+      "y": 27
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 222,
+      "x": 7,
+      "y": 22
+    }
+  ],
+  "triggers": [
+    2092,
+    2093,
+    2093
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

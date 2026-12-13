@@ -1,0 +1,2 @@
+
+${clearDialogue}Sorry, not interested!{raw:1}

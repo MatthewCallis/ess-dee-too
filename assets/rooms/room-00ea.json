@@ -1,0 +1,74 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 234,
+  "name": "Pure Land gate and save point",
+  "sections": {
+    "objects": {
+      "address": 13156016,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13135491,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13127018,
+      "bytes": 14
+    }
+  },
+  "header": [
+    17,
+    41,
+    145,
+    4,
+    192,
+    13,
+    0,
+    0
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 846,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 847,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1578,
+    1508,
+    1508,
+    2963,
+    2963,
+    2962,
+    2962
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "red-dragon",
+    "ordinal": "5973302",
+    "scope": "Verified room header loader operand."
+  },
+  "notes": [
+    "Native initial room composition uses the observed entry story page and display settings."
+  ]
+}

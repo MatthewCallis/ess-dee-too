@@ -1,0 +1,178 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 316,
+  "name": "Scorpion army chamber",
+  "sections": {
+    "objects": {
+      "address": 13159464,
+      "bytes": 64
+    },
+    "assembly": {
+      "address": 13139253,
+      "bytes": 22
+    },
+    "triggers": {
+      "address": 13142720,
+      "bytes": 10
+    }
+  },
+  "header": [
+    147,
+    43,
+    147,
+    4,
+    96,
+    0,
+    0,
+    38
+  ],
+  "entities": [
+    {
+      "variable": 27,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 19,
+      "y": 24,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 223,
+      "event": 0,
+      "interaction": 0,
+      "description": "Mana Seed"
+    },
+    {
+      "variable": 27,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 19,
+      "y": 25,
+      "flags": 192,
+      "orientationAndLayer": 16,
+      "entity": 164,
+      "event": 0,
+      "interaction": 0,
+      "description": "Scorpion Army leader"
+    },
+    {
+      "variable": 27,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 17,
+      "y": 25,
+      "flags": 192,
+      "orientationAndLayer": 32,
+      "entity": 165,
+      "event": 0,
+      "interaction": 0,
+      "description": "Scorpion Army soldier"
+    },
+    {
+      "variable": 27,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 21,
+      "y": 25,
+      "flags": 192,
+      "orientationAndLayer": 32,
+      "entity": 165,
+      "event": 0,
+      "interaction": 0,
+      "description": "Scorpion Army soldier"
+    },
+    {
+      "variable": 27,
+      "minimum": 4,
+      "maximum": 4,
+      "x": 19,
+      "y": 23,
+      "flags": 192,
+      "orientationAndLayer": 16,
+      "entity": 164,
+      "event": 0,
+      "interaction": 0,
+      "description": "Scorpion Army leader"
+    },
+    {
+      "variable": 27,
+      "minimum": 4,
+      "maximum": 4,
+      "x": 17,
+      "y": 23,
+      "flags": 192,
+      "orientationAndLayer": 32,
+      "entity": 165,
+      "event": 0,
+      "interaction": 0,
+      "description": "Scorpion Army soldier"
+    },
+    {
+      "variable": 27,
+      "minimum": 4,
+      "maximum": 4,
+      "x": 21,
+      "y": 23,
+      "flags": 192,
+      "orientationAndLayer": 32,
+      "entity": 165,
+      "event": 0,
+      "interaction": 0,
+      "description": "Scorpion Army soldier"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 143,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 150,
+      "x": 12,
+      "y": 18
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 151,
+      "x": 17,
+      "y": 29
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 144,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    873,
+    875,
+    876,
+    2465,
+    2465
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

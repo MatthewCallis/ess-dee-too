@@ -1,0 +1,71 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 179,
+  "name": "Clouds and Mana Tree",
+  "sections": {
+    "objects": {
+      "address": 13154112,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13134450,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13126606,
+      "bytes": 0
+    }
+  },
+  "header": [
+    11,
+    114,
+    139,
+    0,
+    19,
+    22,
+    0,
+    255
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 769,
+      "x": 0,
+      "y": 16
+    }
+  ],
+  "triggers": [],
+  "previewStory": {
+    "0": 0
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 235,
+  "name": "Pure Land stone gate before the Mana Tree",
+  "sections": {
+    "objects": {
+      "address": 13156024,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13135503,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13127032,
+      "bytes": 14
+    }
+  },
+  "header": [
+    17,
+    41,
+    145,
+    4,
+    192,
+    13,
+    0,
+    0
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 846,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 847,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1578,
+    1528,
+    1528,
+    2987,
+    2987,
+    2986,
+    2986
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "session": "ab42cf41928d6c6ab59c1406cc8ef45b",
+    "ordinal": "18751377",
+    "scope": "Native room header-loader operand."
+  },
+  "notes": [
+    "Initial BG1/BG2 with native display settings and color math. Omits live actors, BG3, camera and fades."
+  ]
+}

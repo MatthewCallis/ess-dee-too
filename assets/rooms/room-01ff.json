@@ -1,0 +1,537 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 511,
+  "name": "Room $1FF",
+  "sections": {
+    "objects": {
+      "address": 13164648,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13142263,
+      "bytes": 247
+    },
+    "triggers": {
+      "address": 13143976,
+      "bytes": 88
+    }
+  },
+  "header": [
+    255,
+    255,
+    255,
+    255,
+    255,
+    255,
+    255,
+    255
+  ],
+  "entities": [],
+  "pieces": [],
+  "triggers": [
+    0,
+    1512,
+    1512,
+    1512,
+    1512,
+    1512,
+    0,
+    0,
+    0,
+    0,
+    0,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535,
+    65535
+  ],
+  "assemblyStorage": [
+    {
+      "bytes": [
+        15,
+        234,
+        18,
+        18
+      ],
+      "description": "Copied range, layout and coordinates from room $1EF."
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 138,
+      "x": 14,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 130,
+      "x": 0,
+      "y": 29
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 131,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 139,
+      "x": 14,
+      "y": 6
+    },
+    {
+      "bytes": [
+        0,
+        0
+      ],
+      "description": "Zero padding between the two independently bounded copies."
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 12,
+      "y": 7
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 17,
+      "y": 7
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 20,
+      "y": 9
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 9,
+      "y": 9
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 138,
+      "x": 14,
+      "y": 6
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 130,
+      "x": 0,
+      "y": 29
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 131,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 139,
+      "x": 14,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 784,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 784,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "bytes": [
+        1
+      ],
+      "description": "Copied final coordinate byte of layout $310."
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 784,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "bytes": [
+        139,
+        28,
+        12
+      ],
+      "description": "Copied layout and coordinates from room $1EF."
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 784,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 784,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "bytes": [
+        24,
+        14
+      ],
+      "description": "Copied coordinates from room $1EF."
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 17,
+      "y": 7
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 20,
+      "y": 9
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 9,
+      "y": 9
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 19,
+      "y": 14
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 10,
+      "y": 14
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 8,
+      "y": 18
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 21,
+      "y": 18
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 10,
+      "y": 23
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 19,
+      "y": 23
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 138,
+      "x": 14,
+      "y": 6
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 130,
+      "x": 0,
+      "y": 29
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 131,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 139,
+      "x": 14,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 784,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 784,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "bytes": [
+        38,
+        28
+      ],
+      "description": "Clipped coordinates of a stored layout $0EE placement."
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 10,
+      "y": 14
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 8,
+      "y": 18
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 21,
+      "y": 18
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 10,
+      "y": 23
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 19,
+      "y": 23
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 138,
+      "x": 14,
+      "y": 6
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 130,
+      "x": 0,
+      "y": 29
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 131,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 139,
+      "x": 14,
+      "y": 6
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 784,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 784,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 784,
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "notes": [
+    "The original exit table has no destination for this room. Forced room selection reads beyond the physically owned map bytes.",
+    "Terminal slots $1F0-$1FF share this FF header. Trigger words 11-43 are FF padding read by the unchecked trigger reader."
+  ]
+}

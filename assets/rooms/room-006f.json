@@ -1,0 +1,168 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 111,
+  "sections": {
+    "objects": {
+      "address": 13151072,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13131764,
+      "bytes": 57
+    },
+    "triggers": {
+      "address": 13125870,
+      "bytes": 8
+    }
+  },
+  "header": [
+    151,
+    93,
+    151,
+    5,
+    32,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 55,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 14,
+      "y": 14,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 107,
+      "event": 1442,
+      "interaction": 4,
+      "description": "Blue Spike"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 732,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 6,
+      "y": 7
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 14,
+      "y": 5
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 22,
+      "y": 7
+    },
+    {
+      "layer": 1,
+      "variable": 55,
+      "minimum": 1,
+      "maximum": 1,
+      "layout": 633,
+      "x": 12,
+      "y": 13
+    },
+    {
+      "layer": 1,
+      "variable": 55,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 631,
+      "x": 12,
+      "y": 13
+    },
+    {
+      "layer": 1,
+      "variable": 55,
+      "minimum": 3,
+      "maximum": 3,
+      "layout": 629,
+      "x": 12,
+      "y": 13
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 733,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 55,
+      "minimum": 1,
+      "maximum": 1,
+      "layout": 634,
+      "x": 12,
+      "y": 13
+    },
+    {
+      "layer": 2,
+      "variable": 55,
+      "minimum": 2,
+      "maximum": 2,
+      "layout": 632,
+      "x": 12,
+      "y": 13
+    },
+    {
+      "layer": 2,
+      "variable": 55,
+      "minimum": 3,
+      "maximum": 3,
+      "layout": 630,
+      "x": 12,
+      "y": 13
+    }
+  ],
+  "triggers": [
+    1440,
+    1441,
+    2721,
+    2721
+  ],
+  "previewStory": {
+    "0": 1,
+    "55": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "gold-palace-1.act2",
+    "phaseOrdinal": "37450496",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Room identity checked against the recorded route."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Gold Tower - Blue Spike arena"
+}

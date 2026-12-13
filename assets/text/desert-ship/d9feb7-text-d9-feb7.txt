@@ -1,0 +1,2 @@
+
+${clearDialogue}You need more Energy Orb!{raw:1}

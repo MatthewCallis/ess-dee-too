@@ -1,0 +1,131 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 275,
+  "name": "Undine cave - Iffish room",
+  "header": [
+    138,
+    229,
+    138,
+    4,
+    96,
+    13,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 15,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 5,
+      "event": 1,
+      "interaction": 4,
+      "description": "Iffish"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 13,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 5,
+      "event": 1,
+      "interaction": 4,
+      "description": "Iffish"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 18,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 5,
+      "event": 1,
+      "interaction": 4,
+      "description": "Iffish"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 46,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 44,
+      "x": 10,
+      "y": 7
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 47,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 45,
+      "x": 10,
+      "y": 7
+    }
+  ],
+  "triggers": [
+    560,
+    2372,
+    2372,
+    2369,
+    2369
+  ],
+  "sections": {
+    "objects": {
+      "address": 13158136,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13138076,
+      "bytes": 22
+    },
+    "triggers": {
+      "address": 13127300,
+      "bytes": 10
+    }
+  },
+  "provenance": {
+    "kind": "native-directory-bounded-static-records",
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "locationDescription": "Room identity checked against the recorded route."
+  },
+  "notes": [
+    "Fixed native record budgets; record-count changes require relocation.",
+    "Trigger source admission does not establish a captured map state or visible actor.",
+    "Preview story values default to zero for this static view; no captured story state is implied."
+  ],
+  "previewStory": {
+    "0": 0
+  }
+}

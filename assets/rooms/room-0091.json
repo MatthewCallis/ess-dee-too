@@ -1,0 +1,68 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 145,
+  "name": "Pandora castle approach",
+  "sections": {
+    "objects": {
+      "address": 13152728,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13133505,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13126462,
+      "bytes": 10
+    }
+  },
+  "header": [
+    206,
+    38,
+    142,
+    0,
+    128,
+    2,
+    0,
+    0
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 60,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 61,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2258,
+    2259,
+    2271,
+    2125,
+    2125
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 135,
+  "name": "Room $087",
+  "sections": {
+    "objects": {
+      "address": 13152304,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13132742,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13126300,
+      "bytes": 8
+    }
+  },
+  "header": [
+    215,
+    216,
+    151,
+    0,
+    32,
+    13,
+    0,
+    19
+  ],
+  "entities": [
+    {
+      "variable": 17,
+      "minimum": 15,
+      "maximum": 15,
+      "x": 17,
+      "y": 10,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 161,
+      "event": 522,
+      "interaction": 4
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 39,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 167,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 32,
+      "x": 15,
+      "y": 23
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 40,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2198,
+    2198,
+    1779,
+    1779
+  ],
+  "previewStory": {
+    "0": 0,
+    "167": 0
+  }
+}

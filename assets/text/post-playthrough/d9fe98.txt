@@ -1,0 +1,2 @@
+
+${clearDialogue}You don't have enough money!{raw:1}

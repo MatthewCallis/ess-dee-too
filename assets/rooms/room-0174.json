@@ -1,0 +1,94 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 372,
+  "sections": {
+    "objects": {
+      "address": 13161504,
+      "bytes": 24
+    },
+    "assembly": {
+      "address": 13140225,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13143276,
+      "bytes": 0
+    }
+  },
+  "header": [
+    215,
+    92,
+    151,
+    0,
+    96,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 7,
+      "y": 9,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 58,
+      "event": 1,
+      "interaction": 12,
+      "description": "Fierce Head"
+    },
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 10,
+      "y": 9,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 58,
+      "event": 1,
+      "interaction": 12,
+      "description": "Fierce Head"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 543,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 544,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "dark-palace-2.act2",
+    "phaseOrdinal": "8211084",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Dark Palace 2 route, room 0174"
+}

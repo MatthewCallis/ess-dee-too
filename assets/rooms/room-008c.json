@@ -1,0 +1,184 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 140,
+  "name": "Water Palace corridor",
+  "sections": {
+    "objects": {
+      "address": 13152520,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13133117,
+      "bytes": 52
+    },
+    "triggers": {
+      "address": 13126388,
+      "bytes": 8
+    }
+  },
+  "header": [
+    215,
+    216,
+    151,
+    0,
+    32,
+    13,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 80,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 6,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 192,
+      "entity": 12,
+      "event": 1,
+      "interaction": 12,
+      "description": "Water Thug"
+    },
+    {
+      "variable": 80,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 11,
+      "y": 13,
+      "flags": 0,
+      "orientationAndLayer": 128,
+      "entity": 12,
+      "event": 1,
+      "interaction": 12,
+      "description": "Water Thug"
+    },
+    {
+      "variable": 80,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 7,
+      "y": 10,
+      "flags": 0,
+      "orientationAndLayer": 192,
+      "entity": 12,
+      "event": 1,
+      "interaction": 12,
+      "description": "Water Thug"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 35,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 6,
+      "y": 21
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 10,
+      "y": 21
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 6,
+      "y": 16
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 10,
+      "y": 16
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 6,
+      "y": 10
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 10,
+      "y": 10
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 236,
+      "x": 2,
+      "y": 5
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 236,
+      "x": 14,
+      "y": 5
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 36,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1766,
+    1766,
+    2059,
+    2059
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "water-palace-3",
+    "evidence": "water-palace-3/findings.json",
+    "sourceKind": "native ROM records; preview uses first observed room-entry story state"
+  },
+  "notes": [
+    "Fixed ROM extents; shared map layouts and graphics retain separate ownership.",
+    "Initial background view omits later animation, actors, camera, BG3 and color math."
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 400,
+  "sections": {
+    "objects": {
+      "address": 13162288,
+      "bytes": 96
+    },
+    "assembly": {
+      "address": 13140630,
+      "bytes": 32
+    },
+    "triggers": {
+      "address": 13143468,
+      "bytes": 30
+    }
+  },
+  "header": [
+    137,
+    79,
+    137,
+    0,
+    96,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 10,
+      "y": 32,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 54,
+      "event": 1,
+      "interaction": 12,
+      "description": "Ghoul"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 41,
+      "y": 77,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 54,
+      "event": 1,
+      "interaction": 12,
+      "description": "Ghoul"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 43,
+      "y": 72,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 54,
+      "event": 1,
+      "interaction": 12,
+      "description": "Ghoul"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 41,
+      "y": 32,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 54,
+      "event": 1,
+      "interaction": 12,
+      "description": "Ghoul"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 11,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 26,
+      "event": 1,
+      "interaction": 4,
+      "description": "Wizard Eye"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 8,
+      "y": 72,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 26,
+      "event": 1,
+      "interaction": 4,
+      "description": "Wizard Eye"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 40,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 26,
+      "event": 1,
+      "interaction": 4,
+      "description": "Wizard Eye"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 26,
+      "y": 27,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 26,
+      "event": 1,
+      "interaction": 4,
+      "description": "Wizard Eye"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 13,
+      "y": 72,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 51,
+      "event": 1,
+      "interaction": 12,
+      "description": "Weepy Eye"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 16,
+      "y": 72,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 51,
+      "event": 1,
+      "interaction": 12,
+      "description": "Weepy Eye"
+    },
+    {
+      "variable": 45,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 42,
+      "y": 74,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 9,
+      "event": 1,
+      "interaction": 12,
+      "description": "Specter"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 529,
+      "x": 6,
+      "y": 6
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 611,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 534,
+      "x": 6,
+      "y": 6
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 617,
+      "x": 7,
+      "y": 62
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 613,
+      "x": 40,
+      "y": 62
+    }
+  ],
+  "triggers": [
+    2769,
+    2770,
+    2771,
+    2772,
+    2773,
+    2774,
+    2768,
+    2768,
+    2768,
+    2768,
+    2776,
+    2777,
+    2778,
+    2778,
+    2775
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "northtown-ruins.act2",
+    "phaseOrdinal": "51431546",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "northtown-ruins route, room 0190"
+}

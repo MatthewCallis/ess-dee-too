@@ -1,0 +1,154 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 27,
+  "name": "Flower clearing",
+  "sections": {
+    "objects": {
+      "address": 13145408,
+      "bytes": 56
+    },
+    "assembly": {
+      "address": 13129080,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13124822,
+      "bytes": 24
+    }
+  },
+  "header": [
+    193,
+    153,
+    129,
+    4,
+    128,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 16,
+      "y": 38,
+      "flags": 64,
+      "orientationAndLayer": 0,
+      "entity": 201,
+      "event": 540,
+      "interaction": 12,
+      "description": "Elderly man model, used for the Potos Elder and Northtown residents with different palettes"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 15,
+      "y": 44,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 36,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 13,
+      "y": 33,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 11,
+      "y": 34,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 23,
+      "y": 39,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 152,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 153,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1797,
+    1115,
+    1115,
+    1545,
+    2192,
+    2192,
+    2192,
+    2076,
+    2076,
+    2076,
+    2076,
+    2076
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 294,
+  "name": "Watts forge",
+  "sections": {
+    "objects": {
+      "address": 13158816,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13138419,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13127510,
+      "bytes": 8
+    }
+  },
+  "header": [
+    138,
+    69,
+    138,
+    0,
+    32,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 20,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 9,
+      "y": 14,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 156,
+      "event": 432,
+      "interaction": 4,
+      "description": "Watts (entity 9C): shared Dwarf graphics, separate eight-frame list"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 112,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 20,
+      "minimum": 7,
+      "maximum": 15,
+      "layout": 99,
+      "x": 19,
+      "y": 10
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 113,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2294,
+    2294,
+    2301,
+    2301
+  ],
+  "previewStory": {
+    "0": 0,
+    "20": 0
+  },
+  "provenance": {
+    "backfill": true,
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "evidence": []
+  },
+  "notes": [
+    "Fixed ROM extents: field edits only; record-count changes require relocation.",
+    "Preview uses initial native graphics and zero story values. Edit previewStory to inspect conditional placements.",
+    "Shared compressed layouts, pixel data and palettes remain separately owned ROM data."
+  ]
+}

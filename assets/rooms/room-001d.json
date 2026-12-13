@@ -1,0 +1,194 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 29,
+  "name": "Haunted woods axe gate",
+  "sections": {
+    "objects": {
+      "address": 13145560,
+      "bytes": 80
+    },
+    "assembly": {
+      "address": 13129104,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13124852,
+      "bytes": 6
+    }
+  },
+  "header": [
+    135,
+    159,
+    135,
+    0,
+    103,
+    5,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 24,
+      "y": 15,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 2,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mushboom"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 34,
+      "y": 14,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 10,
+      "event": 1,
+      "interaction": 12,
+      "description": "Blat"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 34,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 39,
+      "y": 25,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 2,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mushboom"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 38,
+      "y": 35,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 25,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 20,
+      "y": 38,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 10,
+      "event": 1,
+      "interaction": 12,
+      "description": "Blat"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 15,
+      "y": 14,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 16,
+      "y": 24,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 10,
+      "event": 1,
+      "interaction": 12,
+      "description": "Blat"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 161,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 94,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 159,
+      "x": 14,
+      "y": 18
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 164,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1105,
+    1106,
+    1107
+  ],
+  "previewStory": {
+    "0": 1,
+    "94": 0
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

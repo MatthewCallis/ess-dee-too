@@ -1,0 +1,306 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 136,
+  "name": "Water Palace exterior",
+  "sections": {
+    "objects": {
+      "address": 13152320,
+      "bytes": 72
+    },
+    "assembly": {
+      "address": 13132759,
+      "bytes": 82
+    },
+    "triggers": {
+      "address": 13126308,
+      "bytes": 14
+    }
+  },
+  "header": [
+    214,
+    227,
+    150,
+    4,
+    128,
+    1,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 17,
+      "minimum": 0,
+      "maximum": 2,
+      "x": 24,
+      "y": 30,
+      "flags": 192,
+      "orientationAndLayer": 71,
+      "entity": 160,
+      "event": 291,
+      "interaction": 1,
+      "description": "Jema"
+    },
+    {
+      "variable": 80,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 24,
+      "y": 32,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 12,
+      "event": 1,
+      "interaction": 12,
+      "description": "Water Thug"
+    },
+    {
+      "variable": 80,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 23,
+      "y": 41,
+      "flags": 0,
+      "orientationAndLayer": 192,
+      "entity": 5,
+      "event": 1,
+      "interaction": 12,
+      "description": "Iffish"
+    },
+    {
+      "variable": 80,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 27,
+      "y": 49,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 5,
+      "event": 1,
+      "interaction": 12,
+      "description": "Iffish"
+    },
+    {
+      "variable": 80,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 34,
+      "y": 47,
+      "flags": 0,
+      "orientationAndLayer": 128,
+      "entity": 5,
+      "event": 1,
+      "interaction": 12,
+      "description": "Iffish"
+    },
+    {
+      "variable": 80,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 34,
+      "y": 26,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 5,
+      "event": 1,
+      "interaction": 12,
+      "description": "Iffish"
+    },
+    {
+      "variable": 80,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 47,
+      "y": 28,
+      "flags": 0,
+      "orientationAndLayer": 128,
+      "entity": 5,
+      "event": 1,
+      "interaction": 12,
+      "description": "Iffish"
+    },
+    {
+      "variable": 80,
+      "minimum": 1,
+      "maximum": 3,
+      "x": 24,
+      "y": 45,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 5,
+      "event": 1,
+      "interaction": 12,
+      "description": "Iffish"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 41,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 241,
+      "x": 16,
+      "y": 23
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 241,
+      "x": 19,
+      "y": 21
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 241,
+      "x": 19,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 241,
+      "x": 26,
+      "y": 21
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 241,
+      "x": 26,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 241,
+      "x": 29,
+      "y": 23
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 240,
+      "x": 16,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 240,
+      "x": 19,
+      "y": 27
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 240,
+      "x": 26,
+      "y": 27
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 240,
+      "x": 29,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 239,
+      "x": 15,
+      "y": 33
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 239,
+      "x": 18,
+      "y": 35
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 239,
+      "x": 28,
+      "y": 35
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 239,
+      "x": 31,
+      "y": 33
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 42,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1756,
+    2366,
+    1767,
+    1768,
+    2366,
+    2061,
+    2061
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "water-palace-3",
+    "evidence": "water-palace-3/findings.json",
+    "sourceKind": "native ROM records; preview uses first observed room-entry story state"
+  },
+  "notes": [
+    "Fixed ROM extents; shared map layouts and graphics retain separate ownership.",
+    "Initial background view omits later animation, actors, camera, BG3 and color math."
+  ]
+}

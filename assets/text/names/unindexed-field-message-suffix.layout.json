@@ -1,0 +1,22 @@
+{
+  "format": "som-dialogue-script",
+  "version": 1,
+  "cpuAddress": "CAB574",
+  "byteLength": 8,
+  "dictionaryHex": "858080949380898e8f959480818e8885859292858f8e8480bfbf8f9288818c8c8f808f978093c080858e85819488939480978081c8808192888980a38993818c8994808d9980819481838180ae888d858f8d8187808385848099968580828c85959380b187888c898f8f9385838b8f86859394c280848199878f",
+  "originalDeclaration": "UnindexedFieldMessageSuffix",
+  "segments": [
+    {
+      "kind": "text",
+      "nativeHex": "858088859285c8",
+      "literal": true
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    }
+  ],
+  "anchors": {
+    "UnindexedFieldMessageSuffixTerminator": 7
+  }
+}

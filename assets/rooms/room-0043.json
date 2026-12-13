@@ -1,0 +1,238 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 67,
+  "sections": {
+    "objects": {
+      "address": 13148776,
+      "bytes": 56
+    },
+    "assembly": {
+      "address": 13130083,
+      "bytes": 57
+    },
+    "triggers": {
+      "address": 13125346,
+      "bytes": 20
+    }
+  },
+  "header": [
+    3,
+    155,
+    131,
+    4,
+    129,
+    6,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 23,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 50,
+      "event": 1,
+      "interaction": 12,
+      "description": "Spider Legs"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 28,
+      "y": 24,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 50,
+      "event": 1,
+      "interaction": 12,
+      "description": "Spider Legs"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 16,
+      "y": 24,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 50,
+      "event": 1,
+      "interaction": 12,
+      "description": "Spider Legs"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 18,
+      "y": 29,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 23,
+      "event": 1,
+      "interaction": 12,
+      "description": "Pumpkin Bomb"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 27,
+      "y": 29,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 23,
+      "event": 1,
+      "interaction": 12,
+      "description": "Pumpkin Bomb"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 22,
+      "y": 31,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 23,
+      "event": 1,
+      "interaction": 12,
+      "description": "Pumpkin Bomb"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 347,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 346,
+      "x": 20,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 345,
+      "x": 11,
+      "y": 20
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 345,
+      "x": 20,
+      "y": 20
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 345,
+      "x": 28,
+      "y": 18
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 345,
+      "x": 32,
+      "y": 25
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 345,
+      "x": 27,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 345,
+      "x": 14,
+      "y": 29
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 343,
+      "x": 37,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 342,
+      "x": 0,
+      "y": 23
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 348,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    650,
+    2522,
+    2522,
+    2522,
+    2513,
+    2513,
+    2513,
+    2515,
+    2515,
+    2515
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "desert-2.act2",
+    "phaseOrdinal": "58756510",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "desert-2 capture review route, room 0043"
+}

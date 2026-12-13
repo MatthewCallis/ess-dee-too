@@ -1,0 +1,212 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 70,
+  "sections": {
+    "objects": {
+      "address": 13148960,
+      "bytes": 48
+    },
+    "assembly": {
+      "address": 13130289,
+      "bytes": 52
+    },
+    "triggers": {
+      "address": 13125412,
+      "bytes": 14
+    }
+  },
+  "header": [
+    3,
+    155,
+    131,
+    4,
+    129,
+    6,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 22,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 50,
+      "event": 1,
+      "interaction": 12,
+      "description": "Spider Legs"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 31,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 50,
+      "event": 1,
+      "interaction": 12,
+      "description": "Spider Legs"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 50,
+      "event": 1,
+      "interaction": 12,
+      "description": "Spider Legs"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 32,
+      "y": 23,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 50,
+      "event": 1,
+      "interaction": 12,
+      "description": "Spider Legs"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 24,
+      "y": 31,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 50,
+      "event": 1,
+      "interaction": 12,
+      "description": "Spider Legs"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 347,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 344,
+      "x": 11,
+      "y": 18
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 344,
+      "x": 19,
+      "y": 18
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 344,
+      "x": 29,
+      "y": 20
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 344,
+      "x": 11,
+      "y": 28
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 344,
+      "x": 21,
+      "y": 28
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 344,
+      "x": 28,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 346,
+      "x": 20,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 342,
+      "x": 0,
+      "y": 23
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 348,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1606,
+    2608,
+    2608,
+    2608,
+    2604,
+    2604,
+    2604
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "returned-salamando.act2",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "returned-salamando route, room 0046"
+}

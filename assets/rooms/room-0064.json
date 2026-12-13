@@ -1,0 +1,103 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 100,
+  "sections": {
+    "objects": {
+      "address": 13150712,
+      "bytes": 24
+    },
+    "assembly": {
+      "address": 13131477,
+      "bytes": 17
+    },
+    "triggers": {
+      "address": 13125854,
+      "bytes": 0
+    }
+  },
+  "header": [
+    17,
+    109,
+    145,
+    0,
+    6,
+    19,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 53,
+      "minimum": 0,
+      "maximum": 5,
+      "x": 26,
+      "y": 20,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 100,
+      "event": 1327,
+      "interaction": 0,
+      "description": "Mech Rider"
+    },
+    {
+      "variable": 53,
+      "minimum": 7,
+      "maximum": 7,
+      "x": 36,
+      "y": 20,
+      "flags": 192,
+      "orientationAndLayer": 128,
+      "entity": 158,
+      "event": 1330,
+      "interaction": 4,
+      "description": "King Truffle"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 587,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 588,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 588,
+      "x": 0,
+      "y": 4
+    }
+  ],
+  "triggers": [],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "emporers-castle-3.act2",
+    "phaseOrdinal": "71451923",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "emporers-castle-3 route, room 0064"
+}

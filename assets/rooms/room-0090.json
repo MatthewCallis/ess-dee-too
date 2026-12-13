@@ -1,0 +1,185 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 144,
+  "name": "Pandora town",
+  "sections": {
+    "objects": {
+      "address": 13152656,
+      "bytes": 72
+    },
+    "assembly": {
+      "address": 13133493,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13126428,
+      "bytes": 34
+    }
+  },
+  "header": [
+    192,
+    240,
+    128,
+    4,
+    128,
+    4,
+    0,
+    23
+  ],
+  "entities": [
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 12,
+      "y": 21,
+      "flags": 192,
+      "orientationAndLayer": 0,
+      "entity": 183,
+      "event": 320,
+      "interaction": 4,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 13,
+      "y": 34,
+      "flags": 64,
+      "orientationAndLayer": 80,
+      "entity": 196,
+      "event": 321,
+      "interaction": 12,
+      "description": "Man (exit guard / house villager)"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 28,
+      "y": 52,
+      "flags": 64,
+      "orientationAndLayer": 80,
+      "entity": 197,
+      "event": 322,
+      "interaction": 12,
+      "description": "Woman (house / village)"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 46,
+      "y": 27,
+      "flags": 64,
+      "orientationAndLayer": 240,
+      "entity": 188,
+      "event": 323,
+      "interaction": 12,
+      "description": "Young woman (shared model)"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 52,
+      "y": 40,
+      "flags": 64,
+      "orientationAndLayer": 144,
+      "entity": 202,
+      "event": 324,
+      "interaction": 12,
+      "description": "Grandmother / elderly villager"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 43,
+      "y": 19,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 183,
+      "event": 325,
+      "interaction": 4,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 18,
+      "minimum": 6,
+      "maximum": 6,
+      "x": 26,
+      "y": 61,
+      "flags": 64,
+      "orientationAndLayer": 32,
+      "entity": 166,
+      "event": 326,
+      "interaction": 12,
+      "description": "Phanna role"
+    },
+    {
+      "variable": 18,
+      "minimum": 1,
+      "maximum": 14,
+      "x": 11,
+      "y": 22,
+      "flags": 64,
+      "orientationAndLayer": 192,
+      "entity": 183,
+      "event": 327,
+      "interaction": 12,
+      "description": "Armored guard model"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 54,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 55,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1555,
+    2124,
+    2124,
+    2105,
+    2105,
+    2105,
+    2156,
+    2160,
+    2157,
+    2159,
+    2155,
+    2066,
+    2066,
+    2164,
+    2158,
+    2078,
+    2078
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

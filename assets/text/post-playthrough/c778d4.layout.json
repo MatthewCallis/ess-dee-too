@@ -1,0 +1,30 @@
+{
+  "format": "som-dialogue-script",
+  "version": 1,
+  "dictionaryHex": "858080949380898e8f959480818e8885859292858f8e8480bfbf8f9288818c8c8f808f978093c080858e85819488939480978081c8808192888980a38993818c8994808d9980819481838180ae888d858f8d8187808385848099968580828c85959380b187888c898f8f9385838b8f86859394c280848199878f",
+  "segments": [
+    {
+      "kind": "text",
+      "nativeHex": "9da29f9da580aea29f80a79ba1a39d80ada5a3a6a6c1a69fb09fa6809e9bae9b80a29fac9fbf7faaafada280c39baeae9b9da5c4809cafaeaea9a880aea980adae9bacaebf809da2a9a9ad9f809ba8809fa69fb09fa8ae9ba680b1a3aea27faea29f809da9a8aeaca9a680aa9b9ebf80aaafada280c39baeae9b9da5c480aea980ad9f9f809e9bae9bbf"
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    }
+  ],
+  "cpuAddress": "C778D4",
+  "byteLength": 139,
+  "originalDeclaration": "MenuHelpTextMagicSkill",
+  "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+  "textFields": [
+    {
+      "name": "text",
+      "offset": 0,
+      "size": 138
+    }
+  ],
+  "sources": [],
+  "anchors": {
+    "MenuHelpTextMagicSkillTerminator": 138
+  }
+}

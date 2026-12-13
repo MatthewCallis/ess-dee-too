@@ -1,0 +1,74 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 233,
+  "name": "Pure Land gate and save point",
+  "sections": {
+    "objects": {
+      "address": 13156008,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13135479,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13127004,
+      "bytes": 14
+    }
+  },
+  "header": [
+    17,
+    41,
+    145,
+    4,
+    192,
+    13,
+    0,
+    0
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 846,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 847,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1578,
+    1504,
+    1504,
+    2941,
+    2941,
+    2940,
+    2940
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "snake-boss-2",
+    "ordinal": "158431830",
+    "scope": "Verified room header loader operand."
+  },
+  "notes": [
+    "Initial native BG1/BG2 at room origin with native display settings and backdrop color math. Omits actors, BG3, camera and live display effects."
+  ]
+}

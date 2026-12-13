@@ -1,0 +1,373 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 41,
+  "name": "Great Forest approach",
+  "sections": {
+    "objects": {
+      "address": 13146272,
+      "bytes": 136
+    },
+    "assembly": {
+      "address": 13129368,
+      "bytes": 62
+    },
+    "triggers": {
+      "address": 13124974,
+      "bytes": 10
+    }
+  },
+  "header": [
+    193,
+    190,
+    129,
+    4,
+    128,
+    4,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 32,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 28,
+      "y": 62,
+      "flags": 192,
+      "orientationAndLayer": 7,
+      "entity": 85,
+      "event": 602,
+      "interaction": 0,
+      "description": "Crystal Orb"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 23,
+      "y": 18,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 16,
+      "event": 1,
+      "interaction": 12,
+      "description": "Crawler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 16,
+      "y": 31,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 16,
+      "event": 1,
+      "interaction": 12,
+      "description": "Crawler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 23,
+      "y": 35,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 16,
+      "event": 1,
+      "interaction": 12,
+      "description": "Crawler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 38,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 16,
+      "event": 1,
+      "interaction": 12,
+      "description": "Crawler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 20,
+      "y": 45,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 16,
+      "event": 1,
+      "interaction": 12,
+      "description": "Crawler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 20,
+      "y": 63,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 16,
+      "event": 1,
+      "interaction": 12,
+      "description": "Crawler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 27,
+      "y": 51,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 16,
+      "event": 1,
+      "interaction": 12,
+      "description": "Crawler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 35,
+      "y": 57,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 16,
+      "event": 1,
+      "interaction": 12,
+      "description": "Crawler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 32,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 16,
+      "event": 1,
+      "interaction": 12,
+      "description": "Crawler"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 11,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 20,
+      "event": 1,
+      "interaction": 12,
+      "description": "Silktail"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 13,
+      "y": 60,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 20,
+      "event": 1,
+      "interaction": 12,
+      "description": "Silktail"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 39,
+      "y": 44,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 20,
+      "event": 1,
+      "interaction": 12,
+      "description": "Silktail"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 13,
+      "y": 50,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 21,
+      "event": 1,
+      "interaction": 12,
+      "description": "Nemesis Owl"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 32,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 21,
+      "event": 1,
+      "interaction": 12,
+      "description": "Nemesis Owl"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 32,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 71,
+      "entity": 204,
+      "event": 0,
+      "interaction": 0,
+      "description": "Flying Dragon"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 277,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 284,
+      "x": 0,
+      "y": 37
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 281,
+      "x": 40,
+      "y": 46
+    },
+    {
+      "layer": 1,
+      "variable": 32,
+      "minimum": 0,
+      "maximum": 3,
+      "layout": 282,
+      "x": 21,
+      "y": 57
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 262,
+      "x": 35,
+      "y": 37
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 262,
+      "x": 34,
+      "y": 39
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 262,
+      "x": 29,
+      "y": 56
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 262,
+      "x": 31,
+      "y": 54
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 278,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 290,
+      "x": 0,
+      "y": 35
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 287,
+      "x": 39,
+      "y": 44
+    },
+    {
+      "layer": 2,
+      "variable": 32,
+      "minimum": 0,
+      "maximum": 3,
+      "layout": 288,
+      "x": 20,
+      "y": 56
+    }
+  ],
+  "triggers": [
+    1561,
+    2180,
+    2180,
+    2181,
+    2181
+  ],
+  "previewStory": {
+    "0": 1,
+    "32": 2
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "upper-land-summer",
+    "evidence": "upper-land-summer/findings.json",
+    "sourceKind": "native ROM records; preview uses first observed room-entry story state"
+  },
+  "notes": [
+    "Fixed ROM extents; shared map layouts and graphics retain separate ownership.",
+    "Initial background view omits later animation, actors, camera, BG3 and color math."
+  ]
+}

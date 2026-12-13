@@ -1,0 +1,62 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 445,
+  "name": "Room $1BD",
+  "sections": {
+    "objects": {
+      "address": 13164488,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13142084,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13143948,
+      "bytes": 8
+    }
+  },
+  "header": [
+    10,
+    102,
+    10,
+    4,
+    46,
+    0,
+    0,
+    255
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 851,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1522,
+    1509,
+    1509,
+    1509
+  ],
+  "previewStory": {
+    "0": 0
+  }
+}

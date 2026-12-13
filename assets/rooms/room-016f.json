@@ -1,0 +1,105 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 367,
+  "sections": {
+    "objects": {
+      "address": 13161264,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13140125,
+      "bytes": 22
+    },
+    "triggers": {
+      "address": 13143160,
+      "bytes": 10
+    }
+  },
+  "header": [
+    10,
+    106,
+    10,
+    4,
+    96,
+    13,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 173,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 8,
+      "y": 10,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 58,
+      "event": 1,
+      "interaction": 12,
+      "description": "Fierce Head"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 507,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 44,
+      "x": 8,
+      "y": 5
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 507,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 44,
+      "x": 8,
+      "y": 5
+    }
+  ],
+  "triggers": [
+    1345,
+    2659,
+    2659,
+    2331,
+    2331
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "mandala-3.act2",
+    "phaseOrdinal": "34277958",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "mandala-3 route, room 016F"
+}

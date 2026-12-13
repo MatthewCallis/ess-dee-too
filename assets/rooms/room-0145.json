@@ -1,0 +1,122 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 325,
+  "sections": {
+    "objects": {
+      "address": 13159880,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13139390,
+      "bytes": 32
+    },
+    "triggers": {
+      "address": 13142854,
+      "bytes": 8
+    }
+  },
+  "header": [
+    144,
+    40,
+    80,
+    4,
+    0,
+    10,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 36,
+      "minimum": 0,
+      "maximum": 4,
+      "x": 7,
+      "y": 13,
+      "flags": 64,
+      "orientationAndLayer": 72,
+      "entity": 105,
+      "event": 642,
+      "interaction": 4,
+      "description": "Great Viper"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 24,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 0,
+      "y": 28
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 24,
+      "y": 28
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 357,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    641,
+    645,
+    646,
+    646
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "cave-opens.act2",
+    "phaseOrdinal": "20943508",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "cave-opens: scene research route, room 0145"
+}

@@ -1,0 +1,110 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 319,
+  "sections": {
+    "objects": {
+      "address": 13159552,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13139313,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13142740,
+      "bytes": 4
+    }
+  },
+  "header": [
+    147,
+    43,
+    147,
+    4,
+    32,
+    0,
+    0,
+    41
+  ],
+  "entities": [
+    {
+      "variable": 14,
+      "minimum": 8,
+      "maximum": 15,
+      "x": 8,
+      "y": 7,
+      "flags": 192,
+      "orientationAndLayer": 112,
+      "entity": 140,
+      "event": 662,
+      "interaction": 4,
+      "description": "Sprite NPC"
+    },
+    {
+      "variable": 40,
+      "minimum": 0,
+      "maximum": 9,
+      "x": 7,
+      "y": 8,
+      "flags": 192,
+      "orientationAndLayer": 224,
+      "entity": 201,
+      "event": 663,
+      "interaction": 4,
+      "description": "Elderly man model, used for the Potos Elder and Northtown residents with different palettes"
+    },
+    {
+      "variable": 40,
+      "minimum": 0,
+      "maximum": 9,
+      "x": 11,
+      "y": 7,
+      "flags": 64,
+      "orientationAndLayer": 144,
+      "entity": 183,
+      "event": 664,
+      "interaction": 12,
+      "description": "Armored guard model"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 492,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 493,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    661,
+    2483
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "desert-boat-2.act2",
+    "phaseOrdinal": "55858979",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "desert-boat-2 capture review route, room 013F"
+}

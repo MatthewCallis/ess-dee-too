@@ -1,0 +1,2 @@
+
+${clearDialogue}It's forged to its best!{raw:1}

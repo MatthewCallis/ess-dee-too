@@ -1,0 +1,266 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 203,
+  "name": "Pure Land room $00CB",
+  "sections": {
+    "objects": {
+      "address": 13154784,
+      "bytes": 136
+    },
+    "assembly": {
+      "address": 13134942,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13126720,
+      "bytes": 12
+    }
+  },
+  "header": [
+    30,
+    182,
+    158,
+    0,
+    224,
+    21,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 30,
+      "y": 32,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 59,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 17,
+      "y": 21,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 59,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 42,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 59,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 13,
+      "y": 41,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 42,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 43,
+      "y": 42,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 42,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 44,
+      "y": 25,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 42,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 21,
+      "y": 28,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 17,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 25,
+      "y": 39,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 17,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 31,
+      "y": 43,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 17,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 36,
+      "y": 32,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 17,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 37,
+      "y": 15,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 17,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 33,
+      "y": 10,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 17,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 30,
+      "y": 13,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 17,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 25,
+      "y": 22,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 59,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 33,
+      "y": 39,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 59,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 35,
+      "y": 26,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 59,
+      "event": 1,
+      "interaction": 12
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 831,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 832,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2933,
+    2933,
+    2930,
+    2930,
+    2932,
+    2932
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "pure-land-1",
+    "ordinal": "213677510",
+    "scope": "Verified room header loader operand."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ]
+}

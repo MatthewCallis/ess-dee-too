@@ -1,0 +1,100 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 75,
+  "sections": {
+    "objects": {
+      "address": 13149096,
+      "bytes": 24
+    },
+    "assembly": {
+      "address": 13130392,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13125462,
+      "bytes": 10
+    }
+  },
+  "header": [
+    206,
+    212,
+    142,
+    4,
+    128,
+    2,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 38,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 16,
+      "y": 18,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 52,
+      "event": 1,
+      "interaction": 12,
+      "description": "Shellblast"
+    },
+    {
+      "variable": 38,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 23,
+      "y": 18,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 52,
+      "event": 1,
+      "interaction": 12,
+      "description": "Shellblast"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 441,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 442,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1590,
+    2570,
+    2572,
+    2568,
+    2568
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "enter-ice-palace.act2",
+    "phaseOrdinal": "19153864",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "enter ice palace route, room 004B"
+}

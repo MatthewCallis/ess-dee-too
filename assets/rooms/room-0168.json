@@ -1,0 +1,188 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 360,
+  "sections": {
+    "objects": {
+      "address": 13161080,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13139988,
+      "bytes": 52
+    },
+    "triggers": {
+      "address": 13143130,
+      "bytes": 14
+    }
+  },
+  "header": [
+    207,
+    85,
+    143,
+    4,
+    32,
+    2,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 38,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 15,
+      "y": 23,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 35,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mystic Book"
+    },
+    {
+      "variable": 38,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 9,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 35,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mystic Book"
+    },
+    {
+      "variable": 38,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 22,
+      "y": 19,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 35,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mystic Book"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 467,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 462,
+      "x": 15,
+      "y": 12
+    },
+    {
+      "layer": 1,
+      "variable": 86,
+      "minimum": 3,
+      "maximum": 4,
+      "layout": 466,
+      "x": 13,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 86,
+      "minimum": 4,
+      "maximum": 4,
+      "layout": 461,
+      "x": 14,
+      "y": 12
+    },
+    {
+      "layer": 1,
+      "variable": 86,
+      "minimum": 0,
+      "maximum": 4,
+      "layout": 464,
+      "x": 30,
+      "y": 9
+    },
+    {
+      "layer": 1,
+      "variable": 86,
+      "minimum": 5,
+      "maximum": 15,
+      "layout": 464,
+      "x": 15,
+      "y": 9
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 468,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 86,
+      "minimum": 0,
+      "maximum": 3,
+      "layout": 463,
+      "x": 15,
+      "y": 12
+    },
+    {
+      "layer": 2,
+      "variable": 86,
+      "minimum": 5,
+      "maximum": 15,
+      "layout": 463,
+      "x": 15,
+      "y": 12
+    },
+    {
+      "layer": 2,
+      "variable": 86,
+      "minimum": 5,
+      "maximum": 15,
+      "layout": 465,
+      "x": 15,
+      "y": 9
+    }
+  ],
+  "triggers": [
+    1640,
+    2756,
+    2756,
+    1641,
+    1641,
+    2753,
+    2753
+  ],
+  "previewStory": {
+    "0": 1,
+    "86": 2
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "ice-palace-2.act2",
+    "phaseOrdinal": "55753692",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "ice palace 2 route, room 0168"
+}

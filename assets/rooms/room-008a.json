@@ -1,0 +1,245 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 138,
+  "sections": {
+    "objects": {
+      "address": 13152408,
+      "bytes": 48
+    },
+    "assembly": {
+      "address": 13132893,
+      "bytes": 62
+    },
+    "triggers": {
+      "address": 13126330,
+      "bytes": 42
+    }
+  },
+  "header": [
+    156,
+    52,
+    156,
+    4,
+    0,
+    3,
+    0,
+    59
+  ],
+  "entities": [
+    {
+      "variable": 51,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 75,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 144,
+      "entity": 188,
+      "event": 952,
+      "interaction": 12,
+      "description": "Young woman (shared model)"
+    },
+    {
+      "variable": 51,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 75,
+      "y": 10,
+      "flags": 0,
+      "orientationAndLayer": 16,
+      "entity": 200,
+      "event": 953,
+      "interaction": 12,
+      "description": "Young woman model, used in the Potos Elder's basement and by Northtown residents with different palettes"
+    },
+    {
+      "variable": 51,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 26,
+      "y": 31,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 196,
+      "event": 954,
+      "interaction": 12,
+      "description": "Man (exit guard / house villager)"
+    },
+    {
+      "variable": 51,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 11,
+      "y": 31,
+      "flags": 0,
+      "orientationAndLayer": 16,
+      "entity": 197,
+      "event": 955,
+      "interaction": 12,
+      "description": "Woman (house / village)"
+    },
+    {
+      "variable": 51,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 15,
+      "y": 37,
+      "flags": 0,
+      "orientationAndLayer": 80,
+      "entity": 199,
+      "event": 956,
+      "interaction": 12,
+      "description": "Raccoon Cap Boy"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 565,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 561,
+      "x": 10,
+      "y": 10
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 561,
+      "x": 13,
+      "y": 10
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 561,
+      "x": 16,
+      "y": 10
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 561,
+      "x": 39,
+      "y": 13
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 561,
+      "x": 64,
+      "y": 16
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 561,
+      "x": 71,
+      "y": 16
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 564,
+      "x": 6,
+      "y": 5
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 564,
+      "x": 82,
+      "y": 32
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 564,
+      "x": 31,
+      "y": 33
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 564,
+      "x": 6,
+      "y": 31
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 566,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1569,
+    2231,
+    2231,
+    2425,
+    2425,
+    2426,
+    2426,
+    2233,
+    2423,
+    2423,
+    2416,
+    2416,
+    2424,
+    2424,
+    2242,
+    2357,
+    2418,
+    2418,
+    2417,
+    2417,
+    2232
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "northtown-1.act2",
+    "phaseOrdinal": "93511196",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "northtown-1 route, room 008A"
+}

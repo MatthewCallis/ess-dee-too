@@ -1,0 +1,205 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 64,
+  "sections": {
+    "objects": {
+      "address": 13148640,
+      "bytes": 64
+    },
+    "assembly": {
+      "address": 13130027,
+      "bytes": 32
+    },
+    "triggers": {
+      "address": 13125304,
+      "bytes": 18
+    }
+  },
+  "header": [
+    162,
+    68,
+    136,
+    4,
+    134,
+    9,
+    0,
+    61
+  ],
+  "entities": [
+    {
+      "variable": 62,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 17,
+      "y": 38,
+      "flags": 64,
+      "orientationAndLayer": 80,
+      "entity": 170,
+      "event": 995,
+      "interaction": 12,
+      "description": "Monk"
+    },
+    {
+      "variable": 62,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 30,
+      "y": 52,
+      "flags": 64,
+      "orientationAndLayer": 80,
+      "entity": 170,
+      "event": 996,
+      "interaction": 12,
+      "description": "Monk"
+    },
+    {
+      "variable": 62,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 24,
+      "y": 57,
+      "flags": 64,
+      "orientationAndLayer": 80,
+      "entity": 170,
+      "event": 997,
+      "interaction": 12,
+      "description": "Monk"
+    },
+    {
+      "variable": 62,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 13,
+      "y": 30,
+      "flags": 64,
+      "orientationAndLayer": 80,
+      "entity": 170,
+      "event": 998,
+      "interaction": 12,
+      "description": "Monk"
+    },
+    {
+      "variable": 62,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 25,
+      "y": 44,
+      "flags": 64,
+      "orientationAndLayer": 224,
+      "entity": 201,
+      "event": 999,
+      "interaction": 12,
+      "description": "Elderly man model, used for the Potos Elder and Northtown residents with different palettes"
+    },
+    {
+      "variable": 62,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 13,
+      "y": 55,
+      "flags": 64,
+      "orientationAndLayer": 96,
+      "entity": 202,
+      "event": 1000,
+      "interaction": 12,
+      "description": "Grandmother / elderly villager"
+    },
+    {
+      "variable": 62,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 12,
+      "y": 44,
+      "flags": 64,
+      "orientationAndLayer": 128,
+      "entity": 200,
+      "event": 994,
+      "interaction": 12,
+      "description": "Young woman model, used in the Potos Elder's basement and by Northtown residents with different palettes"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 517,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 518,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 515,
+      "x": 0,
+      "y": 24
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 515,
+      "x": 14,
+      "y": 24
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 515,
+      "x": 28,
+      "y": 24
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 514,
+      "x": 0,
+      "y": 36
+    }
+  ],
+  "triggers": [
+    992,
+    2439,
+    2440,
+    2429,
+    2430,
+    2335,
+    2335,
+    2335,
+    2335
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "mandala.act2",
+    "phaseOrdinal": "45658745",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "mandala route, room 0040"
+}

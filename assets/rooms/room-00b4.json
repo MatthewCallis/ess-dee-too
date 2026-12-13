@@ -1,0 +1,65 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 180,
+  "sections": {
+    "objects": {
+      "address": 13154120,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13134467,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13126606,
+      "bytes": 0
+    }
+  },
+  "header": [
+    12,
+    118,
+    140,
+    0,
+    6,
+    23,
+    0,
+    255
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 897,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 898,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [],
+  "previewStory": {
+    "0": 0
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "beast.act2",
+    "phaseOrdinal": "711457425",
+    "sourceKind": "Native ROM records with captured room-word/story context."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ]
+}

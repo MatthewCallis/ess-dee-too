@@ -1,0 +1,72 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 288,
+  "name": "Watts shortcut staircase",
+  "sections": {
+    "objects": {
+      "address": 13158696,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13138332,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13127478,
+      "bytes": 8
+    }
+  },
+  "header": [
+    10,
+    34,
+    138,
+    0,
+    96,
+    0,
+    0,
+    255
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 104,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2287,
+    2287,
+    2295,
+    2295
+  ],
+  "previewStory": {
+    "0": 0
+  },
+  "provenance": {
+    "backfill": true,
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "evidence": []
+  },
+  "notes": [
+    "Fixed ROM extents: field edits only; record-count changes require relocation.",
+    "Preview uses initial native graphics and zero story values. Edit previewStory to inspect conditional placements.",
+    "Shared compressed layouts, pixel data and palettes remain separately owned ROM data."
+  ]
+}

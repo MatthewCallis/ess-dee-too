@@ -1,0 +1,85 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 292,
+  "name": "Dwarf inn",
+  "sections": {
+    "objects": {
+      "address": 13158784,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13138395,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13127500,
+      "bytes": 6
+    }
+  },
+  "header": [
+    10,
+    69,
+    138,
+    4,
+    32,
+    0,
+    0,
+    27
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 24,
+      "y": 20,
+      "flags": 64,
+      "orientationAndLayer": 70,
+      "entity": 154,
+      "event": 802,
+      "interaction": 13,
+      "description": "Dwarf (shop clerk and village NPCs)"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 108,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 109,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    440,
+    2297,
+    2297
+  ],
+  "previewStory": {
+    "0": 0
+  },
+  "provenance": {
+    "backfill": true,
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "evidence": []
+  },
+  "notes": [
+    "Fixed ROM extents: field edits only; record-count changes require relocation.",
+    "Preview uses initial native graphics and zero story values. Edit previewStory to inspect conditional placements.",
+    "Shared compressed layouts, pixel data and palettes remain separately owned ROM data."
+  ]
+}

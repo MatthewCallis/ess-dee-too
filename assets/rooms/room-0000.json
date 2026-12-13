@@ -1,0 +1,62 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 0,
+  "name": "Room $000",
+  "sections": {
+    "objects": {
+      "address": 13144064,
+      "bytes": 0,
+      "ownerRoom": 8
+    },
+    "assembly": {
+      "address": 13128706,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13124608,
+      "bytes": 0,
+      "ownerRoom": 2
+    }
+  },
+  "header": [
+    4,
+    28,
+    196,
+    4,
+    0,
+    0,
+    0,
+    13
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 77,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 78,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [],
+  "previewStory": {
+    "0": 0
+  },
+  "notes": [
+    "The loader reads the shared eight-byte header. Equal adjacent object pointers allocate no entities for this ID."
+  ]
+}

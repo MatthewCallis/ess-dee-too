@@ -1,0 +1,212 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 261,
+  "name": "Pandora shared house and shop interiors",
+  "sections": {
+    "objects": {
+      "address": 13157488,
+      "bytes": 96
+    },
+    "assembly": {
+      "address": 13137865,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13127188,
+      "bytes": 10
+    }
+  },
+  "header": [
+    132,
+    28,
+    132,
+    1,
+    0,
+    0,
+    0,
+    24
+  ],
+  "entities": [
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 67,
+      "y": 32,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 207,
+      "event": 219,
+      "interaction": 13,
+      "description": "Merchant (bar, inn and shop)"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 14,
+      "y": 78,
+      "flags": 0,
+      "orientationAndLayer": 72,
+      "entity": 207,
+      "event": 218,
+      "interaction": 13,
+      "description": "Merchant (bar, inn and shop)"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 17,
+      "y": 53,
+      "flags": 192,
+      "orientationAndLayer": 104,
+      "entity": 196,
+      "event": 336,
+      "interaction": 5,
+      "description": "Man (exit guard / house villager)"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 16,
+      "y": 57,
+      "flags": 192,
+      "orientationAndLayer": 56,
+      "entity": 197,
+      "event": 337,
+      "interaction": 4,
+      "description": "Woman (house / village)"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 16,
+      "y": 60,
+      "flags": 64,
+      "orientationAndLayer": 232,
+      "entity": 199,
+      "event": 338,
+      "interaction": 12,
+      "description": "Raccoon Cap Boy"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 26,
+      "y": 55,
+      "flags": 64,
+      "orientationAndLayer": 168,
+      "entity": 200,
+      "event": 339,
+      "interaction": 12,
+      "description": "Young woman model, used in the Potos Elder's basement and by Northtown residents with different palettes"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 47,
+      "y": 17,
+      "flags": 0,
+      "orientationAndLayer": 56,
+      "entity": 196,
+      "event": 340,
+      "interaction": 12,
+      "description": "Man (exit guard / house villager)"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 41,
+      "y": 56,
+      "flags": 64,
+      "orientationAndLayer": 120,
+      "entity": 201,
+      "event": 341,
+      "interaction": 4,
+      "description": "Elderly man model, used for the Potos Elder and Northtown residents with different palettes"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 5,
+      "x": 51,
+      "y": 58,
+      "flags": 192,
+      "orientationAndLayer": 168,
+      "entity": 202,
+      "event": 334,
+      "interaction": 4,
+      "description": "Grandmother / elderly villager"
+    },
+    {
+      "variable": 18,
+      "minimum": 0,
+      "maximum": 5,
+      "x": 37,
+      "y": 76,
+      "flags": 64,
+      "orientationAndLayer": 88,
+      "entity": 166,
+      "event": 343,
+      "interaction": 12,
+      "description": "Phanna role"
+    },
+    {
+      "variable": 18,
+      "minimum": 9,
+      "maximum": 14,
+      "x": 43,
+      "y": 78,
+      "flags": 192,
+      "orientationAndLayer": 168,
+      "entity": 202,
+      "event": 342,
+      "interaction": 4,
+      "description": "Grandmother / elderly villager"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 58,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 59,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2169,
+    2167,
+    2167,
+    2168,
+    2168
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

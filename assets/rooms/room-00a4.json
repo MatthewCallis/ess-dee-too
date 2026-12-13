@@ -1,0 +1,369 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 164,
+  "name": "Pandora ruins pre-boss hall",
+  "sections": {
+    "objects": {
+      "address": 13153704,
+      "bytes": 88
+    },
+    "assembly": {
+      "address": 13134011,
+      "bytes": 107
+    },
+    "triggers": {
+      "address": 13126560,
+      "bytes": 6
+    }
+  },
+  "header": [
+    137,
+    33,
+    137,
+    4,
+    40,
+    8,
+    0,
+    32
+  ],
+  "entities": [
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 5,
+      "x": 19,
+      "y": 14,
+      "flags": 192,
+      "orientationAndLayer": 72,
+      "entity": 191,
+      "event": 365,
+      "interaction": 1,
+      "description": "Thanatos"
+    },
+    {
+      "variable": 26,
+      "minimum": 6,
+      "maximum": 6,
+      "x": 19,
+      "y": 9,
+      "flags": 192,
+      "orientationAndLayer": 72,
+      "entity": 191,
+      "event": 0,
+      "interaction": 1,
+      "description": "Thanatos"
+    },
+    {
+      "variable": 26,
+      "minimum": 3,
+      "maximum": 6,
+      "x": 20,
+      "y": 9,
+      "flags": 192,
+      "orientationAndLayer": 88,
+      "entity": 166,
+      "event": 0,
+      "interaction": 4,
+      "description": "Phanna role"
+    },
+    {
+      "variable": 26,
+      "minimum": 4,
+      "maximum": 6,
+      "x": 18,
+      "y": 9,
+      "flags": 192,
+      "orientationAndLayer": 104,
+      "entity": 172,
+      "event": 0,
+      "interaction": 4,
+      "description": "Dyluck"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 8,
+      "y": 17,
+      "flags": 192,
+      "orientationAndLayer": 248,
+      "entity": 169,
+      "event": 367,
+      "interaction": 4,
+      "description": "Silent helmeted ruins resident"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 8,
+      "y": 23,
+      "flags": 192,
+      "orientationAndLayer": 248,
+      "entity": 169,
+      "event": 367,
+      "interaction": 4,
+      "description": "Silent helmeted ruins resident"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 29,
+      "y": 17,
+      "flags": 192,
+      "orientationAndLayer": 184,
+      "entity": 169,
+      "event": 367,
+      "interaction": 4,
+      "description": "Silent helmeted ruins resident"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 29,
+      "y": 23,
+      "flags": 192,
+      "orientationAndLayer": 184,
+      "entity": 169,
+      "event": 367,
+      "interaction": 4,
+      "description": "Silent helmeted ruins resident"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 15,
+      "y": 26,
+      "flags": 192,
+      "orientationAndLayer": 56,
+      "entity": 169,
+      "event": 367,
+      "interaction": 4,
+      "description": "Silent helmeted ruins resident"
+    },
+    {
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 22,
+      "y": 26,
+      "flags": 192,
+      "orientationAndLayer": 56,
+      "entity": 169,
+      "event": 367,
+      "interaction": 4,
+      "description": "Silent helmeted ruins resident"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 30
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 60
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 0,
+      "y": 90
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 30,
+      "y": 90
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 60,
+      "y": 90
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 213,
+      "x": 90,
+      "y": 90
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 218,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 220,
+      "x": 13,
+      "y": 8
+    },
+    {
+      "layer": 2,
+      "variable": 26,
+      "minimum": 0,
+      "maximum": 4,
+      "layout": 219,
+      "x": 17,
+      "y": 10
+    },
+    {
+      "layer": 2,
+      "variable": 26,
+      "minimum": 6,
+      "maximum": 15,
+      "layout": 219,
+      "x": 17,
+      "y": 10
+    }
+  ],
+  "triggers": [
+    364,
+    363,
+    362
+  ],
+  "previewStory": {
+    "0": 1,
+    "26": 2
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

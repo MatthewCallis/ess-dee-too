@@ -1,0 +1,99 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 381,
+  "sections": {
+    "objects": {
+      "address": 13161832,
+      "bytes": 24
+    },
+    "assembly": {
+      "address": 13140378,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13143338,
+      "bytes": 8
+    }
+  },
+  "header": [
+    207,
+    58,
+    143,
+    0,
+    0,
+    2,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 14,
+      "x": 10,
+      "y": 11,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 38,
+      "event": 1,
+      "interaction": 12,
+      "description": "Emberman"
+    },
+    {
+      "variable": 52,
+      "minimum": 4,
+      "maximum": 14,
+      "x": 10,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 38,
+      "event": 1,
+      "interaction": 12,
+      "description": "Emberman"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 173,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 174,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2894,
+    2893,
+    2893,
+    2893
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "emporer-castle-2.act2",
+    "phaseOrdinal": "81019697",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "emporer-castle-2 route, room 017D"
+}

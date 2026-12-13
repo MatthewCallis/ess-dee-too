@@ -1,0 +1,141 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 19,
+  "name": "Water Palace cannon clearing",
+  "sections": {
+    "objects": {
+      "address": 13144584,
+      "bytes": 48
+    },
+    "assembly": {
+      "address": 13128859,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13124674,
+      "bytes": 14
+    }
+  },
+  "header": [
+    193,
+    153,
+    129,
+    4,
+    128,
+    4,
+    0,
+    18
+  ],
+  "entities": [
+    {
+      "variable": 17,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 29,
+      "y": 29,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 172,
+      "event": 288,
+      "interaction": 4,
+      "description": "Dyluck"
+    },
+    {
+      "variable": 17,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 26,
+      "y": 32,
+      "flags": 192,
+      "orientationAndLayer": 16,
+      "entity": 183,
+      "event": 289,
+      "interaction": 4,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 17,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 28,
+      "y": 32,
+      "flags": 192,
+      "orientationAndLayer": 16,
+      "entity": 183,
+      "event": 290,
+      "interaction": 4,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 17,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 30,
+      "y": 32,
+      "flags": 192,
+      "orientationAndLayer": 16,
+      "entity": 183,
+      "event": 289,
+      "interaction": 4,
+      "description": "Armored guard model"
+    },
+    {
+      "variable": 17,
+      "minimum": 0,
+      "maximum": 1,
+      "x": 32,
+      "y": 32,
+      "flags": 192,
+      "orientationAndLayer": 16,
+      "entity": 183,
+      "event": 290,
+      "interaction": 4,
+      "description": "Armored guard model"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 24,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 25,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1806,
+    2055,
+    2055,
+    1540,
+    1114,
+    2110,
+    2110
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "water-palace-3",
+    "evidence": "water-palace-3/findings.json",
+    "sourceKind": "native ROM records; preview uses first observed room-entry story state"
+  },
+  "notes": [
+    "Fixed ROM extents; shared map layouts and graphics retain separate ownership.",
+    "Initial background view omits later animation, actors, camera, BG3 and color math."
+  ]
+}

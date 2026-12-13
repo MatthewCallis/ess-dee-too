@@ -1,0 +1,184 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 224,
+  "sections": {
+    "objects": {
+      "address": 13155712,
+      "bytes": 40
+    },
+    "assembly": {
+      "address": 13135334,
+      "bytes": 42
+    },
+    "triggers": {
+      "address": 13126908,
+      "bytes": 18
+    }
+  },
+  "header": [
+    144,
+    40,
+    80,
+    4,
+    128,
+    10,
+    0,
+    36
+  ],
+  "entities": [
+    {
+      "variable": 36,
+      "minimum": 15,
+      "maximum": 15,
+      "x": 16,
+      "y": 33,
+      "flags": 192,
+      "orientationAndLayer": 136,
+      "entity": 158,
+      "event": 632,
+      "interaction": 4,
+      "description": "King Truffle"
+    },
+    {
+      "variable": 36,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 14,
+      "y": 50,
+      "flags": 192,
+      "orientationAndLayer": 88,
+      "entity": 175,
+      "event": 623,
+      "interaction": 4,
+      "description": "Matango inhabitant"
+    },
+    {
+      "variable": 36,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 18,
+      "y": 54,
+      "flags": 64,
+      "orientationAndLayer": 88,
+      "entity": 175,
+      "event": 628,
+      "interaction": 12,
+      "description": "Matango inhabitant"
+    },
+    {
+      "variable": 36,
+      "minimum": 0,
+      "maximum": 14,
+      "x": 13,
+      "y": 30,
+      "flags": 64,
+      "orientationAndLayer": 168,
+      "entity": 175,
+      "event": 629,
+      "interaction": 12,
+      "description": "Matango inhabitant"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 24,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 0,
+      "y": 28
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 24,
+      "y": 28
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 0,
+      "y": 56
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 360,
+      "x": 24,
+      "y": 56
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 358,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    620,
+    2445,
+    2644,
+    2517,
+    2508,
+    2521,
+    2521,
+    2521,
+    2521
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "matango-cave-entry.act2",
+    "phaseOrdinal": "120238684",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "matango-cave-entry: scene research route, room 00E0"
+}

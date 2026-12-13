@@ -1,0 +1,154 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 365,
+  "sections": {
+    "objects": {
+      "address": 13161232,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13140088,
+      "bytes": 37
+    },
+    "triggers": {
+      "address": 13143156,
+      "bytes": 4
+    }
+  },
+  "header": [
+    207,
+    85,
+    143,
+    0,
+    32,
+    2,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 38,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 7,
+      "y": 11,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 51,
+      "event": 1,
+      "interaction": 12,
+      "description": "Weepy Eye"
+    },
+    {
+      "variable": 38,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 5,
+      "y": 13,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 51,
+      "event": 1,
+      "interaction": 12,
+      "description": "Weepy Eye"
+    },
+    {
+      "variable": 38,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 9,
+      "y": 13,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 51,
+      "event": 1,
+      "interaction": 12,
+      "description": "Weepy Eye"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 179,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 475,
+      "x": 7,
+      "y": 13
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 479,
+      "x": 5,
+      "y": 3
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 477,
+      "x": 6,
+      "y": 16
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 180,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 476,
+      "x": 7,
+      "y": 13
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 480,
+      "x": 5,
+      "y": 3
+    }
+  ],
+  "triggers": [
+    2760,
+    2759
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "frost-gigas.act2",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "frost-gigas route, room 016D"
+}

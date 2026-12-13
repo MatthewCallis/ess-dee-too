@@ -1,0 +1,186 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 196,
+  "name": "Castle approach",
+  "sections": {
+    "objects": {
+      "address": 13154520,
+      "bytes": 80
+    },
+    "assembly": {
+      "address": 13134733,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13126640,
+      "bytes": 10
+    }
+  },
+  "header": [
+    78,
+    82,
+    142,
+    4,
+    128,
+    2,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 23,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 37,
+      "y": 26,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    },
+    {
+      "variable": 23,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 15,
+      "y": 23,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 3,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chobin Hood"
+    },
+    {
+      "variable": 23,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 23,
+      "y": 33,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 31,
+      "event": 1,
+      "interaction": 12,
+      "description": "Werewolf"
+    },
+    {
+      "variable": 23,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 24,
+      "y": 22,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 31,
+      "event": 1,
+      "interaction": 12,
+      "description": "Werewolf"
+    },
+    {
+      "variable": 23,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 40,
+      "y": 32,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 2,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mushboom"
+    },
+    {
+      "variable": 23,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 34,
+      "y": 20,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 2,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mushboom"
+    },
+    {
+      "variable": 23,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 36,
+      "y": 39,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 7,
+      "event": 1,
+      "interaction": 4,
+      "description": "Eye Spy"
+    },
+    {
+      "variable": 23,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 33,
+      "y": 29,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 7,
+      "event": 1,
+      "interaction": 4,
+      "description": "Eye Spy"
+    },
+    {
+      "variable": 23,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 13,
+      "y": 29,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 7,
+      "event": 1,
+      "interaction": 4,
+      "description": "Eye Spy"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 165,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 166,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1559,
+    2224,
+    2225,
+    2175,
+    2175
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

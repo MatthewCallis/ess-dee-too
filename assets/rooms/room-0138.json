@@ -1,0 +1,588 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 312,
+  "name": "Gnome dungeon - two-switch room",
+  "header": [
+    215,
+    89,
+    151,
+    4,
+    96,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 24,
+      "minimum": 0,
+      "maximum": 7,
+      "x": 12,
+      "y": 13,
+      "flags": 0,
+      "orientationAndLayer": 192,
+      "entity": 25,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chess Knight"
+    },
+    {
+      "variable": 24,
+      "minimum": 0,
+      "maximum": 7,
+      "x": 35,
+      "y": 13,
+      "flags": 0,
+      "orientationAndLayer": 128,
+      "entity": 25,
+      "event": 1,
+      "interaction": 12,
+      "description": "Chess Knight"
+    },
+    {
+      "variable": 24,
+      "minimum": 0,
+      "maximum": 7,
+      "x": 24,
+      "y": 14,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 11,
+      "event": 1,
+      "interaction": 12,
+      "description": "Goblin"
+    },
+    {
+      "variable": 24,
+      "minimum": 0,
+      "maximum": 7,
+      "x": 22,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 11,
+      "event": 1,
+      "interaction": 12,
+      "description": "Goblin"
+    },
+    {
+      "variable": 24,
+      "minimum": 0,
+      "maximum": 7,
+      "x": 25,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 11,
+      "event": 1,
+      "interaction": 12,
+      "description": "Goblin"
+    },
+    {
+      "variable": 24,
+      "minimum": 0,
+      "maximum": 7,
+      "x": 10,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 8,
+      "event": 1,
+      "interaction": 12,
+      "description": "Green Drop"
+    },
+    {
+      "variable": 24,
+      "minimum": 0,
+      "maximum": 7,
+      "x": 40,
+      "y": 38,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 8,
+      "event": 1,
+      "interaction": 12,
+      "description": "Green Drop"
+    },
+    {
+      "variable": 24,
+      "minimum": 0,
+      "maximum": 7,
+      "x": 7,
+      "y": 41,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 10,
+      "event": 1,
+      "interaction": 12,
+      "description": "Blat"
+    },
+    {
+      "variable": 24,
+      "minimum": 0,
+      "maximum": 7,
+      "x": 39,
+      "y": 29,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 10,
+      "event": 1,
+      "interaction": 12,
+      "description": "Blat"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 126,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 235,
+      "x": 12,
+      "y": 35
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 235,
+      "x": 16,
+      "y": 29
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 235,
+      "x": 30,
+      "y": 29
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 235,
+      "x": 34,
+      "y": 35
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 235,
+      "x": 34,
+      "y": 21
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 235,
+      "x": 40,
+      "y": 10
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 235,
+      "x": 36,
+      "y": 8
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 235,
+      "x": 32,
+      "y": 8
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 235,
+      "x": 14,
+      "y": 8
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 235,
+      "x": 10,
+      "y": 8
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 235,
+      "x": 6,
+      "y": 10
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 14,
+      "y": 32
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 18,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 20,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 26,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 28,
+      "y": 26
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 32,
+      "y": 32
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 34,
+      "y": 7
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 234,
+      "x": 12,
+      "y": 7
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 248,
+      "x": 8,
+      "y": 22
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 248,
+      "x": 23,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 248,
+      "x": 39,
+      "y": 22
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 17,
+      "y": 37
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 20,
+      "y": 39
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 17,
+      "y": 33
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 29,
+      "y": 33
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 29,
+      "y": 37
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 26,
+      "y": 39
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 133,
+      "x": 36,
+      "y": 22
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 133,
+      "x": 38,
+      "y": 9
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 133,
+      "x": 30,
+      "y": 9
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 133,
+      "x": 16,
+      "y": 9
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 133,
+      "x": 8,
+      "y": 9
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 134,
+      "x": 22,
+      "y": 38
+    },
+    {
+      "layer": 1,
+      "variable": 164,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 132,
+      "x": 22,
+      "y": 24
+    },
+    {
+      "layer": 1,
+      "variable": 165,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 132,
+      "x": 7,
+      "y": 22
+    },
+    {
+      "layer": 1,
+      "variable": 166,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 132,
+      "x": 38,
+      "y": 22
+    },
+    {
+      "layer": 1,
+      "variable": 28,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 416,
+      "x": 7,
+      "y": 40
+    },
+    {
+      "layer": 1,
+      "variable": 29,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 416,
+      "x": 38,
+      "y": 40
+    },
+    {
+      "layer": 1,
+      "variable": 28,
+      "minimum": 0,
+      "maximum": 1,
+      "layout": 238,
+      "x": 23,
+      "y": 10
+    },
+    {
+      "layer": 1,
+      "variable": 28,
+      "minimum": 0,
+      "maximum": 1,
+      "layout": 416,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "layer": 1,
+      "variable": 28,
+      "minimum": 0,
+      "maximum": 1,
+      "layout": 416,
+      "x": 2,
+      "y": 0
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 127,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1781,
+    2353,
+    2353,
+    1777,
+    1777,
+    1778,
+    1778,
+    1777,
+    1777,
+    1776,
+    1776,
+    1778,
+    1778,
+    1776,
+    1776,
+    2476,
+    2476,
+    556,
+    557
+  ],
+  "sections": {
+    "objects": {
+      "address": 13159304,
+      "bytes": 80
+    },
+    "assembly": {
+      "address": 13138820,
+      "bytes": 222
+    },
+    "triggers": {
+      "address": 13142620,
+      "bytes": 38
+    }
+  },
+  "provenance": {
+    "kind": "native-directory-bounded-static-records",
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "locationDescription": "Room identity checked against the recorded route."
+  },
+  "notes": [
+    "Fixed native record budgets; record-count changes require relocation.",
+    "Trigger source admission does not establish a captured map state or visible actor.",
+    "Preview story values default to zero for this static view; no captured story state is implied."
+  ],
+  "previewStory": {
+    "0": 0,
+    "28": 0,
+    "29": 0,
+    "164": 0,
+    "165": 0,
+    "166": 0
+  }
+}

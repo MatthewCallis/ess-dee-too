@@ -1,0 +1,84 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 110,
+  "sections": {
+    "objects": {
+      "address": 13151056,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13131752,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13125866,
+      "bytes": 4
+    }
+  },
+  "header": [
+    206,
+    38,
+    14,
+    0,
+    128,
+    9,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 62,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 24,
+      "flags": 64,
+      "orientationAndLayer": 64,
+      "entity": 171,
+      "event": 170,
+      "interaction": 4,
+      "description": "Pecard, lighthouse caretaker"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 641,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 641,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2597,
+    2597
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "light-house.act2",
+    "phaseOrdinal": "23672895",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Room identity checked against the recorded route."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Lighthouse caretaker room"
+}

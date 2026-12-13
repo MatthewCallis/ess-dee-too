@@ -1,0 +1,65 @@
+{
+  "kind": "snes-palette-bgr555",
+  "colors": [
+    {
+      "red": 2,
+      "green": 2,
+      "blue": 2,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 4,
+      "green": 4,
+      "blue": 4,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 8,
+      "green": 8,
+      "blue": 8,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 16,
+      "green": 16,
+      "blue": 16,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 31,
+      "green": 31,
+      "blue": 31,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 16,
+      "green": 16,
+      "blue": 16,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 8,
+      "green": 8,
+      "blue": 8,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 4,
+      "green": 4,
+      "blue": 4,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 2,
+      "green": 2,
+      "blue": 2,
+      "unusedHighBit": 0
+    },
+    {
+      "red": 1,
+      "green": 1,
+      "blue": 1,
+      "unusedHighBit": 0
+    }
+  ]
+}

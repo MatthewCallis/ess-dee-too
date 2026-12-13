@@ -1,0 +1,113 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 296,
+  "name": "Sprite show back room",
+  "sections": {
+    "objects": {
+      "address": 13158840,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13138478,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13127530,
+      "bytes": 10
+    }
+  },
+  "header": [
+    10,
+    69,
+    138,
+    4,
+    32,
+    0,
+    0,
+    28
+  ],
+  "entities": [
+    {
+      "variable": 21,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 19,
+      "y": 17,
+      "flags": 192,
+      "orientationAndLayer": 208,
+      "entity": 155,
+      "event": 457,
+      "interaction": 4,
+      "description": "Dwarf Elder"
+    },
+    {
+      "variable": 21,
+      "minimum": 4,
+      "maximum": 6,
+      "x": 13,
+      "y": 13,
+      "flags": 192,
+      "orientationAndLayer": 80,
+      "entity": 155,
+      "event": 457,
+      "interaction": 4,
+      "description": "Dwarf Elder"
+    },
+    {
+      "variable": 21,
+      "minimum": 4,
+      "maximum": 5,
+      "x": 11,
+      "y": 13,
+      "flags": 192,
+      "orientationAndLayer": 112,
+      "entity": 140,
+      "event": 458,
+      "interaction": 1,
+      "description": "Sprite NPC"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 116,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 117,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    456,
+    2135,
+    2135,
+    2132,
+    2132
+  ],
+  "previewStory": {
+    "0": 0
+  },
+  "provenance": {
+    "backfill": true,
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "evidence": []
+  },
+  "notes": [
+    "Fixed ROM extents: field edits only; record-count changes require relocation.",
+    "Preview uses initial native graphics and zero story values. Edit previewStory to inspect conditional placements.",
+    "Shared compressed layouts, pixel data and palettes remain separately owned ROM data."
+  ]
+}

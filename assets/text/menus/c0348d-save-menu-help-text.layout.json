@@ -1,0 +1,38 @@
+{
+  "format": "som-dialogue-script",
+  "version": 1,
+  "dictionaryHex": "858080949380898e8f959480818e8885859292858f8e8480bfbf8f9288818c8c8f808f978093c080858e85819488939480978081c8808192888980a38993818c8994808d9980819481838180ae888d858f8d8187808385848099968580828c85959380b187888c898f8f9385838b8f86859394c280848199878f",
+  "segments": [
+    {
+      "kind": "text",
+      "nativeHex": "ad9bb0a3a8a180a9b09fac809ba880a9a69e80a0a3a69f80b1a3a6a6809fac9bad9f80aea29f80a9a69e809e9bae9bbf7faaafada280c39baeae9b9da5c4809cafaeaea9a880aea980ad9bb09fbf8080aaafada280c3a39da9a8c4809cafaeaea9a880aea9809fb2a3aebf"
+    },
+    {
+      "kind": "raw",
+      "nativeHex": "00"
+    }
+  ],
+  "cpuAddress": "C0348D",
+  "byteLength": 108,
+  "originalDeclaration": "SaveMenuHelpText",
+  "originalStructure": "SaveMenuHelpTextBlock",
+  "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+  "textFields": [
+    {
+      "name": "text",
+      "offset": 0,
+      "size": 107,
+      "description": "Game-encoded text, spaces and controls; retain the original bytes."
+    }
+  ],
+  "sources": [
+    "get-spear:ROM data suitable for typing",
+    "usa-rom"
+  ],
+  "notes": [
+    "Help ID 1 resolves this complete terminated save warning/button instruction stream; text bytes are retained in the capture inventory."
+  ],
+  "anchors": {
+    "SaveMenuHelpTextTerminator": 107
+  }
+}

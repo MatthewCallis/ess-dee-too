@@ -1,0 +1,145 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 236,
+  "name": "Mana Tree overlook",
+  "sections": {
+    "objects": {
+      "address": 13156032,
+      "bytes": 48
+    },
+    "assembly": {
+      "address": 13135515,
+      "bytes": 22
+    },
+    "triggers": {
+      "address": 13127046,
+      "bytes": 0
+    }
+  },
+  "header": [
+    11,
+    103,
+    139,
+    0,
+    10,
+    18,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 70,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 8,
+      "y": 22,
+      "flags": 192,
+      "orientationAndLayer": 0,
+      "entity": 138,
+      "event": 0,
+      "interaction": 0
+    },
+    {
+      "variable": 70,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 7,
+      "y": 23,
+      "flags": 192,
+      "orientationAndLayer": 0,
+      "entity": 139,
+      "event": 0,
+      "interaction": 0
+    },
+    {
+      "variable": 70,
+      "minimum": 0,
+      "maximum": 6,
+      "x": 9,
+      "y": 23,
+      "flags": 192,
+      "orientationAndLayer": 0,
+      "entity": 140,
+      "event": 0,
+      "interaction": 0
+    },
+    {
+      "variable": 70,
+      "minimum": 8,
+      "maximum": 8,
+      "x": 9,
+      "y": 15,
+      "flags": 192,
+      "orientationAndLayer": 8,
+      "entity": 190,
+      "event": 0,
+      "interaction": 0
+    },
+    {
+      "variable": 70,
+      "minimum": 8,
+      "maximum": 8,
+      "x": 9,
+      "y": 11,
+      "flags": 192,
+      "orientationAndLayer": 200,
+      "entity": 190,
+      "event": 0,
+      "interaction": 0
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 768,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 768,
+      "x": 0,
+      "y": 1
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 233,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 769,
+      "x": 0,
+      "y": 2
+    }
+  ],
+  "triggers": [],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "session": "ab42cf41928d6c6ab59c1406cc8ef45b",
+    "ordinal": "171999121",
+    "scope": "Native room header-loader operand."
+  },
+  "notes": [
+    "Initial BG1/BG2 with native display settings and color math. Omits live actors, BG3, camera and fades."
+  ]
+}

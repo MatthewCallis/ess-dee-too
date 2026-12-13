@@ -1,0 +1,15 @@
+.DS_Store
+
+# Dependency Directories
+node_modules
+
+# dotenv Environment Eariables
+.env
+
+# Local Only Files
+Local Only/
+
+# Uttori ASM Output
+/build/
+.uttori-asm/
+.uttori-local/

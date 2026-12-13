@@ -1,0 +1,352 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 25,
+  "name": "Gaia Navel exterior",
+  "sections": {
+    "objects": {
+      "address": 13145216,
+      "bytes": 176
+    },
+    "assembly": {
+      "address": 13129056,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13124794,
+      "bytes": 20
+    }
+  },
+  "header": [
+    194,
+    154,
+    130,
+    4,
+    128,
+    1,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 19,
+      "y": 54,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 47,
+      "y": 39,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 25,
+      "y": 33,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 2,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mushboom"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 72,
+      "y": 62,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 2,
+      "event": 1,
+      "interaction": 12,
+      "description": "Mushboom"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 30,
+      "y": 72,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 55,
+      "y": 30,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 59,
+      "y": 50,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 73,
+      "y": 47,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 41,
+      "y": 25,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 26,
+      "y": 48,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 66,
+      "y": 36,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 69,
+      "y": 42,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 21,
+      "y": 42,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 4,
+      "event": 1,
+      "interaction": 12,
+      "description": "Lullabud"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 42,
+      "y": 52,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 49,
+      "y": 59,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 58,
+      "y": 64,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 49,
+      "y": 50,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 27,
+      "y": 58,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 49,
+      "y": 76,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 69,
+      "y": 69,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 37,
+      "y": 41,
+      "flags": 0,
+      "orientationAndLayer": 0,
+      "entity": 1,
+      "event": 1,
+      "interaction": 12,
+      "description": "Buzz Bee"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 75,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 76,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1797,
+    2070,
+    2070,
+    1545,
+    2102,
+    2102,
+    2071,
+    2071,
+    2080,
+    2080
+  ],
+  "previewStory": {
+    "0": 0
+  },
+  "provenance": {
+    "backfill": true,
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "evidence": []
+  },
+  "notes": [
+    "Fixed ROM extents: field edits only; record-count changes require relocation.",
+    "Preview uses initial native graphics and zero story values. Edit previewStory to inspect conditional placements.",
+    "Shared compressed layouts, pixel data and palettes remain separately owned ROM data."
+  ]
+}

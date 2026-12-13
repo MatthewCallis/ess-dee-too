@@ -1,0 +1,122 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 353,
+  "sections": {
+    "objects": {
+      "address": 13160840,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13139814,
+      "bytes": 32
+    },
+    "triggers": {
+      "address": 13143080,
+      "bytes": 8
+    }
+  },
+  "header": [
+    207,
+    85,
+    143,
+    0,
+    32,
+    2,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 38,
+      "minimum": 0,
+      "maximum": 3,
+      "x": 10,
+      "y": 13,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 56,
+      "event": 1,
+      "interaction": 12,
+      "description": "Blue Drop"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 171,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 479,
+      "x": 8,
+      "y": 4
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 175,
+      "x": 8,
+      "y": 17
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 172,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 480,
+      "x": 8,
+      "y": 4
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 176,
+      "x": 8,
+      "y": 17
+    }
+  ],
+  "triggers": [
+    2741,
+    2740,
+    2740,
+    2740
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "ice-palace-room-1.act2",
+    "phaseOrdinal": "29973683",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "ice palace room 1 route, room 0161"
+}

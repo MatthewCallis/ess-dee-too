@@ -1,0 +1,2 @@
+
+${clearDialogue}Okay! Let's forge it!{raw:1}

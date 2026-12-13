@@ -1,0 +1,116 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 176,
+  "name": "Mana Fortress exterior",
+  "sections": {
+    "objects": {
+      "address": 13154088,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13134374,
+      "bytes": 42
+    },
+    "triggers": {
+      "address": 13126606,
+      "bytes": 0
+    }
+  },
+  "header": [
+    20,
+    117,
+    148,
+    0,
+    16,
+    15,
+    0,
+    255
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 843,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 881,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 880,
+      "x": 72,
+      "y": 40
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 880,
+      "x": 37,
+      "y": 48
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 880,
+      "x": 55,
+      "y": 16
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 880,
+      "x": 8,
+      "y": 9
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 880,
+      "x": 0,
+      "y": 44
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 880,
+      "x": 68,
+      "y": 4
+    }
+  ],
+  "triggers": [],
+  "previewStory": {
+    "0": 0
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

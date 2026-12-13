@@ -1,0 +1,306 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 414,
+  "sections": {
+    "objects": {
+      "address": 13163320,
+      "bytes": 104
+    },
+    "assembly": {
+      "address": 13141475,
+      "bytes": 52
+    },
+    "triggers": {
+      "address": 13143692,
+      "bytes": 40
+    }
+  },
+  "header": [
+    215,
+    225,
+    151,
+    0,
+    96,
+    13,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 20,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 70,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 25,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 70,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 38,
+      "y": 27,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 74,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 8,
+      "y": 27,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 74,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 8,
+      "y": 22,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 67,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 37,
+      "y": 22,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 67,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 23,
+      "y": 27,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 57,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 17,
+      "y": 23,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 81,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 28,
+      "y": 23,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 81,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 32,
+      "y": 49,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 81,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 12,
+      "y": 49,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 81,
+      "event": 1,
+      "interaction": 12
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 23,
+      "y": 47,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 76,
+      "event": 1,
+      "interaction": 12
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 671,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 19,
+      "y": 11
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 238,
+      "x": 25,
+      "y": 11
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 135,
+      "x": 12,
+      "y": 19
+    },
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 135,
+      "x": 32,
+      "y": 19
+    },
+    {
+      "layer": 1,
+      "variable": 232,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 660,
+      "x": 12,
+      "y": 23
+    },
+    {
+      "layer": 1,
+      "variable": 233,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 660,
+      "x": 32,
+      "y": 23
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 672,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    },
+    {
+      "layer": 2,
+      "variable": 232,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 661,
+      "x": 12,
+      "y": 23
+    },
+    {
+      "layer": 2,
+      "variable": 233,
+      "minimum": 1,
+      "maximum": 15,
+      "layout": 661,
+      "x": 32,
+      "y": 23
+    }
+  ],
+  "triggers": [
+    3025,
+    3025,
+    3026,
+    3027,
+    3028,
+    3029,
+    1752,
+    1752,
+    1752,
+    1752,
+    1921,
+    1921,
+    1921,
+    1921,
+    3034,
+    3034,
+    1920,
+    1920,
+    1920,
+    1920
+  ],
+  "previewStory": {
+    "0": 1,
+    "232": 1,
+    "233": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "grand-palace-2",
+    "ordinal": "12262281",
+    "sourceKind": "Static ROM decode selected by observed room word and physical story writes"
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Grand Palace room 019E"
+}

@@ -1,0 +1,3113 @@
+{
+  "version": 1,
+  "description": "Actor effect palettes selected by ID. Each selector copies five consecutive BGR555 words.",
+  "palettes": {
+    "D1F600": {
+      "romAddress": "D1F600",
+      "name": "Actor effect selector $00 - Weapons WATT'S AXE, SPEAR, SHORT BOW, BOOMERANG",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "63BF",
+        "46EB",
+        "1955",
+        "14A5",
+        "5FFA"
+      ]
+    },
+    "D1F60A": {
+      "romAddress": "D1F60A",
+      "name": "Actor effect selector $01",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "63BF",
+        "46EB",
+        "1955",
+        "14A5",
+        "2D3C"
+      ]
+    },
+    "D1F614": {
+      "romAddress": "D1F614",
+      "name": "Actor effect selector $02",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FBB",
+        "3EAB",
+        "29A5",
+        "14A5",
+        "439F"
+      ]
+    },
+    "D1F61E": {
+      "romAddress": "D1F61E",
+      "name": "Actor effect selector $03",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FBB",
+        "3EAB",
+        "29A5",
+        "14A5",
+        "2AC5"
+      ]
+    },
+    "D1F628": {
+      "romAddress": "D1F628",
+      "name": "Actor effect selector $04 - Weapons DRAGON CLAWS, MANA SWORD, GIGAS LANCE, BACKHAND WHIP, LODE BOOMERANG and 1 more",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "53FE",
+        "5386",
+        "31E4",
+        "14A5",
+        "7FB9"
+      ]
+    },
+    "D1F632": {
+      "romAddress": "D1F632",
+      "name": "Actor effect selector $05",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "53FE",
+        "5386",
+        "31E4",
+        "14A5",
+        "001F"
+      ]
+    },
+    "D1F63C": {
+      "romAddress": "D1F63C",
+      "name": "Actor effect selector $06 - Weapons AURA GLOVE, GIGAS FLAIL, GARUDA BUSTER, RISING SUN",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "6BF7",
+        "5740",
+        "6960",
+        "1CE3",
+        "4BFD"
+      ]
+    },
+    "D1F646": {
+      "romAddress": "D1F646",
+      "name": "Actor effect selector $07",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "6BF7",
+        "5740",
+        "6960",
+        "1CE3",
+        "0117"
+      ]
+    },
+    "D1F650": {
+      "romAddress": "D1F650",
+      "name": "Actor effect selector $08 - Weapons MASAMUNE, GIGAS AXE, DAEDALUS LANCE, NIMBUS CHAIN, DOOM BOW and 2 more",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "579F",
+        "7FE5",
+        "7C1F",
+        "2084",
+        "6BF4"
+      ]
+    },
+    "D1F65A": {
+      "romAddress": "D1F65A",
+      "name": "Actor effect selector $09",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "579F",
+        "7FE5",
+        "7C1F",
+        "2084",
+        "4000"
+      ]
+    },
+    "D1F664": {
+      "romAddress": "D1F664",
+      "name": "Actor effect selector $0A - Weapons WING BOW, COBRA SHUTTLE, Enemy weapon. Shadow X3",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "6BFD",
+        "7DBB",
+        "5927",
+        "14A5",
+        "0430"
+      ]
+    },
+    "D1F66E": {
+      "romAddress": "D1F66E",
+      "name": "Actor effect selector $0B",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "6BFD",
+        "7DBB",
+        "5927",
+        "14A5",
+        "2BF7"
+      ]
+    },
+    "D1F678": {
+      "romAddress": "D1F678",
+      "name": "Actor effect selector $0C - Weapons HEAVY GLOVE, BROAD SWORD, GREAT AXE, HEAVY SPEAR, FLAIL OF HOPE and 4 more",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FBB",
+        "5253",
+        "3CE7",
+        "14A6",
+        "76FF"
+      ]
+    },
+    "D1F682": {
+      "romAddress": "D1F682",
+      "name": "Actor effect selector $0D",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FBB",
+        "5253",
+        "3CE7",
+        "14A6",
+        "540F"
+      ]
+    },
+    "D1F68C": {
+      "romAddress": "D1F68C",
+      "name": "Actor effect selector $0E - Weapons CHAKRA HAND, SPRITE'S SPEAR, RED CLEAVER, DRAGON DART",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "5FF4",
+        "51FF",
+        "1074",
+        "14A6",
+        "7FEF"
+      ]
+    },
+    "D1F696": {
+      "romAddress": "D1F696",
+      "name": "Actor effect selector $0F",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "5FF4",
+        "51FF",
+        "1074",
+        "14A6",
+        "2600"
+      ]
+    },
+    "D1F6A0": {
+      "romAddress": "D1F6A0",
+      "name": "Actor effect selector $10 - Weapons GIGAS SWORD, BLACK WHIP, FRIZBAR",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7DFB",
+        "41CD",
+        "2907",
+        "14A5",
+        "6C19"
+      ]
+    },
+    "D1F6AA": {
+      "romAddress": "D1F6AA",
+      "name": "Actor effect selector $11",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7DFB",
+        "41CD",
+        "2907",
+        "14A5",
+        "033F"
+      ]
+    },
+    "D1F6B4": {
+      "romAddress": "D1F6B4",
+      "name": "Actor effect selector $12 - Weapons GRIFFIN CLAWS, WERE-BUSTER, PARTISAN",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "3EBF",
+        "6535",
+        "300C",
+        "14A5",
+        "5FF1"
+      ]
+    },
+    "D1F6BE": {
+      "romAddress": "D1F6BE",
+      "name": "Actor effect selector $13",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "3EBF",
+        "6535",
+        "300C",
+        "14A5",
+        "7D80"
+      ]
+    },
+    "D1F6C8": {
+      "romAddress": "D1F6C8",
+      "name": "Actor effect selector $14 - Weapons DOOM AXE",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "4B9F",
+        "6E1B",
+        "4C71",
+        "14A5",
+        "03F5"
+      ]
+    },
+    "D1F6D2": {
+      "romAddress": "D1F6D2",
+      "name": "Actor effect selector $15",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "4B9F",
+        "6E1B",
+        "4C71",
+        "14A5",
+        "7C18"
+      ]
+    },
+    "D1F6DC": {
+      "romAddress": "D1F6DC",
+      "name": "Actor effect selector $16 - Weapons HYPER-FIST, EXCALIBUR, STOUT AXE, MORNING STAR, HAMMER FLAIL and 2 more",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7ABB",
+        "48F0",
+        "18E6",
+        "2BF6"
+      ]
+    },
+    "D1F6E6": {
+      "romAddress": "D1F6E6",
+      "name": "Actor effect selector $17",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7ABB",
+        "48F0",
+        "18E6",
+        "019F"
+      ]
+    },
+    "D1F6F0": {
+      "romAddress": "D1F6F0",
+      "name": "Actor effect selector $18",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FB5",
+        "121F",
+        "1074",
+        "14A5",
+        "337F"
+      ]
+    },
+    "D1F6FA": {
+      "romAddress": "D1F6FA",
+      "name": "Actor effect selector $19",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FB5",
+        "121F",
+        "1074",
+        "14A5",
+        "3720"
+      ]
+    },
+    "D1F704": {
+      "romAddress": "D1F704",
+      "name": "Actor effect selector $1A - Weapons POWER GLOVE, DRAGON BUSTER, BATTLE AXE, HALBERD, IMP'S FORK",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7F5C",
+        "1A9D",
+        "04D0",
+        "04C8",
+        "7F5F"
+      ]
+    },
+    "D1F70E": {
+      "romAddress": "D1F70E",
+      "name": "Actor effect selector $1B",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7F5C",
+        "1A9D",
+        "04D0",
+        "04C8",
+        "1B06"
+      ]
+    },
+    "D1F718": {
+      "romAddress": "D1F718",
+      "name": "Actor effect selector $1C - Weapons LODE AXE, DRAGON LANCE, WHIP, CHOBIN'S BOW, POLE DART",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7F78",
+        "3618",
+        "2551",
+        "14A5",
+        "03FF"
+      ]
+    },
+    "D1F722": {
+      "romAddress": "D1F722",
+      "name": "Actor effect selector $1D",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7F78",
+        "3618",
+        "2551",
+        "14A5",
+        "6800"
+      ]
+    },
+    "D1F72C": {
+      "romAddress": "D1F72C",
+      "name": "Actor effect selector $1E - Weapons CLAYMORE, GOLDEN AXE, GREAT BOW, ELF'S HARPOON, Enemy weapon. Shadow X1",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "275D",
+        "0E57",
+        "150C",
+        "7FF6"
+      ]
+    },
+    "D1F736": {
+      "romAddress": "D1F736",
+      "name": "Actor effect selector $1F",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "275D",
+        "0E57",
+        "150C",
+        "5C1F"
+      ]
+    },
+    "D1F740": {
+      "romAddress": "D1F740",
+      "name": "Actor effect selector $20",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "6B5A",
+        "56B5",
+        "39CE",
+        "7FFF"
+      ]
+    },
+    "D1F74A": {
+      "romAddress": "D1F74A",
+      "name": "Actor effect selector $21",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "6B5A",
+        "56B5",
+        "39CE",
+        "39CE"
+      ]
+    },
+    "D1F754": {
+      "romAddress": "D1F754",
+      "name": "Actor effect selector $22",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F76",
+        "7EEE",
+        "7DE4",
+        "7FFF"
+      ]
+    },
+    "D1F75E": {
+      "romAddress": "D1F75E",
+      "name": "Actor effect selector $23",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F76",
+        "7EEE",
+        "7DE4",
+        "7DE4"
+      ]
+    },
+    "D1F768": {
+      "romAddress": "D1F768",
+      "name": "Actor effect selector $24",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "337F",
+        "023F",
+        "049C",
+        "7FFF"
+      ]
+    },
+    "D1F772": {
+      "romAddress": "D1F772",
+      "name": "Actor effect selector $25",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "337F",
+        "023F",
+        "049C",
+        "049C"
+      ]
+    },
+    "D1F77C": {
+      "romAddress": "D1F77C",
+      "name": "Actor effect selector $26",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F3D",
+        "7E7A",
+        "6914",
+        "7FFF"
+      ]
+    },
+    "D1F786": {
+      "romAddress": "D1F786",
+      "name": "Actor effect selector $27",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F3D",
+        "7E7A",
+        "6914",
+        "6914"
+      ]
+    },
+    "D1F790": {
+      "romAddress": "D1F790",
+      "name": "Actor effect selector $28",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFE",
+        "6FF6",
+        "5BA0",
+        "46C0",
+        "7FFF"
+      ]
+    },
+    "D1F79A": {
+      "romAddress": "D1F79A",
+      "name": "Actor effect selector $29",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFE",
+        "6FF6",
+        "5BA0",
+        "46C0",
+        "46C0"
+      ]
+    },
+    "D1F7A4": {
+      "romAddress": "D1F7A4",
+      "name": "Actor effect selector $2A",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "43FF",
+        "02DE",
+        "01B8",
+        "7FFF"
+      ]
+    },
+    "D1F7AE": {
+      "romAddress": "D1F7AE",
+      "name": "Actor effect selector $2B",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "43FF",
+        "02DE",
+        "01B8",
+        "01B8"
+      ]
+    },
+    "D1F7B8": {
+      "romAddress": "D1F7B8",
+      "name": "Actor effect selector $2C",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFE",
+        "4FF9",
+        "13AC",
+        "0E48",
+        "7FFF"
+      ]
+    },
+    "D1F7C2": {
+      "romAddress": "D1F7C2",
+      "name": "Actor effect selector $2D",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFE",
+        "4FF9",
+        "13AC",
+        "0E48",
+        "0E48"
+      ]
+    },
+    "D1F7CC": {
+      "romAddress": "D1F7CC",
+      "name": "Actor effect selector $2E",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFE",
+        "771F",
+        "59DE",
+        "38D9",
+        "7FFF"
+      ]
+    },
+    "D1F7D6": {
+      "romAddress": "D1F7D6",
+      "name": "Actor effect selector $2F",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFE",
+        "771F",
+        "59DE",
+        "38D9",
+        "3079"
+      ]
+    },
+    "D1F7E0": {
+      "romAddress": "D1F7E0",
+      "name": "Actor effect selector $30",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "529F",
+        "319F",
+        "5195",
+        "5214"
+      ]
+    },
+    "D1F7EA": {
+      "romAddress": "D1F7EA",
+      "name": "Actor effect selector $31 - Weapons Enemy weapon. Eye Spy., Enemy weapon. Wizard Eye., Enemy weapon. Weepy Eye., Enemy weapon. Whimper",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "67F3",
+        "67E9",
+        "5740",
+        "46C0",
+        "3A20"
+      ]
+    },
+    "D1F7F4": {
+      "romAddress": "D1F7F4",
+      "name": "Actor effect selector $32",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "77F9",
+        "67F3",
+        "67E9",
+        "5740",
+        "46C0"
+      ]
+    },
+    "D1F7FE": {
+      "romAddress": "D1F7FE",
+      "name": "Actor effect selector $33",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "77FD",
+        "77F9",
+        "67F3",
+        "67E9",
+        "5740"
+      ]
+    },
+    "D1F808": {
+      "romAddress": "D1F808",
+      "name": "Actor effect selector $34 - Weapons Enemy weapon. Basilisk",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "66F7",
+        "4A52",
+        "2E2B",
+        "3F18",
+        "19AD"
+      ]
+    },
+    "D1F812": {
+      "romAddress": "D1F812",
+      "name": "Actor effect selector $35 - Weapons Enemy weapon. Zombie., Enemy weapon. Ghoul",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "6398",
+        "53A0",
+        "2EE6",
+        "71F7",
+        "48ED"
+      ]
+    },
+    "D1F81C": {
+      "romAddress": "D1F81C",
+      "name": "Actor effect selector $36 - Weapons Enemy weapon. Steamed Crab., Enemy weapon. Metal Crab",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7EBB",
+        "7FFF",
+        "77F1",
+        "63AA",
+        "4B03"
+      ]
+    },
+    "D1F826": {
+      "romAddress": "D1F826",
+      "name": "Actor effect selector $37 - Weapons Enemy weapon. Iffish., Enemy weapon. Dinofish",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7D88",
+        "7E4A",
+        "7EB0",
+        "7F54",
+        "7FFF"
+      ]
+    },
+    "D1F830": {
+      "romAddress": "D1F830",
+      "name": "Actor effect selector $38 - Weapons Enemy weapon. Mad Mallard., Enemy weapon. Captain Duck",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "4FFF",
+        "233E",
+        "0000",
+        "110A"
+      ]
+    },
+    "D1F83A": {
+      "romAddress": "D1F83A",
+      "name": "Actor effect selector $39 - Weapons Enemy weapon. Buzz Bee., Enemy weapon. Bomb Bee",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FBD",
+        "7FEF",
+        "7E08",
+        "19A6",
+        "0D03"
+      ]
+    },
+    "D1F844": {
+      "romAddress": "D1F844",
+      "name": "Actor effect selector $3A - Weapons Enemy weapon. Dinofish",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "72F7",
+        "5210",
+        "10B6",
+        "28E7"
+      ]
+    },
+    "D1F84E": {
+      "romAddress": "D1F84E",
+      "name": "Actor effect selector $3B",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "00B8",
+        "015D",
+        "163F",
+        "279F",
+        "7FFF"
+      ]
+    },
+    "D1F858": {
+      "romAddress": "D1F858",
+      "name": "Actor effect selector $3C - Weapons Enemy weapon. Water Thug., Enemy weapon. Ice Thug",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "4FFF",
+        "233E",
+        "0616",
+        "2864"
+      ]
+    },
+    "D1F862": {
+      "romAddress": "D1F862",
+      "name": "Actor effect selector $3D - Weapons Enemy weapon. Imp",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "633F",
+        "427F",
+        "001C",
+        "0067"
+      ]
+    },
+    "D1F86C": {
+      "romAddress": "D1F86C",
+      "name": "Actor effect selector $3E - Weapons Enemy weapon. Gremlin",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFD",
+        "7F95",
+        "7E6B",
+        "7D60",
+        "2480"
+      ]
+    },
+    "D1F876": {
+      "romAddress": "D1F876",
+      "name": "Actor effect selector $3F - Weapons Enemy weapon. Fierce Head., Enemy weapon. Fiend Head",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "58DB",
+        "757F",
+        "769F",
+        "771F",
+        "7FBF"
+      ]
+    },
+    "D1F880": {
+      "romAddress": "D1F880",
+      "name": "Actor effect selector $40 - Weapons Enemy weapon. Kid Goblin., Enemy weapon. Goblin., Enemy weapon. Ma Goblin",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "77FD",
+        "3325",
+        "31C0",
+        "14E5",
+        "7F7D"
+      ]
+    },
+    "D1F88A": {
+      "romAddress": "D1F88A",
+      "name": "Actor effect selector $41",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "77FD",
+        "3325",
+        "31C0",
+        "14E5",
+        "7E76"
+      ]
+    },
+    "D1F894": {
+      "romAddress": "D1F894",
+      "name": "Actor effect selector $42 - Weapons Enemy weapon. Armored Man., Enemy weapon. Dark Knight., Enemy weapon. Terminator",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "735A",
+        "5A73",
+        "3D6B",
+        "20C8",
+        "73FF"
+      ]
+    },
+    "D1F89E": {
+      "romAddress": "D1F89E",
+      "name": "Actor effect selector $43",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "735A",
+        "5A73",
+        "3D6B",
+        "20C8",
+        "3B9C"
+      ]
+    },
+    "D1F8A8": {
+      "romAddress": "D1F8A8",
+      "name": "Actor effect selector $44 - Weapons Enemy weapon. Dark Ninja., Enemy weapon. Dark Stalker., Enemy weapon. Master Ninja",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "77FD",
+        "4F33",
+        "498C",
+        "1124",
+        "7FBF"
+      ]
+    },
+    "D1F8B2": {
+      "romAddress": "D1F8B2",
+      "name": "Actor effect selector $45",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "77FD",
+        "4F33",
+        "498C",
+        "1124",
+        "7EFF"
+      ]
+    },
+    "D1F8BC": {
+      "romAddress": "D1F8BC",
+      "name": "Actor effect selector $46 - Weapons Enemy weapon. Dark Ninja., Enemy weapon. Dark Stalker., Enemy weapon. Master Ninja",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "6F7B",
+        "5E52",
+        "4948",
+        "1464",
+        "7F7B"
+      ]
+    },
+    "D1F8C6": {
+      "romAddress": "D1F8C6",
+      "name": "Actor effect selector $47",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "0000",
+        "0000",
+        "0000"
+      ]
+    },
+    "D1F8D0": {
+      "romAddress": "D1F8D0",
+      "name": "Actor effect selector $48 - Weapons Enemy weapon. Shellblast., Enemy weapon. Turtlance",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "73F6",
+        "5B60",
+        "3A00",
+        "14A5",
+        "73FC"
+      ]
+    },
+    "D1F8DA": {
+      "romAddress": "D1F8DA",
+      "name": "Actor effect selector $49",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "73F6",
+        "5B60",
+        "3A00",
+        "14A5",
+        "5FF7"
+      ]
+    },
+    "D1F8E4": {
+      "romAddress": "D1F8E4",
+      "name": "Actor effect selector $4A - Weapons Enemy weapon. Werewolf., Enemy weapon. Wolf Lord",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "73F9",
+        "4F89",
+        "32A3",
+        "2127",
+        "73F5"
+      ]
+    },
+    "D1F8EE": {
+      "romAddress": "D1F8EE",
+      "name": "Actor effect selector $4B",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "73F9",
+        "4F89",
+        "32A3",
+        "2127",
+        "6370"
+      ]
+    },
+    "D1F8F8": {
+      "romAddress": "D1F8F8",
+      "name": "Actor effect selector $4C - Weapons Enemy weapon. Kid Goblin., Enemy weapon. Goblin., Enemy weapon. Ma Goblin",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "67DF",
+        "16DF",
+        "00B8",
+        "1464",
+        "7FF9"
+      ]
+    },
+    "D1F902": {
+      "romAddress": "D1F902",
+      "name": "Actor effect selector $4D",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "3AAB",
+        "3AAB",
+        "3AAB",
+        "3AAB",
+        "3AAB"
+      ]
+    },
+    "D1F90C": {
+      "romAddress": "D1F90C",
+      "name": "Actor effect selector $4E",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "0000",
+        "3080",
+        "5940"
+      ]
+    },
+    "D1F916": {
+      "romAddress": "D1F916",
+      "name": "Actor effect selector $4F",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "0000",
+        "0000",
+        "3080"
+      ]
+    },
+    "D1F920": {
+      "romAddress": "D1F920",
+      "name": "Actor effect selector $50",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0164",
+        "0FF3",
+        "0FF3",
+        "0FF3",
+        "0FF3"
+      ]
+    },
+    "D1F92A": {
+      "romAddress": "D1F92A",
+      "name": "Actor effect selector $51",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0164",
+        "13FA",
+        "13FA",
+        "13FA",
+        "13FA"
+      ]
+    },
+    "D1F934": {
+      "romAddress": "D1F934",
+      "name": "Actor effect selector $52",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "13FA",
+        "6BFC",
+        "6BFC",
+        "6BFC",
+        "6BFC"
+      ]
+    },
+    "D1F93E": {
+      "romAddress": "D1F93E",
+      "name": "Actor effect selector $53",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0164",
+        "02CA",
+        "036D",
+        "0FF3",
+        "13FA"
+      ]
+    },
+    "D1F948": {
+      "romAddress": "D1F948",
+      "name": "Actor effect selector $54",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0164",
+        "02CA",
+        "036D",
+        "0FF3"
+      ]
+    },
+    "D1F952": {
+      "romAddress": "D1F952",
+      "name": "Actor effect selector $55",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "0164",
+        "02CA",
+        "036D"
+      ]
+    },
+    "D1F95C": {
+      "romAddress": "D1F95C",
+      "name": "Actor effect selector $56",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "0000",
+        "0164",
+        "02CA"
+      ]
+    },
+    "D1F966": {
+      "romAddress": "D1F966",
+      "name": "Actor effect selector $57",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "0000",
+        "0000",
+        "0164"
+      ]
+    },
+    "D1F970": {
+      "romAddress": "D1F970",
+      "name": "Actor effect selector $58",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1F97A": {
+      "romAddress": "D1F97A",
+      "name": "Actor effect selector $59",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1F984": {
+      "romAddress": "D1F984",
+      "name": "Actor effect selector $5A",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1F98E": {
+      "romAddress": "D1F98E",
+      "name": "Actor effect selector $5B",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1F998": {
+      "romAddress": "D1F998",
+      "name": "Actor effect selector $5C",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1F9A2": {
+      "romAddress": "D1F9A2",
+      "name": "Actor effect selector $5D",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1F9AC": {
+      "romAddress": "D1F9AC",
+      "name": "Actor effect selector $5E",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1F9B6": {
+      "romAddress": "D1F9B6",
+      "name": "Actor effect selector $5F",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1F9C0": {
+      "romAddress": "D1F9C0",
+      "name": "Actor effect selector $60",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1F9CA": {
+      "romAddress": "D1F9CA",
+      "name": "Actor effect selector $61",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1F9D4": {
+      "romAddress": "D1F9D4",
+      "name": "Actor effect selector $62",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1F9DE": {
+      "romAddress": "D1F9DE",
+      "name": "Actor effect selector $63",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1F9E8": {
+      "romAddress": "D1F9E8",
+      "name": "Actor effect selector $64",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1F9F2": {
+      "romAddress": "D1F9F2",
+      "name": "Actor effect selector $65",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1F9FC": {
+      "romAddress": "D1F9FC",
+      "name": "Actor effect selector $66",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1FA06": {
+      "romAddress": "D1FA06",
+      "name": "Actor effect selector $67",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1FA10": {
+      "romAddress": "D1FA10",
+      "name": "Actor effect selector $68",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1FA1A": {
+      "romAddress": "D1FA1A",
+      "name": "Actor effect selector $69",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1FA24": {
+      "romAddress": "D1FA24",
+      "name": "Actor effect selector $6A",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1FA2E": {
+      "romAddress": "D1FA2E",
+      "name": "Actor effect selector $6B",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1FA38": {
+      "romAddress": "D1FA38",
+      "name": "Actor effect selector $6C",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1FA42": {
+      "romAddress": "D1FA42",
+      "name": "Actor effect selector $6D",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1FA4C": {
+      "romAddress": "D1FA4C",
+      "name": "Actor effect selector $6E",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1FA56": {
+      "romAddress": "D1FA56",
+      "name": "Actor effect selector $6F",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1FA60": {
+      "romAddress": "D1FA60",
+      "name": "Actor effect selector $70",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1FA6A": {
+      "romAddress": "D1FA6A",
+      "name": "Actor effect selector $71",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1FA74": {
+      "romAddress": "D1FA74",
+      "name": "Actor effect selector $72",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1FA7E": {
+      "romAddress": "D1FA7E",
+      "name": "Actor effect selector $73",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1FA88": {
+      "romAddress": "D1FA88",
+      "name": "Actor effect selector $74",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1FA92": {
+      "romAddress": "D1FA92",
+      "name": "Actor effect selector $75",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1FA9C": {
+      "romAddress": "D1FA9C",
+      "name": "Actor effect selector $76",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "7D45"
+      ]
+    },
+    "D1FAA6": {
+      "romAddress": "D1FAA6",
+      "name": "Actor effect selector $77",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7FFF",
+        "7F51",
+        "7210",
+        "650F",
+        "13FF"
+      ]
+    },
+    "D1FAB0": {
+      "romAddress": "D1FAB0",
+      "name": "Actor effect selector $78",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "0000",
+        "0000",
+        "0000"
+      ]
+    },
+    "D1FABA": {
+      "romAddress": "D1FABA",
+      "name": "Actor effect selector $79",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "0000",
+        "0000",
+        "0000"
+      ]
+    },
+    "D1FAC4": {
+      "romAddress": "D1FAC4",
+      "name": "Actor effect selector $7A",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "0000",
+        "0000",
+        "0000"
+      ]
+    },
+    "D1FACE": {
+      "romAddress": "D1FACE",
+      "name": "Actor effect selector $7B",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "0000",
+        "0000",
+        "0000"
+      ]
+    },
+    "D1FAD8": {
+      "romAddress": "D1FAD8",
+      "name": "Actor effect selector $7C - Items Magic Rope",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "00EC",
+        "0150",
+        "0DF5",
+        "1658",
+        "335F"
+      ]
+    },
+    "D1FAE2": {
+      "romAddress": "D1FAE2",
+      "name": "Actor effect selector $7D",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "18C6",
+        "1510",
+        "1D99",
+        "42BC",
+        "5FBF"
+      ]
+    },
+    "D1FAEC": {
+      "romAddress": "D1FAEC",
+      "name": "Actor effect selector $7E",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "1CC7",
+        "67BC",
+        "5E2B",
+        "394B",
+        "1DBF"
+      ]
+    },
+    "D1FAF6": {
+      "romAddress": "D1FAF6",
+      "name": "Actor effect selector $7F",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "10A6",
+        "1111",
+        "19B8",
+        "36BC",
+        "4F7F"
+      ]
+    },
+    "D1FB00": {
+      "romAddress": "D1FB00",
+      "name": "Actor effect selector $80 - Spell effects Earth Slide, Stone Saber",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "150B",
+        "218F",
+        "29F3",
+        "2E56",
+        "531B"
+      ]
+    },
+    "D1FB0A": {
+      "romAddress": "D1FB0A",
+      "name": "Actor effect selector $81 - Spell effects Speed Down",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "054F",
+        "1217",
+        "1ADC",
+        "0A21",
+        "3324"
+      ]
+    },
+    "D1FB14": {
+      "romAddress": "D1FB14",
+      "name": "Actor effect selector $82 - Spell effects Freeze, Ice Saber, Cure Water. Items Candy, Chocolate, Royal Jam, Flammie Drum, Unused item $0B",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7D89",
+        "7E49",
+        "7F2F",
+        "7F97",
+        "7FFF"
+      ]
+    },
+    "D1FB28": {
+      "romAddress": "D1FB28",
+      "name": "Actor effect selector $84",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "5C83",
+        "6CC6",
+        "7D89",
+        "7E6A",
+        "7F72"
+      ]
+    },
+    "D1FB32": {
+      "romAddress": "D1FB32",
+      "name": "Actor effect selector $85",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "01EF",
+        "0252",
+        "0339",
+        "3FFF",
+        "7FFF"
+      ]
+    },
+    "D1FB3C": {
+      "romAddress": "D1FB3C",
+      "name": "Actor effect selector $86",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "40B0",
+        "5D13",
+        "69F9",
+        "6B1E",
+        "77FF"
+      ]
+    },
+    "D1FB46": {
+      "romAddress": "D1FB46",
+      "name": "Actor effect selector $87",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "68C3",
+        "7D24",
+        "7E49",
+        "7F54",
+        "7FFD"
+      ]
+    },
+    "D1FB50": {
+      "romAddress": "D1FB50",
+      "name": "Actor effect selector $88 - Spell effects Flame Saber. Weapons Enemy weapon. Dark Funk., Enemy weapon. Crawler., Enemy weapon. Metal Crawler., Enemy weapon. Imp., Weapon identity unresolved. No enemy stat record selects this entry",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "015F",
+        "029F",
+        "03BF",
+        "4BFF",
+        "7FFF"
+      ]
+    },
+    "D1FB5A": {
+      "romAddress": "D1FB5A",
+      "name": "Actor effect selector $89 - Spell effects Fireball, Fire Bouquet",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "001C",
+        "011E",
+        "027E",
+        "1B9F",
+        "73DF"
+      ]
+    },
+    "D1FB64": {
+      "romAddress": "D1FB64",
+      "name": "Actor effect selector $8A",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0017",
+        "001A",
+        "049F",
+        "021F",
+        "02FF"
+      ]
+    },
+    "D1FB6E": {
+      "romAddress": "D1FB6E",
+      "name": "Actor effect selector $8B - Spell effects Lava Wave",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "00B8",
+        "013C",
+        "15FD",
+        "1ABD",
+        "279F"
+      ]
+    },
+    "D1FB78": {
+      "romAddress": "D1FB78",
+      "name": "Actor effect selector $8C - Spell effects Lava Wave",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "00B8",
+        "013C",
+        "15FD",
+        "1ABD",
+        "279F"
+      ]
+    },
+    "D1FB82": {
+      "romAddress": "D1FB82",
+      "name": "Actor effect selector $8D - Spell effects Blaze Wall",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0110",
+        "0194",
+        "121B",
+        "471E",
+        "6B9F"
+      ]
+    },
+    "D1FB8C": {
+      "romAddress": "D1FB8C",
+      "name": "Actor effect selector $8E",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "00F3",
+        "017B",
+        "027F",
+        "2B3F",
+        "7FFF"
+      ]
+    },
+    "D1FB96": {
+      "romAddress": "D1FB96",
+      "name": "Actor effect selector $8F",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "00B8",
+        "015D",
+        "163F",
+        "279F",
+        "7FFF"
+      ]
+    },
+    "D1FBA0": {
+      "romAddress": "D1FBA0",
+      "name": "Actor effect selector $90 - Spell effects Air Blast, Thunderbolt, Thunder Saber",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "020F",
+        "02D4",
+        "03BA",
+        "4BFF",
+        "7FFF"
+      ]
+    },
+    "D1FBAA": {
+      "romAddress": "D1FBAA",
+      "name": "Actor effect selector $91",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "74C6",
+        "7D8C",
+        "7E52",
+        "7F5A",
+        "7FFF"
+      ]
+    },
+    "D1FBB4": {
+      "romAddress": "D1FBB4",
+      "name": "Actor effect selector $92",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "54AB",
+        "710E",
+        "7DF4",
+        "7F19",
+        "7FFF"
+      ]
+    },
+    "D1FBBE": {
+      "romAddress": "D1FBBE",
+      "name": "Actor effect selector $93 - Spell effects Balloon",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "14C9",
+        "6198",
+        "2E39",
+        "42FE",
+        "73FF"
+      ]
+    },
+    "D1FBC8": {
+      "romAddress": "D1FBC8",
+      "name": "Actor effect selector $94 - Spell effects Balloon",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "084A",
+        "001C",
+        "355F",
+        "5A5F",
+        "7FFF"
+      ]
+    },
+    "D1FBD2": {
+      "romAddress": "D1FBD2",
+      "name": "Actor effect selector $95 - Spell effects Balloon",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "3441",
+        "7CE8",
+        "7DF0",
+        "7ED7",
+        "7FFF"
+      ]
+    },
+    "D1FBDC": {
+      "romAddress": "D1FBDC",
+      "name": "Actor effect selector $96 - Spell effects Exploder, Burst",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0056",
+        "00DD",
+        "01FF",
+        "0F5F",
+        "7FFF"
+      ]
+    },
+    "D1FBE6": {
+      "romAddress": "D1FBE6",
+      "name": "Actor effect selector $97 - Spell effects Evil Gate, Dark Force",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "1C84",
+        "394A",
+        "55EF",
+        "6A94",
+        "7F9C"
+      ]
+    },
+    "D1FBF0": {
+      "romAddress": "D1FBF0",
+      "name": "Actor effect selector $98 - Spell effects Moon Saber, Light Saber",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "03BF",
+        "27FF",
+        "43FF",
+        "67FF",
+        "7FFF"
+      ]
+    },
+    "D1FBFA": {
+      "romAddress": "D1FBFA",
+      "name": "Actor effect selector $99 - Spell effects Energy Absorb, Change Form, Lunar Magic, Lunar Boost, Moon Energy and 1 more",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "01F3",
+        "0278",
+        "031C",
+        "2FFF",
+        "7FFF"
+      ]
+    },
+    "D1FC04": {
+      "romAddress": "D1FC04",
+      "name": "Actor effect selector $9A",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "014F",
+        "01D3",
+        "0257",
+        "02DB",
+        "077F"
+      ]
+    },
+    "D1FC0E": {
+      "romAddress": "D1FC0E",
+      "name": "Actor effect selector $9B",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "01B0",
+        "5A92",
+        "62F6",
+        "6B39",
+        "739C"
+      ]
+    },
+    "D1FC18": {
+      "romAddress": "D1FC18",
+      "name": "Actor effect selector $9C",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0214",
+        "51EE",
+        "5630",
+        "5E93",
+        "62F6"
+      ]
+    },
+    "D1FC22": {
+      "romAddress": "D1FC22",
+      "name": "Actor effect selector $9D",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "02D9",
+        "4D48",
+        "51AB",
+        "5A2F",
+        "5E93"
+      ]
+    },
+    "D1FC2C": {
+      "romAddress": "D1FC2C",
+      "name": "Actor effect selector $9E",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "03BF",
+        "40C5",
+        "4527",
+        "498A",
+        "51ED"
+      ]
+    },
+    "D1FC36": {
+      "romAddress": "D1FC36",
+      "name": "Actor effect selector $9F",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "3FFF",
+        "2C62",
+        "34A4",
+        "3D27",
+        "4169"
+      ]
+    },
+    "D1FC40": {
+      "romAddress": "D1FC40",
+      "name": "Actor effect selector $A0",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "6A2E",
+        "72D4",
+        "7B58",
+        "7FDC",
+        "7FFF"
+      ]
+    },
+    "D1FC4A": {
+      "romAddress": "D1FC4A",
+      "name": "Actor effect selector $A1",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "38EB",
+        "496F",
+        "61F3",
+        "7277",
+        "7F1C"
+      ]
+    },
+    "D1FC54": {
+      "romAddress": "D1FC54",
+      "name": "Actor effect selector $A2 - Spell effects Revivifier. Items Cup of Wishes",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "14C4",
+        "02B7",
+        "7FF4",
+        "2EFF",
+        "7FFF"
+      ]
+    },
+    "D1FC5E": {
+      "romAddress": "D1FC5E",
+      "name": "Actor effect selector $A3 - Spell effects Sleep Flower",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "1CFE",
+        "3DFF",
+        "5ADF",
+        "6F7F",
+        "7FFF"
+      ]
+    },
+    "D1FC68": {
+      "romAddress": "D1FC68",
+      "name": "Actor effect selector $A4",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "6DF1",
+        "7633",
+        "7EF9",
+        "7F9D",
+        "7FFF"
+      ]
+    },
+    "D1FC72": {
+      "romAddress": "D1FC72",
+      "name": "Actor effect selector $A5 - Spell effects Gem Missile, Defender, Dispel Magic. Items Midge Mallet",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "452A",
+        "656D",
+        "7A33",
+        "7F19",
+        "7FFF"
+      ]
+    },
+    "D1FC7C": {
+      "romAddress": "D1FC7C",
+      "name": "Actor effect selector $A6",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "2CA6",
+        "4109",
+        "614C",
+        "69D0",
+        "7A33"
+      ]
+    },
+    "D1FC86": {
+      "romAddress": "D1FC86",
+      "name": "Actor effect selector $A7",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "1CC6",
+        "2908",
+        "358C",
+        "45EF",
+        "5A94"
+      ]
+    },
+    "D1FC90": {
+      "romAddress": "D1FC90",
+      "name": "Actor effect selector $A8 - Spell effects Lucent Beam",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7673",
+        "76D6",
+        "7B39",
+        "7B9C",
+        "7FFF"
+      ]
+    },
+    "D1FC9A": {
+      "romAddress": "D1FC9A",
+      "name": "Actor effect selector $A9",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "6DCE",
+        "6E31",
+        "7294",
+        "7718",
+        "7B9C"
+      ]
+    },
+    "D1FCA4": {
+      "romAddress": "D1FCA4",
+      "name": "Actor effect selector $AA",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "694A",
+        "69AD",
+        "6E10",
+        "7294",
+        "7718"
+      ]
+    },
+    "D1FCAE": {
+      "romAddress": "D1FCAE",
+      "name": "Actor effect selector $AB",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "5CE7",
+        "614A",
+        "65AD",
+        "6A10",
+        "7294"
+      ]
+    },
+    "D1FCB8": {
+      "romAddress": "D1FCB8",
+      "name": "Actor effect selector $AC",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "5084",
+        "54E7",
+        "5D4A",
+        "61AD",
+        "6A10"
+      ]
+    },
+    "D1FCC2": {
+      "romAddress": "D1FCC2",
+      "name": "Actor effect selector $AD - Spell effects Wall. Items Moogle Belt, Barrel",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "3668",
+        "46E9",
+        "5FEE",
+        "77F7",
+        "7FFF"
+      ]
+    },
+    "D1FCCC": {
+      "romAddress": "D1FCCC",
+      "name": "Actor effect selector $AE - Spell effects Wall. Items Faerie Walnut",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "29E5",
+        "3668",
+        "46E9",
+        "5FEE",
+        "77F7"
+      ]
+    },
+    "D1FCD6": {
+      "romAddress": "D1FCD6",
+      "name": "Actor effect selector $AF",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "2184",
+        "29E5",
+        "3668",
+        "46E9",
+        "5FEE"
+      ]
+    },
+    "D1FCE0": {
+      "romAddress": "D1FCE0",
+      "name": "Actor effect selector $B0 - Weapons Enemy weapon. LA Funk., Enemy weapon. Gremlin",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7F72",
+        "7FD5",
+        "7FF9",
+        "7FFC",
+        "7FFF"
+      ]
+    },
+    "D1FCEA": {
+      "romAddress": "D1FCEA",
+      "name": "Actor effect selector $B1",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7AAB",
+        "7B2F",
+        "7FD4",
+        "7FF9",
+        "7FFF"
+      ]
+    },
+    "D1FCF4": {
+      "romAddress": "D1FCF4",
+      "name": "Actor effect selector $B2",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7E46",
+        "7AAB",
+        "7B2F",
+        "7FD4",
+        "7FF9"
+      ]
+    },
+    "D1FCFE": {
+      "romAddress": "D1FCFE",
+      "name": "Actor effect selector $B3",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "3BDD",
+        "4BDD",
+        "5FDE",
+        "6FDE",
+        "73DF"
+      ]
+    },
+    "D1FD08": {
+      "romAddress": "D1FD08",
+      "name": "Actor effect selector $B4",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "03FC",
+        "1FDC",
+        "3BDD",
+        "5BDE",
+        "73DF"
+      ]
+    },
+    "D1FD12": {
+      "romAddress": "D1FD12",
+      "name": "Actor effect selector $B5",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "42E8",
+        "3F0D",
+        "3F51",
+        "3B77",
+        "3BDD"
+      ]
+    },
+    "D1FD1C": {
+      "romAddress": "D1FD1C",
+      "name": "Actor effect selector $B6",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "51C4",
+        "4A26",
+        "4668",
+        "42AB",
+        "3F0D"
+      ]
+    },
+    "D1FD26": {
+      "romAddress": "D1FD26",
+      "name": "Actor effect selector $B7",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "4903",
+        "4943",
+        "4D84",
+        "51C4",
+        "5605"
+      ]
+    },
+    "D1FD30": {
+      "romAddress": "D1FD30",
+      "name": "Actor effect selector $B8",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "18C6",
+        "2D6B",
+        "2B9F",
+        "7FFF"
+      ]
+    },
+    "D1FD3A": {
+      "romAddress": "D1FD3A",
+      "name": "Actor effect selector $B9 - Spell effects Remedy. Items Medical Herb",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "18C6",
+        "2D6B",
+        "0297",
+        "039F"
+      ]
+    },
+    "D1FD44": {
+      "romAddress": "D1FD44",
+      "name": "Actor effect selector $BA",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "18C6",
+        "2D6B",
+        "0190",
+        "0255"
+      ]
+    },
+    "D1FD4E": {
+      "romAddress": "D1FD4E",
+      "name": "Actor effect selector $BB",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "656D",
+        "75D0",
+        "7E75",
+        "7F3A",
+        "7FFF"
+      ]
+    },
+    "D1FD58": {
+      "romAddress": "D1FD58",
+      "name": "Actor effect selector $BC",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "34A9",
+        "452D",
+        "59D2",
+        "6A56",
+        "7EFB"
+      ]
+    },
+    "D1FD62": {
+      "romAddress": "D1FD62",
+      "name": "Actor effect selector $BD",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "2004",
+        "3088",
+        "3CEB",
+        "5190",
+        "6214"
+      ]
+    },
+    "D1FD6C": {
+      "romAddress": "D1FD6C",
+      "name": "Actor effect selector $BE - Spell effects Analyzer",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "2506",
+        "71C9",
+        "7AD0",
+        "141F",
+        "7FFF"
+      ]
+    },
+    "D1FD76": {
+      "romAddress": "D1FD76",
+      "name": "Actor effect selector $BF",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0256",
+        "02BA",
+        "035E",
+        "2FFF",
+        "7FFF"
+      ]
+    },
+    "D1FD80": {
+      "romAddress": "D1FD80",
+      "name": "Actor effect selector $C0",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0DFF",
+        "22FF",
+        "2F7F",
+        "4FFF",
+        "7FFF"
+      ]
+    },
+    "D1FD8A": {
+      "romAddress": "D1FD8A",
+      "name": "Actor effect selector $C1",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "013A",
+        "11FD",
+        "1ABF",
+        "275F",
+        "4BFF"
+      ]
+    },
+    "D1FD94": {
+      "romAddress": "D1FD94",
+      "name": "Actor effect selector $C2",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "00B6",
+        "015D",
+        "027F",
+        "075F",
+        "2BFF"
+      ]
+    },
+    "D1FD9E": {
+      "romAddress": "D1FD9E",
+      "name": "Actor effect selector $C3",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0013",
+        "00D9",
+        "01FC",
+        "02FF",
+        "0FFF"
+      ]
+    },
+    "D1FDA8": {
+      "romAddress": "D1FDA8",
+      "name": "Actor effect selector $C4",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "000F",
+        "0097",
+        "01BA",
+        "027D",
+        "039E"
+      ]
+    },
+    "D1FDB2": {
+      "romAddress": "D1FDB2",
+      "name": "Actor effect selector $C5 - Spell effects Acid Storm",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0337",
+        "039A",
+        "13FF",
+        "57FF",
+        "7FFF"
+      ]
+    },
+    "D1FDBC": {
+      "romAddress": "D1FDBC",
+      "name": "Actor effect selector $C6",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "2E6E",
+        "2ED1",
+        "0358",
+        "17FF",
+        "7FFF"
+      ]
+    },
+    "D1FDC6": {
+      "romAddress": "D1FDC6",
+      "name": "Actor effect selector $C7",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "4DE8",
+        "422B",
+        "2E8F",
+        "1315",
+        "039A"
+      ]
+    },
+    "D1FDD0": {
+      "romAddress": "D1FDD0",
+      "name": "Actor effect selector $C8",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "018F",
+        "0215",
+        "0299",
+        "033E",
+        "03DF"
+      ]
+    },
+    "D1FDDA": {
+      "romAddress": "D1FDDA",
+      "name": "Actor effect selector $C9 - Spell effects Speed Up",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "5900",
+        "7560",
+        "7E04",
+        "7F20",
+        "7FEA"
+      ]
+    },
+    "D1FDE4": {
+      "romAddress": "D1FDE4",
+      "name": "Actor effect selector $CA",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "1180",
+        "1A00",
+        "1AA1",
+        "2B22",
+        "3BA6"
+      ]
+    },
+    "D1FDEE": {
+      "romAddress": "D1FDEE",
+      "name": "Actor effect selector $CB",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7F40",
+        "7FE0",
+        "7FF0",
+        "7FF7",
+        "7FFF"
+      ]
+    },
+    "D1FDF8": {
+      "romAddress": "D1FDF8",
+      "name": "Actor effect selector $CC - Spell effects Mana Magic (Girl), Mana Magic (Sprite)",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0260",
+        "0300",
+        "03E0",
+        "43F0",
+        "6BF9"
+      ]
+    },
+    "D1FE02": {
+      "romAddress": "D1FE02",
+      "name": "Actor effect selector $CD",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "14A5",
+        "67FF",
+        "6D4C",
+        "3089",
+        "017F"
+      ]
+    },
+    "D1FE0C": {
+      "romAddress": "D1FE0C",
+      "name": "Actor effect selector $CE",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "6A2E",
+        "72D4",
+        "7B58",
+        "7FDC",
+        "7FFF"
+      ]
+    },
+    "D1FE16": {
+      "romAddress": "D1FE16",
+      "name": "Actor effect selector $CF",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "3508",
+        "516F",
+        "5DD2",
+        "6E56",
+        "7FFF"
+      ]
+    },
+    "D1FEC0": {
+      "romAddress": "D1FEC0",
+      "name": "Actor effect selector $E0",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "008B",
+        "008B",
+        "008B"
+      ]
+    },
+    "D1FECA": {
+      "romAddress": "D1FECA",
+      "name": "Actor effect selector $E1",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "008B",
+        "008B",
+        "135F",
+        "135F",
+        "135F"
+      ]
+    },
+    "D1FED4": {
+      "romAddress": "D1FED4",
+      "name": "Actor effect selector $E2",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "135F",
+        "135F",
+        "5FDF",
+        "5FDF",
+        "5FDF"
+      ]
+    },
+    "D1FEDE": {
+      "romAddress": "D1FEDE",
+      "name": "Actor effect selector $E3",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "01D6",
+        "135F",
+        "135F"
+      ]
+    },
+    "D1FEE8": {
+      "romAddress": "D1FEE8",
+      "name": "Actor effect selector $E4",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "0154",
+        "01D6",
+        "135F"
+      ]
+    },
+    "D1FEF2": {
+      "romAddress": "D1FEF2",
+      "name": "Actor effect selector $E5",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "4A52",
+        "0000",
+        "0154",
+        "01D6"
+      ]
+    },
+    "D1FEFC": {
+      "romAddress": "D1FEFC",
+      "name": "Actor effect selector $E6",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "4A52",
+        "0000",
+        "0000",
+        "0154"
+      ]
+    },
+    "D1FF06": {
+      "romAddress": "D1FF06",
+      "name": "Actor effect selector $E7",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "4A52",
+        "0000",
+        "0000",
+        "008B"
+      ]
+    },
+    "D1FF10": {
+      "romAddress": "D1FF10",
+      "name": "Actor effect selector $E8",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "0164",
+        "0164",
+        "0164"
+      ]
+    },
+    "D1FF1A": {
+      "romAddress": "D1FF1A",
+      "name": "Actor effect selector $E9",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0164",
+        "0164",
+        "3BEE",
+        "3BEE",
+        "3BEE"
+      ]
+    },
+    "D1FF24": {
+      "romAddress": "D1FF24",
+      "name": "Actor effect selector $EA",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "3BEE",
+        "3BEE",
+        "6BFC",
+        "6BFC",
+        "6BFC"
+      ]
+    },
+    "D1FF2E": {
+      "romAddress": "D1FF2E",
+      "name": "Actor effect selector $EB",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "1F48",
+        "3BEE",
+        "3BEE"
+      ]
+    },
+    "D1FF38": {
+      "romAddress": "D1FF38",
+      "name": "Actor effect selector $EC",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "1A44",
+        "1F48",
+        "3BEE"
+      ]
+    },
+    "D1FF42": {
+      "romAddress": "D1FF42",
+      "name": "Actor effect selector $ED",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "4A52",
+        "0000",
+        "1A44",
+        "1F48"
+      ]
+    },
+    "D1FF4C": {
+      "romAddress": "D1FF4C",
+      "name": "Actor effect selector $EE",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "4A52",
+        "0000",
+        "0000",
+        "1A44"
+      ]
+    },
+    "D1FF56": {
+      "romAddress": "D1FF56",
+      "name": "Actor effect selector $EF",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "4A52",
+        "0000",
+        "0000",
+        "0962"
+      ]
+    },
+    "D1FF60": {
+      "romAddress": "D1FF60",
+      "name": "Actor effect selector $F0 - Elemental casting Gnome (boy/girl)",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "10E9",
+        "1D50",
+        "1723",
+        "16DB",
+        "5B5E"
+      ]
+    },
+    "D1FF6A": {
+      "romAddress": "D1FF6A",
+      "name": "Actor effect selector $F1 - Elemental casting Undine (boy/girl)",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "2D02",
+        "7E84",
+        "7FCB",
+        "4380",
+        "7FFC"
+      ]
+    },
+    "D1FF74": {
+      "romAddress": "D1FF74",
+      "name": "Actor effect selector $F2 - Elemental casting Salamando (boy/girl)",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "7008",
+        "7C57",
+        "69FF",
+        "575F",
+        "7FFF"
+      ]
+    },
+    "D1FF7E": {
+      "romAddress": "D1FF7E",
+      "name": "Actor effect selector $F3 - Elemental casting Sylphid (boy/girl)",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "2505",
+        "75EF",
+        "7F35",
+        "02BF",
+        "63FF"
+      ]
+    },
+    "D1FF88": {
+      "romAddress": "D1FF88",
+      "name": "Actor effect selector $F4 - Elemental casting Lumina (boy/girl), Lumina (sprite)",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "75EF",
+        "7F35",
+        "7FB9",
+        "7FFD",
+        "4BFD"
+      ]
+    },
+    "D1FF92": {
+      "romAddress": "D1FF92",
+      "name": "Actor effect selector $F5",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "0000",
+        "0000",
+        "0000"
+      ]
+    },
+    "D1FF9C": {
+      "romAddress": "D1FF9C",
+      "name": "Actor effect selector $F6 - Elemental casting Luna (boy/girl)",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "02DF",
+        "23BF",
+        "47FF",
+        "47FF",
+        "7FFF"
+      ]
+    },
+    "D1FFA6": {
+      "romAddress": "D1FFA6",
+      "name": "Actor effect selector $F7 - Elemental casting Dryad (boy/girl)",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0964",
+        "25B7",
+        "363B",
+        "0300",
+        "33F3"
+      ]
+    },
+    "D1FFB0": {
+      "romAddress": "D1FFB0",
+      "name": "Actor effect selector $F8 - Elemental casting Gnome (sprite)",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "18C8",
+        "0150",
+        "7C8A",
+        "3638",
+        "5EFB"
+      ]
+    },
+    "D1FFBA": {
+      "romAddress": "D1FFBA",
+      "name": "Actor effect selector $F9 - Elemental casting Undine (sprite)",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "2C46",
+        "7D10",
+        "7E71",
+        "71A3",
+        "7F7B"
+      ]
+    },
+    "D1FFC4": {
+      "romAddress": "D1FFC4",
+      "name": "Actor effect selector $FA - Elemental casting Salamando (sprite)",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "08AA",
+        "00F7",
+        "055F",
+        "031F",
+        "5FDF"
+      ]
+    },
+    "D1FFCE": {
+      "romAddress": "D1FFCE",
+      "name": "Actor effect selector $FB - Elemental casting Sylphid (sprite)",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "2D23",
+        "5628",
+        "5ECA",
+        "02D8",
+        "6BFF"
+      ]
+    },
+    "D1FFD8": {
+      "romAddress": "D1FFD8",
+      "name": "Actor effect selector $FC",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0000",
+        "0000",
+        "0000",
+        "0000",
+        "0000"
+      ]
+    },
+    "D1FFE2": {
+      "romAddress": "D1FFE2",
+      "name": "Actor effect selector $FD - Elemental casting Shade (boy/girl), Shade (sprite)",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "20C6",
+        "354A",
+        "49EF",
+        "5EB5",
+        "735A"
+      ]
+    },
+    "D1FFEC": {
+      "romAddress": "D1FFEC",
+      "name": "Actor effect selector $FE - Elemental casting Luna (sprite)",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "159F",
+        "323F",
+        "4ADF",
+        "4EFF",
+        "7F1A"
+      ]
+    },
+    "D1FFF6": {
+      "romAddress": "D1FFF6",
+      "name": "Actor effect selector $FF - Elemental casting Dryad (sprite)",
+      "firstIndex": 0,
+      "previewColumns": 5,
+      "words": [
+        "0D26",
+        "2513",
+        "4196",
+        "3203",
+        "4F6E"
+      ]
+    }
+  }
+}

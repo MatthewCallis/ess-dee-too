@@ -1,0 +1,2629 @@
+{
+  "version": 1,
+  "width": 288,
+  "height": 208,
+  "paletteRefs": [
+    "C2FCFC"
+  ],
+  "guideIndex": 16,
+  "frames": [
+    {
+      "id": "GND-BOSS-DBFD52",
+      "name": "Defeat particle, small bright disk",
+      "bounds": [
+        0,
+        0,
+        71,
+        65
+      ],
+      "origin": [
+        16,
+        41
+      ],
+      "blocks": [
+        {
+          "x": -8,
+          "y": -24,
+          "tile": 396,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": false,
+          "flipY": false,
+          "flags": 31,
+          "id": "block-0",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              12
+            ],
+            [
+              "shared-defeat-particles",
+              13
+            ],
+            [
+              "shared-defeat-particles",
+              28
+            ],
+            [
+              "shared-defeat-particles",
+              29
+            ]
+          ]
+        }
+      ],
+      "nativeFrame": {},
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -8,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 12
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": 0,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 13
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 28
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": 0,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 29
+        }
+      ],
+      "bossFrame": {
+        "address": 14417234,
+        "end": 14417240,
+        "bytes": [
+          1,
+          0,
+          248,
+          232,
+          140,
+          31
+        ],
+        "kind": "oam-prefix"
+      }
+    },
+    {
+      "id": "GND-BOSS-DBFD60",
+      "name": "Defeat particle, broad bright disk",
+      "bounds": [
+        72,
+        0,
+        71,
+        65
+      ],
+      "origin": [
+        88,
+        41
+      ],
+      "blocks": [
+        {
+          "x": -8,
+          "y": -24,
+          "tile": 394,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": false,
+          "flipY": false,
+          "flags": 31,
+          "id": "block-0",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              10
+            ],
+            [
+              "shared-defeat-particles",
+              11
+            ],
+            [
+              "shared-defeat-particles",
+              26
+            ],
+            [
+              "shared-defeat-particles",
+              27
+            ]
+          ]
+        }
+      ],
+      "nativeFrame": {},
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -8,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 10
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": 0,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 11
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 26
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": 0,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 27
+        }
+      ],
+      "bossFrame": {
+        "address": 14417248,
+        "end": 14417254,
+        "bytes": [
+          1,
+          0,
+          248,
+          232,
+          138,
+          31
+        ],
+        "kind": "oam-prefix"
+      }
+    },
+    {
+      "id": "GND-BOSS-DBFD6E",
+      "name": "Defeat particle, round bright disk",
+      "bounds": [
+        144,
+        0,
+        71,
+        65
+      ],
+      "origin": [
+        168,
+        49
+      ],
+      "blocks": [
+        {
+          "x": -16,
+          "y": -32,
+          "tile": 398,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": true,
+          "flipY": false,
+          "flags": 95,
+          "id": "block-0",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              14
+            ],
+            [
+              "shared-defeat-particles",
+              15
+            ],
+            [
+              "shared-defeat-particles",
+              30
+            ],
+            [
+              "shared-defeat-particles",
+              31
+            ]
+          ]
+        },
+        {
+          "x": 0,
+          "y": -32,
+          "tile": 398,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": false,
+          "flipY": false,
+          "flags": 31,
+          "id": "block-1",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              14
+            ],
+            [
+              "shared-defeat-particles",
+              15
+            ],
+            [
+              "shared-defeat-particles",
+              30
+            ],
+            [
+              "shared-defeat-particles",
+              31
+            ]
+          ]
+        },
+        {
+          "x": 0,
+          "y": -16,
+          "tile": 398,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": false,
+          "flipY": true,
+          "flags": 159,
+          "id": "block-2",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              14
+            ],
+            [
+              "shared-defeat-particles",
+              15
+            ],
+            [
+              "shared-defeat-particles",
+              30
+            ],
+            [
+              "shared-defeat-particles",
+              31
+            ]
+          ]
+        },
+        {
+          "x": -16,
+          "y": -16,
+          "tile": 398,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": true,
+          "flipY": true,
+          "flags": 223,
+          "id": "block-3",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              14
+            ],
+            [
+              "shared-defeat-particles",
+              15
+            ],
+            [
+              "shared-defeat-particles",
+              30
+            ],
+            [
+              "shared-defeat-particles",
+              31
+            ]
+          ]
+        }
+      ],
+      "nativeFrame": {},
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -8,
+          "y": -32,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 14
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -16,
+          "y": -32,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 15
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -8,
+          "y": -24,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 30
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -16,
+          "y": -24,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 31
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 0,
+          "y": -32,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 14
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 8,
+          "y": -32,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 15
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 0,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 30
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 8,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 31
+        },
+        {
+          "id": "block-2:tile-0",
+          "block": "block-2",
+          "quadrant": 0,
+          "x": 0,
+          "y": -8,
+          "flipX": false,
+          "flipY": true,
+          "segment": "shared-defeat-particles",
+          "tile": 14
+        },
+        {
+          "id": "block-2:tile-1",
+          "block": "block-2",
+          "quadrant": 1,
+          "x": 8,
+          "y": -8,
+          "flipX": false,
+          "flipY": true,
+          "segment": "shared-defeat-particles",
+          "tile": 15
+        },
+        {
+          "id": "block-2:tile-2",
+          "block": "block-2",
+          "quadrant": 2,
+          "x": 0,
+          "y": -16,
+          "flipX": false,
+          "flipY": true,
+          "segment": "shared-defeat-particles",
+          "tile": 30
+        },
+        {
+          "id": "block-2:tile-3",
+          "block": "block-2",
+          "quadrant": 3,
+          "x": 8,
+          "y": -16,
+          "flipX": false,
+          "flipY": true,
+          "segment": "shared-defeat-particles",
+          "tile": 31
+        },
+        {
+          "id": "block-3:tile-0",
+          "block": "block-3",
+          "quadrant": 0,
+          "x": -8,
+          "y": -8,
+          "flipX": true,
+          "flipY": true,
+          "segment": "shared-defeat-particles",
+          "tile": 14
+        },
+        {
+          "id": "block-3:tile-1",
+          "block": "block-3",
+          "quadrant": 1,
+          "x": -16,
+          "y": -8,
+          "flipX": true,
+          "flipY": true,
+          "segment": "shared-defeat-particles",
+          "tile": 15
+        },
+        {
+          "id": "block-3:tile-2",
+          "block": "block-3",
+          "quadrant": 2,
+          "x": -8,
+          "y": -16,
+          "flipX": true,
+          "flipY": true,
+          "segment": "shared-defeat-particles",
+          "tile": 30
+        },
+        {
+          "id": "block-3:tile-3",
+          "block": "block-3",
+          "quadrant": 3,
+          "x": -16,
+          "y": -16,
+          "flipX": true,
+          "flipY": true,
+          "segment": "shared-defeat-particles",
+          "tile": 31
+        }
+      ],
+      "bossFrame": {
+        "address": 14417262,
+        "end": 14417280,
+        "bytes": [
+          4,
+          0,
+          240,
+          224,
+          142,
+          95,
+          0,
+          224,
+          142,
+          31,
+          0,
+          240,
+          142,
+          159,
+          240,
+          240,
+          142,
+          223
+        ],
+        "kind": "oam-prefix"
+      }
+    },
+    {
+      "id": "GND-BOSS-DBFD88",
+      "name": "Defeat particle, lower edge opening",
+      "bounds": [
+        216,
+        0,
+        71,
+        65
+      ],
+      "origin": [
+        240,
+        49
+      ],
+      "blocks": [
+        {
+          "x": -16,
+          "y": -32,
+          "tile": 384,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": false,
+          "flipY": false,
+          "flags": 31,
+          "id": "block-0",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              0
+            ],
+            [
+              "shared-defeat-particles",
+              1
+            ],
+            [
+              "shared-defeat-particles",
+              16
+            ],
+            [
+              "shared-defeat-particles",
+              17
+            ]
+          ]
+        },
+        {
+          "x": 0,
+          "y": -32,
+          "tile": 384,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": true,
+          "flipY": false,
+          "flags": 95,
+          "id": "block-1",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              0
+            ],
+            [
+              "shared-defeat-particles",
+              1
+            ],
+            [
+              "shared-defeat-particles",
+              16
+            ],
+            [
+              "shared-defeat-particles",
+              17
+            ]
+          ]
+        },
+        {
+          "x": -16,
+          "y": -16,
+          "tile": 416,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": false,
+          "flipY": false,
+          "flags": 31,
+          "id": "block-2",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              32
+            ],
+            [
+              "shared-defeat-particles",
+              33
+            ],
+            [
+              "shared-defeat-particles",
+              48
+            ],
+            [
+              "shared-defeat-particles",
+              49
+            ]
+          ]
+        },
+        {
+          "x": 0,
+          "y": -16,
+          "tile": 416,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": true,
+          "flipY": false,
+          "flags": 95,
+          "id": "block-3",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              32
+            ],
+            [
+              "shared-defeat-particles",
+              33
+            ],
+            [
+              "shared-defeat-particles",
+              48
+            ],
+            [
+              "shared-defeat-particles",
+              49
+            ]
+          ]
+        }
+      ],
+      "nativeFrame": {},
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -16,
+          "y": -32,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 0
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -8,
+          "y": -32,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 1
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -16,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 16
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -8,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 17
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 8,
+          "y": -32,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 0
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 0,
+          "y": -32,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 1
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 8,
+          "y": -24,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 16
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 0,
+          "y": -24,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 17
+        },
+        {
+          "id": "block-2:tile-0",
+          "block": "block-2",
+          "quadrant": 0,
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 32
+        },
+        {
+          "id": "block-2:tile-1",
+          "block": "block-2",
+          "quadrant": 1,
+          "x": -8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 33
+        },
+        {
+          "id": "block-2:tile-2",
+          "block": "block-2",
+          "quadrant": 2,
+          "x": -16,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 48
+        },
+        {
+          "id": "block-2:tile-3",
+          "block": "block-2",
+          "quadrant": 3,
+          "x": -8,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 49
+        },
+        {
+          "id": "block-3:tile-0",
+          "block": "block-3",
+          "quadrant": 0,
+          "x": 8,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 32
+        },
+        {
+          "id": "block-3:tile-1",
+          "block": "block-3",
+          "quadrant": 1,
+          "x": 0,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 33
+        },
+        {
+          "id": "block-3:tile-2",
+          "block": "block-3",
+          "quadrant": 2,
+          "x": 8,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 48
+        },
+        {
+          "id": "block-3:tile-3",
+          "block": "block-3",
+          "quadrant": 3,
+          "x": 0,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 49
+        }
+      ],
+      "bossFrame": {
+        "address": 14417288,
+        "end": 14417306,
+        "bytes": [
+          4,
+          0,
+          240,
+          224,
+          128,
+          31,
+          0,
+          224,
+          128,
+          95,
+          240,
+          240,
+          160,
+          31,
+          0,
+          240,
+          160,
+          95
+        ],
+        "kind": "oam-prefix"
+      }
+    },
+    {
+      "id": "GND-BOSS-DBFDA2",
+      "name": "Defeat particle, bright upper crescent",
+      "bounds": [
+        0,
+        66,
+        71,
+        65
+      ],
+      "origin": [
+        24,
+        115
+      ],
+      "blocks": [
+        {
+          "x": -16,
+          "y": -32,
+          "tile": 386,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": true,
+          "flipY": false,
+          "flags": 95,
+          "id": "block-0",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              2
+            ],
+            [
+              "shared-defeat-particles",
+              3
+            ],
+            [
+              "shared-defeat-particles",
+              18
+            ],
+            [
+              "shared-defeat-particles",
+              19
+            ]
+          ]
+        },
+        {
+          "x": 0,
+          "y": -32,
+          "tile": 386,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": false,
+          "flipY": false,
+          "flags": 31,
+          "id": "block-1",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              2
+            ],
+            [
+              "shared-defeat-particles",
+              3
+            ],
+            [
+              "shared-defeat-particles",
+              18
+            ],
+            [
+              "shared-defeat-particles",
+              19
+            ]
+          ]
+        },
+        {
+          "x": -16,
+          "y": -16,
+          "tile": 418,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": true,
+          "flipY": false,
+          "flags": 95,
+          "id": "block-2",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              34
+            ],
+            [
+              "shared-defeat-particles",
+              35
+            ],
+            [
+              "shared-defeat-particles",
+              50
+            ],
+            [
+              "shared-defeat-particles",
+              51
+            ]
+          ]
+        },
+        {
+          "x": 0,
+          "y": -16,
+          "tile": 418,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": false,
+          "flipY": false,
+          "flags": 31,
+          "id": "block-3",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              34
+            ],
+            [
+              "shared-defeat-particles",
+              35
+            ],
+            [
+              "shared-defeat-particles",
+              50
+            ],
+            [
+              "shared-defeat-particles",
+              51
+            ]
+          ]
+        }
+      ],
+      "nativeFrame": {},
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -8,
+          "y": -32,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 2
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -16,
+          "y": -32,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 3
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -8,
+          "y": -24,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 18
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -16,
+          "y": -24,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 19
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 0,
+          "y": -32,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 2
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 8,
+          "y": -32,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 3
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 0,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 18
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 8,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 19
+        },
+        {
+          "id": "block-2:tile-0",
+          "block": "block-2",
+          "quadrant": 0,
+          "x": -8,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 34
+        },
+        {
+          "id": "block-2:tile-1",
+          "block": "block-2",
+          "quadrant": 1,
+          "x": -16,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 35
+        },
+        {
+          "id": "block-2:tile-2",
+          "block": "block-2",
+          "quadrant": 2,
+          "x": -8,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 50
+        },
+        {
+          "id": "block-2:tile-3",
+          "block": "block-2",
+          "quadrant": 3,
+          "x": -16,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 51
+        },
+        {
+          "id": "block-3:tile-0",
+          "block": "block-3",
+          "quadrant": 0,
+          "x": 0,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 34
+        },
+        {
+          "id": "block-3:tile-1",
+          "block": "block-3",
+          "quadrant": 1,
+          "x": 8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 35
+        },
+        {
+          "id": "block-3:tile-2",
+          "block": "block-3",
+          "quadrant": 2,
+          "x": 0,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 50
+        },
+        {
+          "id": "block-3:tile-3",
+          "block": "block-3",
+          "quadrant": 3,
+          "x": 8,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 51
+        }
+      ],
+      "bossFrame": {
+        "address": 14417314,
+        "end": 14417332,
+        "bytes": [
+          4,
+          0,
+          240,
+          224,
+          130,
+          95,
+          0,
+          224,
+          130,
+          31,
+          240,
+          240,
+          162,
+          95,
+          0,
+          240,
+          162,
+          31
+        ],
+        "kind": "oam-prefix"
+      }
+    },
+    {
+      "id": "GND-BOSS-DBFDBC",
+      "name": "Defeat particle, orange outline",
+      "bounds": [
+        72,
+        66,
+        71,
+        65
+      ],
+      "origin": [
+        96,
+        115
+      ],
+      "blocks": [
+        {
+          "x": -16,
+          "y": -32,
+          "tile": 388,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": false,
+          "flipY": false,
+          "flags": 31,
+          "id": "block-0",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              4
+            ],
+            [
+              "shared-defeat-particles",
+              5
+            ],
+            [
+              "shared-defeat-particles",
+              20
+            ],
+            [
+              "shared-defeat-particles",
+              21
+            ]
+          ]
+        },
+        {
+          "x": 0,
+          "y": -32,
+          "tile": 388,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": true,
+          "flipY": false,
+          "flags": 95,
+          "id": "block-1",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              4
+            ],
+            [
+              "shared-defeat-particles",
+              5
+            ],
+            [
+              "shared-defeat-particles",
+              20
+            ],
+            [
+              "shared-defeat-particles",
+              21
+            ]
+          ]
+        },
+        {
+          "x": -16,
+          "y": -16,
+          "tile": 420,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": false,
+          "flipY": false,
+          "flags": 31,
+          "id": "block-2",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              36
+            ],
+            [
+              "shared-defeat-particles",
+              37
+            ],
+            [
+              "shared-defeat-particles",
+              52
+            ],
+            [
+              "shared-defeat-particles",
+              53
+            ]
+          ]
+        },
+        {
+          "x": 0,
+          "y": -16,
+          "tile": 420,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": true,
+          "flipY": false,
+          "flags": 95,
+          "id": "block-3",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              36
+            ],
+            [
+              "shared-defeat-particles",
+              37
+            ],
+            [
+              "shared-defeat-particles",
+              52
+            ],
+            [
+              "shared-defeat-particles",
+              53
+            ]
+          ]
+        }
+      ],
+      "nativeFrame": {},
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -16,
+          "y": -32,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 4
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -8,
+          "y": -32,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 5
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -16,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 20
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -8,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 21
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 8,
+          "y": -32,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 4
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 0,
+          "y": -32,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 5
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 8,
+          "y": -24,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 20
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 0,
+          "y": -24,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 21
+        },
+        {
+          "id": "block-2:tile-0",
+          "block": "block-2",
+          "quadrant": 0,
+          "x": -16,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 36
+        },
+        {
+          "id": "block-2:tile-1",
+          "block": "block-2",
+          "quadrant": 1,
+          "x": -8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 37
+        },
+        {
+          "id": "block-2:tile-2",
+          "block": "block-2",
+          "quadrant": 2,
+          "x": -16,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 52
+        },
+        {
+          "id": "block-2:tile-3",
+          "block": "block-2",
+          "quadrant": 3,
+          "x": -8,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 53
+        },
+        {
+          "id": "block-3:tile-0",
+          "block": "block-3",
+          "quadrant": 0,
+          "x": 8,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 36
+        },
+        {
+          "id": "block-3:tile-1",
+          "block": "block-3",
+          "quadrant": 1,
+          "x": 0,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 37
+        },
+        {
+          "id": "block-3:tile-2",
+          "block": "block-3",
+          "quadrant": 2,
+          "x": 8,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 52
+        },
+        {
+          "id": "block-3:tile-3",
+          "block": "block-3",
+          "quadrant": 3,
+          "x": 0,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 53
+        }
+      ],
+      "bossFrame": {
+        "address": 14417340,
+        "end": 14417358,
+        "bytes": [
+          4,
+          0,
+          240,
+          224,
+          132,
+          31,
+          0,
+          224,
+          132,
+          95,
+          240,
+          240,
+          164,
+          31,
+          0,
+          240,
+          164,
+          95
+        ],
+        "kind": "oam-prefix"
+      }
+    },
+    {
+      "id": "GND-BOSS-DBFDD6",
+      "name": "Defeat particle, broken red outline",
+      "bounds": [
+        144,
+        66,
+        71,
+        65
+      ],
+      "origin": [
+        168,
+        115
+      ],
+      "blocks": [
+        {
+          "x": -16,
+          "y": -32,
+          "tile": 390,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": true,
+          "flipY": false,
+          "flags": 95,
+          "id": "block-0",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              6
+            ],
+            [
+              "shared-defeat-particles",
+              7
+            ],
+            [
+              "shared-defeat-particles",
+              22
+            ],
+            [
+              "shared-defeat-particles",
+              23
+            ]
+          ]
+        },
+        {
+          "x": 0,
+          "y": -32,
+          "tile": 390,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": false,
+          "flipY": false,
+          "flags": 31,
+          "id": "block-1",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              6
+            ],
+            [
+              "shared-defeat-particles",
+              7
+            ],
+            [
+              "shared-defeat-particles",
+              22
+            ],
+            [
+              "shared-defeat-particles",
+              23
+            ]
+          ]
+        },
+        {
+          "x": -16,
+          "y": -16,
+          "tile": 422,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": true,
+          "flipY": false,
+          "flags": 95,
+          "id": "block-2",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              38
+            ],
+            [
+              "shared-defeat-particles",
+              39
+            ],
+            [
+              "shared-defeat-particles",
+              54
+            ],
+            [
+              "shared-defeat-particles",
+              55
+            ]
+          ]
+        },
+        {
+          "x": 0,
+          "y": -16,
+          "tile": 422,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": false,
+          "flipY": false,
+          "flags": 31,
+          "id": "block-3",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              38
+            ],
+            [
+              "shared-defeat-particles",
+              39
+            ],
+            [
+              "shared-defeat-particles",
+              54
+            ],
+            [
+              "shared-defeat-particles",
+              55
+            ]
+          ]
+        }
+      ],
+      "nativeFrame": {},
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -8,
+          "y": -32,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 6
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -16,
+          "y": -32,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 7
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -8,
+          "y": -24,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 22
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -16,
+          "y": -24,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 23
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 0,
+          "y": -32,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 6
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 8,
+          "y": -32,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 7
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 0,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 22
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 8,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 23
+        },
+        {
+          "id": "block-2:tile-0",
+          "block": "block-2",
+          "quadrant": 0,
+          "x": -8,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 38
+        },
+        {
+          "id": "block-2:tile-1",
+          "block": "block-2",
+          "quadrant": 1,
+          "x": -16,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 39
+        },
+        {
+          "id": "block-2:tile-2",
+          "block": "block-2",
+          "quadrant": 2,
+          "x": -8,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 54
+        },
+        {
+          "id": "block-2:tile-3",
+          "block": "block-2",
+          "quadrant": 3,
+          "x": -16,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 55
+        },
+        {
+          "id": "block-3:tile-0",
+          "block": "block-3",
+          "quadrant": 0,
+          "x": 0,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 38
+        },
+        {
+          "id": "block-3:tile-1",
+          "block": "block-3",
+          "quadrant": 1,
+          "x": 8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 39
+        },
+        {
+          "id": "block-3:tile-2",
+          "block": "block-3",
+          "quadrant": 2,
+          "x": 0,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 54
+        },
+        {
+          "id": "block-3:tile-3",
+          "block": "block-3",
+          "quadrant": 3,
+          "x": 8,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 55
+        }
+      ],
+      "bossFrame": {
+        "address": 14417366,
+        "end": 14417384,
+        "bytes": [
+          4,
+          0,
+          240,
+          224,
+          134,
+          95,
+          0,
+          224,
+          134,
+          31,
+          240,
+          240,
+          166,
+          95,
+          0,
+          240,
+          166,
+          31
+        ],
+        "kind": "oam-prefix"
+      }
+    },
+    {
+      "id": "GND-BOSS-DBFDF0",
+      "name": "Defeat particle, faint red fragments",
+      "bounds": [
+        216,
+        66,
+        71,
+        65
+      ],
+      "origin": [
+        240,
+        115
+      ],
+      "blocks": [
+        {
+          "x": -16,
+          "y": -32,
+          "tile": 392,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": true,
+          "flipY": false,
+          "flags": 95,
+          "id": "block-0",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              8
+            ],
+            [
+              "shared-defeat-particles",
+              9
+            ],
+            [
+              "shared-defeat-particles",
+              24
+            ],
+            [
+              "shared-defeat-particles",
+              25
+            ]
+          ]
+        },
+        {
+          "x": 0,
+          "y": -32,
+          "tile": 392,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": false,
+          "flipY": false,
+          "flags": 31,
+          "id": "block-1",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              8
+            ],
+            [
+              "shared-defeat-particles",
+              9
+            ],
+            [
+              "shared-defeat-particles",
+              24
+            ],
+            [
+              "shared-defeat-particles",
+              25
+            ]
+          ]
+        },
+        {
+          "x": -16,
+          "y": -16,
+          "tile": 424,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": true,
+          "flipY": false,
+          "flags": 95,
+          "id": "block-2",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              40
+            ],
+            [
+              "shared-defeat-particles",
+              41
+            ],
+            [
+              "shared-defeat-particles",
+              56
+            ],
+            [
+              "shared-defeat-particles",
+              57
+            ]
+          ]
+        },
+        {
+          "x": 0,
+          "y": -16,
+          "tile": 424,
+          "paletteSlot": 7,
+          "size": 16,
+          "flipX": false,
+          "flipY": false,
+          "flags": 31,
+          "id": "block-3",
+          "tiles": [
+            [
+              "shared-defeat-particles",
+              40
+            ],
+            [
+              "shared-defeat-particles",
+              41
+            ],
+            [
+              "shared-defeat-particles",
+              56
+            ],
+            [
+              "shared-defeat-particles",
+              57
+            ]
+          ]
+        }
+      ],
+      "nativeFrame": {},
+      "placements": [
+        {
+          "id": "block-0:tile-0",
+          "block": "block-0",
+          "quadrant": 0,
+          "x": -8,
+          "y": -32,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 8
+        },
+        {
+          "id": "block-0:tile-1",
+          "block": "block-0",
+          "quadrant": 1,
+          "x": -16,
+          "y": -32,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 9
+        },
+        {
+          "id": "block-0:tile-2",
+          "block": "block-0",
+          "quadrant": 2,
+          "x": -8,
+          "y": -24,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 24
+        },
+        {
+          "id": "block-0:tile-3",
+          "block": "block-0",
+          "quadrant": 3,
+          "x": -16,
+          "y": -24,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 25
+        },
+        {
+          "id": "block-1:tile-0",
+          "block": "block-1",
+          "quadrant": 0,
+          "x": 0,
+          "y": -32,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 8
+        },
+        {
+          "id": "block-1:tile-1",
+          "block": "block-1",
+          "quadrant": 1,
+          "x": 8,
+          "y": -32,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 9
+        },
+        {
+          "id": "block-1:tile-2",
+          "block": "block-1",
+          "quadrant": 2,
+          "x": 0,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 24
+        },
+        {
+          "id": "block-1:tile-3",
+          "block": "block-1",
+          "quadrant": 3,
+          "x": 8,
+          "y": -24,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 25
+        },
+        {
+          "id": "block-2:tile-0",
+          "block": "block-2",
+          "quadrant": 0,
+          "x": -8,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 40
+        },
+        {
+          "id": "block-2:tile-1",
+          "block": "block-2",
+          "quadrant": 1,
+          "x": -16,
+          "y": -16,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 41
+        },
+        {
+          "id": "block-2:tile-2",
+          "block": "block-2",
+          "quadrant": 2,
+          "x": -8,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 56
+        },
+        {
+          "id": "block-2:tile-3",
+          "block": "block-2",
+          "quadrant": 3,
+          "x": -16,
+          "y": -8,
+          "flipX": true,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 57
+        },
+        {
+          "id": "block-3:tile-0",
+          "block": "block-3",
+          "quadrant": 0,
+          "x": 0,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 40
+        },
+        {
+          "id": "block-3:tile-1",
+          "block": "block-3",
+          "quadrant": 1,
+          "x": 8,
+          "y": -16,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 41
+        },
+        {
+          "id": "block-3:tile-2",
+          "block": "block-3",
+          "quadrant": 2,
+          "x": 0,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 56
+        },
+        {
+          "id": "block-3:tile-3",
+          "block": "block-3",
+          "quadrant": 3,
+          "x": 8,
+          "y": -8,
+          "flipX": false,
+          "flipY": false,
+          "segment": "shared-defeat-particles",
+          "tile": 57
+        }
+      ],
+      "bossFrame": {
+        "address": 14417392,
+        "end": 14417410,
+        "bytes": [
+          4,
+          0,
+          240,
+          224,
+          136,
+          95,
+          0,
+          224,
+          136,
+          31,
+          240,
+          240,
+          168,
+          95,
+          0,
+          240,
+          168,
+          31
+        ],
+        "kind": "oam-prefix"
+      }
+    }
+  ],
+  "segments": {
+    "shared-defeat-particles": {
+      "romAddress": "DBD989",
+      "palette": 0,
+      "tileAtlas": {
+        "bounds": [
+          4,
+          160,
+          160,
+          40
+        ],
+        "columns": 16,
+        "step": 10,
+        "sourceOnly": [
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ]
+      },
+      "tiles": [
+        {
+          "x": 224,
+          "y": 17,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 232,
+          "y": 17,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 16,
+          "y": 83,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 8,
+          "y": 83,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 80,
+          "y": 83,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 88,
+          "y": 83,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 160,
+          "y": 83,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 152,
+          "y": 83,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 232,
+          "y": 83,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 224,
+          "y": 83,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 80,
+          "y": 17,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 88,
+          "y": 17,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 8,
+          "y": 17,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 16,
+          "y": 17,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 160,
+          "y": 17,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 152,
+          "y": 17,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 224,
+          "y": 25,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 232,
+          "y": 25,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 16,
+          "y": 91,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 8,
+          "y": 91,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 80,
+          "y": 91,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 88,
+          "y": 91,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 160,
+          "y": 91,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 152,
+          "y": 91,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 232,
+          "y": 91,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 224,
+          "y": 91,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 80,
+          "y": 25,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 88,
+          "y": 25,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 8,
+          "y": 25,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 16,
+          "y": 25,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 160,
+          "y": 25,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 152,
+          "y": 25,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 224,
+          "y": 33,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 232,
+          "y": 33,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 16,
+          "y": 99,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 8,
+          "y": 99,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 80,
+          "y": 99,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 88,
+          "y": 99,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 160,
+          "y": 99,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 152,
+          "y": 99,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 232,
+          "y": 99,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 224,
+          "y": 99,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 104,
+          "y": 180
+        },
+        {
+          "x": 114,
+          "y": 180
+        },
+        {
+          "x": 124,
+          "y": 180
+        },
+        {
+          "x": 134,
+          "y": 180
+        },
+        {
+          "x": 144,
+          "y": 180
+        },
+        {
+          "x": 154,
+          "y": 180
+        },
+        {
+          "x": 224,
+          "y": 41,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 232,
+          "y": 41,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 16,
+          "y": 107,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 8,
+          "y": 107,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 80,
+          "y": 107,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 88,
+          "y": 107,
+          "flipX": false,
+          "flipY": false
+        },
+        {
+          "x": 160,
+          "y": 107,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 152,
+          "y": 107,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 232,
+          "y": 107,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 224,
+          "y": 107,
+          "flipX": true,
+          "flipY": false
+        },
+        {
+          "x": 104,
+          "y": 190
+        },
+        {
+          "x": 114,
+          "y": 190
+        },
+        {
+          "x": 124,
+          "y": 190
+        },
+        {
+          "x": 134,
+          "y": 190
+        },
+        {
+          "x": 144,
+          "y": 190
+        },
+        {
+          "x": 154,
+          "y": 190
+        }
+      ]
+    }
+  }
+}

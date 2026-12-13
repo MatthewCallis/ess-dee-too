@@ -1,0 +1,72 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 350,
+  "sections": {
+    "objects": {
+      "address": 13160768,
+      "bytes": 8
+    },
+    "assembly": {
+      "address": 13139758,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13143050,
+      "bytes": 8
+    }
+  },
+  "header": [
+    215,
+    223,
+    151,
+    0,
+    96,
+    0,
+    0,
+    255
+  ],
+  "entities": [],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 502,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 503,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2664,
+    2664,
+    2616,
+    2616
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "moon-palace.act2",
+    "phaseOrdinal": "36893626",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Room identity checked against the recorded route."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Moon Palace - ferry arrival"
+}

@@ -1,0 +1,81 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 315,
+  "name": "Scorpion ship chest chamber",
+  "sections": {
+    "objects": {
+      "address": 13159448,
+      "bytes": 16
+    },
+    "assembly": {
+      "address": 13139241,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13142712,
+      "bytes": 8
+    }
+  },
+  "header": [
+    147,
+    43,
+    147,
+    0,
+    96,
+    0,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 188,
+      "minimum": 0,
+      "maximum": 0,
+      "x": 24,
+      "y": 17,
+      "flags": 192,
+      "orientationAndLayer": 64,
+      "entity": 235,
+      "event": 1652,
+      "interaction": 12,
+      "description": "Chest"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 143,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 144,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    2461,
+    2462,
+    2460,
+    2460
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "notes": [
+    "Fixed ROM extents: edit fields in place; record-count changes require relocation.",
+    "Header and trigger bytes retain unresolved flags. Coordinates use 16-pixel map cells.",
+    "Graphics, layouts and palette preview resources are shared data, not editable room-owned ROM spans."
+  ]
+}

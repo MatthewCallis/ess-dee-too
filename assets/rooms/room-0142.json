@@ -1,0 +1,162 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 322,
+  "sections": {
+    "objects": {
+      "address": 13159712,
+      "bytes": 56
+    },
+    "assembly": {
+      "address": 13139354,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13142800,
+      "bytes": 30
+    }
+  },
+  "header": [
+    10,
+    162,
+    138,
+    4,
+    96,
+    13,
+    0,
+    255
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 25,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 19,
+      "event": 1,
+      "interaction": 12,
+      "description": "Kimono Bird"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 11,
+      "y": 16,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 19,
+      "event": 1,
+      "interaction": 12,
+      "description": "Kimono Bird"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 14,
+      "y": 18,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 21,
+      "event": 1,
+      "interaction": 12,
+      "description": "Nemesis Owl"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 19,
+      "y": 15,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 21,
+      "event": 1,
+      "interaction": 12,
+      "description": "Nemesis Owl"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 38,
+      "y": 29,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 12,
+      "event": 1,
+      "interaction": 12,
+      "description": "Water Thug"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 36,
+      "y": 27,
+      "flags": 0,
+      "orientationAndLayer": 64,
+      "entity": 12,
+      "event": 1,
+      "interaction": 12,
+      "description": "Water Thug"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 327,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 328,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    647,
+    2406,
+    2406,
+    2405,
+    2405,
+    2401,
+    2401,
+    1752,
+    1752,
+    2402,
+    2402,
+    2394,
+    2394,
+    2448,
+    2448
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "boss-snake.act2",
+    "phaseOrdinal": "49815124",
+    "sourceKind": "Native ROM records; preview state comes from complete captured story history.",
+    "locationDescription": "Route context only; precise geographic room name remains unresolved."
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "boss-snake: scene research route, room 0142"
+}

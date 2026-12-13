@@ -1,0 +1,113 @@
+{
+  "format": "som.room",
+  "version": 1,
+  "id": 168,
+  "sections": {
+    "objects": {
+      "address": 13153968,
+      "bytes": 32
+    },
+    "assembly": {
+      "address": 13134338,
+      "bytes": 12
+    },
+    "triggers": {
+      "address": 13126576,
+      "bytes": 12
+    }
+  },
+  "header": [
+    192,
+    152,
+    128,
+    4,
+    128,
+    4,
+    0,
+    15
+  ],
+  "entities": [
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 25,
+      "y": 38,
+      "flags": 64,
+      "orientationAndLayer": 0,
+      "entity": 197,
+      "event": 544,
+      "interaction": 12,
+      "description": "Woman (house / village)"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 11,
+      "y": 24,
+      "flags": 64,
+      "orientationAndLayer": 96,
+      "entity": 196,
+      "event": 545,
+      "interaction": 12,
+      "description": "Man (exit guard / house villager)"
+    },
+    {
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "x": 15,
+      "y": 37,
+      "flags": 64,
+      "orientationAndLayer": 144,
+      "entity": 200,
+      "event": 546,
+      "interaction": 12,
+      "description": "Young woman model, used in the Potos Elder's basement and by Northtown residents with different palettes"
+    }
+  ],
+  "pieces": [
+    {
+      "layer": 1,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 77,
+      "x": 0,
+      "y": 0,
+      "marker": 254
+    },
+    {
+      "layer": 2,
+      "variable": 0,
+      "minimum": 0,
+      "maximum": 15,
+      "layout": 78,
+      "x": 0,
+      "y": 0,
+      "marker": 255
+    }
+  ],
+  "triggers": [
+    1556,
+    2145,
+    2146,
+    2148,
+    2147,
+    2075
+  ],
+  "previewStory": {
+    "0": 1
+  },
+  "provenance": {
+    "romSha256": "4c15013131351e694e05f22e38bb1b3e4031dedac77ec75abecebe8520d82d5f",
+    "capture": "potos-route-room",
+    "ordinal": "46113555",
+    "sourceKind": "Static ROM decode selected by observed room word and physical story writes"
+  },
+  "notes": [
+    "Initial background view omits actors, camera, later animation, fades and color math."
+  ],
+  "name": "Kippo Village"
+}
