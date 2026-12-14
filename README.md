@@ -17,7 +17,7 @@ The ROM and its debug map are written to the `build/` directory. The unmodified 
 ## Debugging in VS Code
 
 1. Open this folder in a trusted workspace with an Uttori Assembly extension that supports `buildBeforeLaunch`.
-2. Install the debugger-enabled [Uttori ASM ares fork](https://github.com/uttori/ares/tree/uttori-asm-integration) and its matching runtime files. For a game window, use a desktop build.
+2. Install the debugger-enabled [signed ares macOS app](https://github.com/uttori/ares/releases/tag/v2026-12-13-17-20) or build it [from source]([Uttori ASM ares fork](https://github.com/uttori/ares/tree/uttori-asm-integration)). For a game window, use a desktop build.
 3. Select **Debug Ess Dee Too (ares)** in Run and Debug and press **F5**. On the first launch, select **ares**, its runtime manifest, the emulator executable or macOS app, and the runtime directory. VS Code remembers these paths locally for this folder. Run **Assembly: Configure Emulator Runtime** to change them.
 
 F5 uses the extension's bundled assembler to build `main.asm` and launches the resulting ROM with its matching debug map. No separate CLI installation is needed in VS Code. The debugger pauses at entry. Set a breakpoint on an instruction with **F9** and press **F5** to continue. SRAM and save states stay under `.uttori-local/saves/`.
